@@ -4,18 +4,30 @@ import { change, display } from './model.mjs';
 start(data => {
   const sites = Object.keys(data.sites).sort((a,b) => a.localeCompare(b,'en-CA'));
   const params = new URLSearchParams(location.search);
-  const first = sites.includes(params.get('first')) ? params.get('first') : 'Fort Langley National Historic Site';
+  const examples = ['Fort Langley National Historic Site', 'Halifax Citadel National Historic Site'];
+  const first = [params.get('first'), ...examples, sites[0]].find(place => sites.includes(place));
   setOptions('first', sites, first);
-  setOptions('second', sites, first === 'Halifax Citadel National Historic Site' ? 'Fort Langley National Historic Site' : 'Halifax Citadel National Historic Site');
+  const second = sites.includes(examples[1]) && first !== examples[1] ? examples[1] :
+    sites.includes(examples[0]) && first !== examples[0] ? examples[0] : sites.find(place => place !== first);
+  setOptions('second', sites, second ?? first);
   setOptions('year', [...data.years].reverse(), data.years.includes(params.get('year')) ? params.get('year') : data.end);
   function render() {
     const a = el('first').value, b = el('second').value, year = el('year').value;
     const va = data.sites[a][year], vb = data.sites[b][year], diff = change(va, vb);
     put('label1', a); put('label2', b);
     put('value1', display(va)); put('value2', display(vb));
-    put('finding', diff === null ? 'A comparison requires a published number for each place.' :
-      diff === 0 ? 'Both selections have the same recorded attendance.' :
-      (diff > 0 ? b : a) + ' recorded ' + fmt(Math.abs(diff)) + ' more visits in ' + year + '.');
+    const attendance = value => typeof value === 'number' ? display(value) + ' visits' : display(value).toLowerCase();
+    let finding;
+    if (a === b) {
+      finding = a + ' in ' + year + ' — ' + attendance(va) + '. Choose a second place to compare.';
+    } else if (diff === null) {
+      finding = 'In ' + year + ', ' + a + ' — ' + attendance(va) + '. ' + b + ' — ' + attendance(vb) + '.';
+    } else if (diff === 0) {
+      finding = a + ' and ' + b + ' each recorded ' + fmt(va) + ' visits in ' + year + '.';
+    } else {
+      finding = (diff > 0 ? b : a) + ' recorded ' + fmt(Math.abs(diff)) + ' more visits than ' + (diff > 0 ? a : b) + ' in ' + year + '.';
+    }
+    put('finding', finding);
     table('history', ['Fiscal year', a, b], [...data.years].reverse().map(y =>
       [y, display(data.sites[a][y]), display(data.sites[b][y])]));
     showLink('source', data.sources[year]);

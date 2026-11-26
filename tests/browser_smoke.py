@@ -2,6 +2,7 @@
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from urllib.parse import urlsplit
 import shutil
 import tempfile
 import threading
@@ -43,6 +44,15 @@ def main():
                 page.set_viewport_size({"width": 390, "height": 844})
                 assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
                 page.screenshot(path=str(screenshots / "mobile.png"), full_page=True)
+                root = f"http://127.0.0.1:{server.server_port}/example-tool/"
+                page.goto(root + "places/ivvavik-national-park/")
+                href = page.locator('a[href*="?first="]').get_attribute("href")
+                page.goto(root + "?" + urlsplit(href).query)
+                page.locator("#explore").wait_for()
+                assert page.locator("#first").input_value() == "Ivvavik National Park"
+                assert "Ivvavik National Park" in page.locator("#finding").inner_text()
+                assert page.locator("#year").input_value() in page.locator("#finding").inner_text()
+                assert page.locator("#finding").bounding_box()["y"] < 844
                 assert not errors, errors
                 browser.close()
             print("Browser checks passed: project subpath, data, filters and mobile layout")
