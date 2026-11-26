@@ -3,9 +3,11 @@ import { el, fmt, put, setOptions, showLink, start, table } from './ui.mjs';
 import { change, display } from './model.mjs';
 start(data => {
   const sites = Object.keys(data.sites).sort((a,b) => a.localeCompare(b,'en-CA'));
-  setOptions('first', sites, 'Fort Langley National Historic Site');
-  setOptions('second', sites, 'Halifax Citadel National Historic Site');
-  setOptions('year', [...data.years].reverse(), data.end);
+  const params = new URLSearchParams(location.search);
+  const first = sites.includes(params.get('first')) ? params.get('first') : 'Fort Langley National Historic Site';
+  setOptions('first', sites, first);
+  setOptions('second', sites, first === 'Halifax Citadel National Historic Site' ? 'Fort Langley National Historic Site' : 'Halifax Citadel National Historic Site');
+  setOptions('year', [...data.years].reverse(), data.years.includes(params.get('year')) ? params.get('year') : data.end);
   function render() {
     const a = el('first').value, b = el('second').value, year = el('year').value;
     const va = data.sites[a][year], vb = data.sites[b][year], diff = change(va, vb);

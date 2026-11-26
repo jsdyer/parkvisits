@@ -6,6 +6,8 @@ Compare annual attendance at national parks, marine parks and historic sites acr
 Start with Fort Langley and Halifax Citadel, pick a fiscal year, then compare their trend lines, year bars and full annual table. Counts represent visits and can include repeat visitors. Try Jasper and Gros Morne, or the northern parks Aulavik and Ivvavik.
 <!-- /coolcode:guide -->
 
+[Browse annual attendance by park and historic site](https://coolcode.ca/parkvisits/places/). The offline Pages build writes a dated HTML result for each qualifying record and lists it in the project sitemap. New records are published with the next successful data build.
+
 ## Sources and interpretation
 
 Parks Canada reports visits for each April–March fiscal year. A person can visit more than once. Facilities differ in how visitors reach them and how attendance is estimated. UR means unable to report, TC means temporarily closed, and a published zero stays zero. The source gives no cause for an individual zero.
