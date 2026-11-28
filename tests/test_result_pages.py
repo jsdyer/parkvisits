@@ -5,7 +5,7 @@ import unittest
 from xml.etree import ElementTree
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from result_pages import publish
+from result_pages import publish, write_sitemap
 
 
 class ResultPageTests(unittest.TestCase):
@@ -14,7 +14,8 @@ class ResultPageTests(unittest.TestCase):
             stage = Path(temporary)
             tool = {"url": "/example/", "title": "Example"}
             records = [("new-item", "A & B", "A & B results", "Observed value < 1", "<p>Details</p>")]
-            publish(stage, tool, "records", "All records", "Browse observations.", records)
+            urls = publish(stage, tool, "records", "All records", "Browse observations.", records)
+            write_sitemap(stage, urls)
             url = "https://coolcode.ca/example/records/"
             self.assertEqual([node.text for node in ElementTree.parse(stage / "sitemap.xml").iter()
                               if node.tag.endswith("}loc")], [url, url + "new-item/"])

@@ -1,7 +1,7 @@
 {
   "id": "parkvisits",
   "title": "Park Visits",
-  "description": "Compare annual visits at Parks Canada places across the country using trend lines and fiscal-year comparisons.",
+  "description": "Compare annual Parks Canada attendance for two sites, or start with a pair of national parks in the same province.",
   "category": "explorers",
   "tags": [
     "places",
@@ -41,6 +41,13 @@
           "coverageEnd"
         ]
       }
+    ]
+  },
+  "result_directory": {
+    "path": "places/",
+    "title": "Parks Canada attendance by park and historic site",
+    "additional_paths": [
+      "comparisons/"
     ]
   }
 }

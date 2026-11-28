@@ -53,6 +53,18 @@ def main():
                 assert "Ivvavik National Park" in page.locator("#finding").inner_text()
                 assert page.locator("#year").input_value() in page.locator("#finding").inner_text()
                 assert page.locator("#finding").bounding_box()["y"] < 844
+                page.goto(root + "comparisons/")
+                pair = page.get_by_role("link", name="Alberta — Banff and Jasper")
+                page.goto(root + "comparisons/" + pair.get_attribute("href").rstrip("/").split("/")[-1] + "/")
+                href = page.get_by_role("link", name="Open this comparison in the interactive chart").get_attribute("href")
+                page.goto(root + "?" + urlsplit(href).query)
+                page.locator("#explore").wait_for()
+                assert page.locator("#first").input_value() == "Banff National Park"
+                assert page.locator("#second").input_value() == "Jasper National Park"
+                page.locator("#year").select_option("2023-24")
+                page.reload()
+                page.locator("#explore").wait_for()
+                assert page.locator("#year").input_value() == "2023-24"
                 assert not errors, errors
                 browser.close()
             print("Browser checks passed: project subpath, data, filters and mobile layout")

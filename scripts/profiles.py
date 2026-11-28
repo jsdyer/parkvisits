@@ -2,7 +2,8 @@
 from html import escape
 import json
 from urllib.parse import urlencode
-from result_pages import link, publish, slug, table
+from comparisons import publish_comparisons
+from result_pages import link, publish, slug, table, write_sitemap
 
 STATUS = {"UR": "Unable to report", "TC": "Temporarily closed", "Blank": "Blank in source"}
 
@@ -14,6 +15,7 @@ def visits(value):
 def publish_profiles(stage, tool):
     data = json.loads((stage / "data/edition.json").read_text())
     years = sorted(data["years"], reverse=True)
+    pair_urls, comparisons = publish_comparisons(stage, tool, data, visits)
     records = []
     for place, history in data["sites"].items():
         numeric = [y for y in years if isinstance(history.get(y), int)]
@@ -37,10 +39,14 @@ def publish_profiles(stage, tool):
                  'Each visit counts separately, including repeat visits. A published zero is retained. '
                  'Parks Canada uses different attendance measures across places.</p><p>'
                  + link(data["sources"][year], f"Parks Canada attendance file for {year}") + '</p>')
+        if place in comparisons:
+            body += "<p>" + link(*comparisons[place]) + "</p>"
         if "Halifax Citadel" in place:
             body += '<p>' + link('/halifaxtimelens/', 'Explore historical aerial photographs of Halifax') + '</p>'
         if "Fort Langley" in place:
             body += '<p>' + link('/bcplacenames/', 'Look up the origins of British Columbia place names') + '</p>'
         records.append((slug(place), place, title, intro, body))
-    publish(stage, tool, "places", "Parks Canada attendance by park and historic site",
-            "Choose a place to see annual visitor counts, reporting gaps and the original Parks Canada release.", records)
+    place_urls = publish(stage, tool, "places", "Parks Canada attendance by park and historic site",
+            "Choose a place to see annual visitor counts, reporting gaps and the original Parks Canada release.", records,
+            related=(tool["url"] + "comparisons/", "Browse park pairs by province"))
+    write_sitemap(stage, place_urls + pair_urls)

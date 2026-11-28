@@ -9,7 +9,8 @@ start(data => {
   setOptions('first', sites, first);
   const second = sites.includes(examples[1]) && first !== examples[1] ? examples[1] :
     sites.includes(examples[0]) && first !== examples[0] ? examples[0] : sites.find(place => place !== first);
-  setOptions('second', sites, second ?? first);
+  const requestedSecond = params.get('second');
+  setOptions('second', sites, sites.includes(requestedSecond) ? requestedSecond : second ?? first);
   setOptions('year', [...data.years].reverse(), data.years.includes(params.get('year')) ? params.get('year') : data.end);
   function render() {
     const a = el('first').value, b = el('second').value, year = el('year').value;
@@ -34,7 +35,12 @@ start(data => {
     put('bar-title', 'Visits in '+year);
     plotAttendance(data, [a,b], year);
   }
-  el('explore').addEventListener('change', render);
+  el('explore').addEventListener('change', () => {
+    render();
+    const url = new URL(location.href);
+    for (const field of ['first', 'second', 'year']) url.searchParams.set(field, el(field).value);
+    history.replaceState(null, '', url);
+  });
   new ResizeObserver(render).observe(el('trend').parentElement);
   render();
 });
