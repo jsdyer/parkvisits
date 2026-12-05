@@ -1,0 +1,1034 @@
+{
+  "source": "https://parks.canada.ca/voyage-travel/recherche-tous-parks-all?wbdisable=true",
+  "checked": "2026-12-05",
+  "points": {
+    "Gros Morne National Park": [
+      {
+        "name": "Gros Morne National Park",
+        "lat": 49.6894444,
+        "lng": -57.7380556,
+        "url": "https://parks.canada.ca/pn-np/nl/grosmorne"
+      }
+    ],
+    "Terra Nova National Park": [
+      {
+        "name": "Terra Nova National Park",
+        "lat": 48.5256,
+        "lng": -53.9638,
+        "url": "https://parks.canada.ca/pn-np/nl/terranova"
+      }
+    ],
+    "Prince Edward Island National Park": [
+      {
+        "name": "Prince Edward Island National Park",
+        "lat": 46.4156,
+        "lng": -63.0742,
+        "url": "https://parks.canada.ca/pn-np/pe/pei-ipe"
+      }
+    ],
+    "Cape Breton Highlands National Park": [
+      {
+        "name": "Cape Breton Highlands National Park",
+        "lat": 46.73,
+        "lng": -60.64,
+        "url": "https://parks.canada.ca/pn-np/ns/cbreton"
+      }
+    ],
+    "Kejimkujik National Park and Historic Site": [
+      {
+        "name": "Kejimkujik National Park and National Historic Site",
+        "lat": 44.43829,
+        "lng": -65.2086,
+        "url": "https://parks.canada.ca/pn-np/ns/kejimkujik"
+      }
+    ],
+    "Sable Island National Park Reserve": [
+      {
+        "name": "Sable Island National Park Reserve",
+        "lat": 43.92788,
+        "lng": -59.91591,
+        "url": "https://parks.canada.ca/pn-np/ns/sable"
+      }
+    ],
+    "Fundy National Park": [
+      {
+        "name": "Fundy National Park",
+        "lat": 45.6191,
+        "lng": -65.0353,
+        "url": "https://parks.canada.ca/pn-np/nb/fundy"
+      }
+    ],
+    "Kouchibouguac National Park": [
+      {
+        "name": "Kouchibouguac National Park",
+        "lat": 46.773001,
+        "lng": -65.005412,
+        "url": "https://parks.canada.ca/pn-np/nb/kouchibouguac"
+      }
+    ],
+    "Forillon National Park": [
+      {
+        "name": "Forillon National Park",
+        "lat": 48.89,
+        "lng": -64.35,
+        "url": "https://parks.canada.ca/pn-np/qc/forillon"
+      }
+    ],
+    "La Mauricie National Park": [
+      {
+        "name": "La Mauricie National Park",
+        "lat": 46.7332525,
+        "lng": -72.7707992,
+        "url": "https://parks.canada.ca/pn-np/qc/mauricie"
+      }
+    ],
+    "Mingan Archipelago National Park Reserve": [
+      {
+        "name": "Mingan Archipelago National Park Reserve",
+        "lat": 50.2246,
+        "lng": -63.5523,
+        "url": "https://parks.canada.ca/pn-np/qc/mingan"
+      }
+    ],
+    "Saguenay-St. Lawrence Marine Park": [
+      {
+        "name": "Saguenay–St-Lawrence Marine Park",
+        "lat": 48.1295,
+        "lng": -69.716666,
+        "url": "https://parks.canada.ca/amnc-nmca/qc/saguenay"
+      }
+    ],
+    "Bruce Peninsula National Park": [
+      {
+        "name": "Bruce Peninsula National Park",
+        "lat": 45.2294,
+        "lng": -81.5248,
+        "url": "https://parks.canada.ca/pn-np/on/bruce"
+      }
+    ],
+    "Fathom Five National Marine Park": [
+      {
+        "name": "Fathom Five National Marine Park",
+        "lat": 45.2568,
+        "lng": -81.6571,
+        "url": "https://parks.canada.ca/amnc-nmca/on/fathomfive"
+      }
+    ],
+    "Georgian Bay Islands National Park": [
+      {
+        "name": "Georgian Bay Islands National Park",
+        "lat": 44.8515,
+        "lng": -79.8636,
+        "url": "https://parks.canada.ca/pn-np/on/georg"
+      }
+    ],
+    "Point Pelee National Park": [
+      {
+        "name": "Point Pelee National Park",
+        "lat": 41.96284,
+        "lng": -82.51847,
+        "url": "https://parks.canada.ca/pn-np/on/pelee"
+      }
+    ],
+    "Pukaskwa National Park": [
+      {
+        "name": "Pukaskwa National Park",
+        "lat": 48.6033435,
+        "lng": -86.2899446,
+        "url": "https://parks.canada.ca/pn-np/on/pukaskwa"
+      }
+    ],
+    "Thousand Islands National Park": [
+      {
+        "name": "Thousand Islands National Park",
+        "lat": 44.452961,
+        "lng": -75.860812,
+        "url": "https://parks.canada.ca/pn-np/on/1000"
+      }
+    ],
+    "Riding Mountain National Park": [
+      {
+        "name": "Riding Mountain National Park",
+        "lat": 50.65768,
+        "lng": -99.97219,
+        "url": "https://parks.canada.ca/pn-np/mb/riding"
+      }
+    ],
+    "Wapusk National Park": [
+      {
+        "name": "Wapusk National Park",
+        "lat": 57.8,
+        "lng": -93.23,
+        "url": "https://parks.canada.ca/pn-np/mb/wapusk"
+      }
+    ],
+    "Grasslands National Park": [
+      {
+        "name": "Grasslands National Park",
+        "lat": 49.15088,
+        "lng": -107.50903,
+        "url": "https://parks.canada.ca/pn-np/sk/grasslands"
+      }
+    ],
+    "Prince Albert National Park": [
+      {
+        "name": "Prince Albert National Park",
+        "lat": 53.92296,
+        "lng": -106.08319,
+        "url": "https://parks.canada.ca/pn-np/sk/princealbert"
+      }
+    ],
+    "Banff National Park": [
+      {
+        "name": "Banff National Park",
+        "lat": 51.178002,
+        "lng": -115.570421,
+        "url": "https://parks.canada.ca/pn-np/ab/banff"
+      }
+    ],
+    "Elk Island National Park": [
+      {
+        "name": "Elk Island National Park",
+        "lat": 53.6078,
+        "lng": -112.8616,
+        "url": "https://parks.canada.ca/pn-np/ab/elkisland"
+      }
+    ],
+    "Jasper National Park": [
+      {
+        "name": "Jasper National Park",
+        "lat": 52.8737348967012,
+        "lng": -118.081022144988,
+        "url": "https://parks.canada.ca/pn-np/ab/jasper"
+      }
+    ],
+    "Waterton Lakes National Park": [
+      {
+        "name": "Waterton Lakes National Park",
+        "lat": 49.08,
+        "lng": -113.93,
+        "url": "https://parks.canada.ca/pn-np/ab/waterton"
+      }
+    ],
+    "Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site": [
+      {
+        "name": "Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site",
+        "lat": 52.39,
+        "lng": -131.41,
+        "url": "https://parks.canada.ca/pn-np/bc/gwaiihaanas"
+      }
+    ],
+    "Kootenay National Park": [
+      {
+        "name": "Kootenay National Park",
+        "lat": 50.944013,
+        "lng": -115.983967,
+        "url": "https://parks.canada.ca/pn-np/bc/kootenay"
+      }
+    ],
+    "Mount Revelstoke & Glacier National Parks": [
+      {
+        "name": "Mount Revelstoke National Park",
+        "lat": 51.0938,
+        "lng": -118.0451,
+        "url": "https://parks.canada.ca/pn-np/bc/revelstoke"
+      },
+      {
+        "name": "Glacier National Park",
+        "lat": 51.2679,
+        "lng": -117.5235,
+        "url": "https://parks.canada.ca/pn-np/bc/glacier"
+      }
+    ],
+    "Pacific Rim National Park Reserve": [
+      {
+        "name": "Pacific Rim National Park Reserve",
+        "lat": 49.0604056454727,
+        "lng": -125.722798612523,
+        "url": "https://parks.canada.ca/pn-np/bc/pacificrim"
+      }
+    ],
+    "Gulf Islands National Park Reserve": [
+      {
+        "name": "Gulf Islands National Park Reserve",
+        "lat": 48.66552,
+        "lng": -123.407929,
+        "url": "https://parks.canada.ca/pn-np/bc/gulf"
+      }
+    ],
+    "Yoho National Park": [
+      {
+        "name": "Yoho National Park",
+        "lat": 51.398117,
+        "lng": -116.491798,
+        "url": "https://parks.canada.ca/pn-np/bc/yoho"
+      }
+    ],
+    "Ivvavik National Park": [
+      {
+        "name": "Ivvavik National Park",
+        "lat": 69.026095,
+        "lng": -139.72997,
+        "url": "https://parks.canada.ca/pn-np/yt/ivvavik"
+      }
+    ],
+    "Kluane National Park and Reserve": [
+      {
+        "name": "Kluane National Park and Reserve",
+        "lat": 60.76,
+        "lng": -137.51,
+        "url": "https://parks.canada.ca/pn-np/yt/kluane"
+      }
+    ],
+    "Aulavik National Park": [
+      {
+        "name": "Aulavik National Park",
+        "lat": 73.727,
+        "lng": -119.5956,
+        "url": "https://parks.canada.ca/pn-np/nt/aulavik"
+      }
+    ],
+    "Nááts'ihch'oh National Park Reserve": [
+      {
+        "name": "Nááts'įhch'oh National Park Reserve",
+        "lat": 62.74438,
+        "lng": -128.20169,
+        "url": "https://parks.canada.ca/pn-np/nt/naatsihchoh"
+      }
+    ],
+    "Nahanni National Park Reserve": [
+      {
+        "name": "Nahanni National Park Reserve",
+        "lat": 61.6101,
+        "lng": -125.9035,
+        "url": "https://parks.canada.ca/pn-np/nt/nahanni"
+      }
+    ],
+    "Tuktut Nogait National Park": [
+      {
+        "name": "Tuktut Nogait National Park",
+        "lat": 68.75,
+        "lng": -121.8127,
+        "url": "https://parks.canada.ca/pn-np/nt/tuktutnogait"
+      }
+    ],
+    "Wood Buffalo National Park": [
+      {
+        "name": "Wood Buffalo National Park",
+        "lat": 59.36,
+        "lng": -113.2581,
+        "url": "https://parks.canada.ca/pn-np/nt/woodbuffalo"
+      }
+    ],
+    "Auyuittuq National Park": [
+      {
+        "name": "Auyuittuq National Park",
+        "lat": 67.3683,
+        "lng": -66.0107,
+        "url": "https://parks.canada.ca/pn-np/nu/auyuittuq"
+      }
+    ],
+    "Quttinirpaaq National Park": [
+      {
+        "name": "Quttinirpaaq National Park",
+        "lat": 82.1323,
+        "lng": -71.6481,
+        "url": "https://parks.canada.ca/pn-np/nu/quttinirpaaq"
+      }
+    ],
+    "Sirmilik National Park": [
+      {
+        "name": "Sirmilik National Park",
+        "lat": 73.08,
+        "lng": -79.83,
+        "url": "https://parks.canada.ca/pn-np/nu/sirmilik"
+      }
+    ],
+    "Cape Spear Lighthouse National Historic Site": [
+      {
+        "name": "Cape Spear Lighthouse National Historic Site",
+        "lat": 47.519922,
+        "lng": -52.62332,
+        "url": "https://parks.canada.ca/lhn-nhs/nl/spear"
+      }
+    ],
+    "Castle Hill National Historic Site": [
+      {
+        "name": "Castle Hill National Historic Site",
+        "lat": 47.25098,
+        "lng": -53.97154,
+        "url": "https://parks.canada.ca/lhn-nhs/nl/castlehill"
+      }
+    ],
+    "Hawthorne Cottage National Historic Site": [
+      {
+        "name": "Hawthorne Cottage National Historic Site",
+        "lat": 47.535158,
+        "lng": -53.209958,
+        "url": "https://parks.canada.ca/lhn-nhs/nl/hawthorne"
+      }
+    ],
+    "L'Anse aux Meadows National Historic Site": [
+      {
+        "name": "L'Anse aux Meadows National Historic Site",
+        "lat": 51.5952777,
+        "lng": -55.5330555,
+        "url": "https://parks.canada.ca/lhn-nhs/nl/meadows"
+      }
+    ],
+    "Port au Choix National Historic Site": [
+      {
+        "name": "Port au Choix National Historic Site",
+        "lat": 50.7124999,
+        "lng": -57.3755555,
+        "url": "https://parks.canada.ca/lhn-nhs/nl/portauchoix"
+      }
+    ],
+    "Red Bay National Historic Site": [
+      {
+        "name": "Red Bay National Historic Site",
+        "lat": 51.7333,
+        "lng": -56.4156,
+        "url": "https://parks.canada.ca/lhn-nhs/nl/redbay"
+      }
+    ],
+    "Ryan Premises National Historic Site": [
+      {
+        "name": "Ryan Premises National Historic Site",
+        "lat": 48.647749,
+        "lng": -53.112995,
+        "url": "https://parks.canada.ca/lhn-nhs/nl/ryan"
+      }
+    ],
+    "Signal Hill National Historic Site": [
+      {
+        "name": "Signal Hill National Historic Site",
+        "lat": 47.570063,
+        "lng": -52.681893,
+        "url": "https://parks.canada.ca/lhn-nhs/nl/signalhill"
+      }
+    ],
+    "Green Gables Heritage Place": [
+      {
+        "name": "Green Gables Heritage Place",
+        "lat": 46.489296,
+        "lng": -63.377296,
+        "url": "https://parks.canada.ca/lhn-nhs/pe/greengables"
+      }
+    ],
+    "Skmaqn–Port-la-Joye–Fort Amherst National Historic Site": [
+      {
+        "name": "Skmaqn–Port-la-Joye–Fort Amherst National Historic Site",
+        "lat": 46.195395,
+        "lng": -63.135676,
+        "url": "https://parks.canada.ca/lhn-nhs/pe/skmaqn"
+      }
+    ],
+    "Alexander Graham Bell National Historic Site": [
+      {
+        "name": "Alexander Graham Bell National Historic Site",
+        "lat": 46.10343,
+        "lng": -60.74645,
+        "url": "https://parks.canada.ca/lhn-nhs/ns/grahambell"
+      }
+    ],
+    "Fort Anne National Historic Site": [
+      {
+        "name": "Fort Anne National Historic Site",
+        "lat": 44.741533,
+        "lng": -65.518724,
+        "url": "https://parks.canada.ca/lhn-nhs/ns/fortanne"
+      }
+    ],
+    "Fort Edward National Historic Site": [
+      {
+        "name": "Fort Edward National Historic Site",
+        "lat": 44.996456,
+        "lng": -64.134978,
+        "url": "https://parks.canada.ca/lhn-nhs/ns/edward"
+      }
+    ],
+    "Fortress of Louisbourg National Historic Site": [
+      {
+        "name": "Fortress of Louisbourg National Historic Site",
+        "lat": 45.892841,
+        "lng": -59.986811,
+        "url": "https://parks.canada.ca/lhn-nhs/ns/louisbourg"
+      }
+    ],
+    "Grand-Pré National Historic Site": [
+      {
+        "name": "Grand-Pré National Historic Site",
+        "lat": 45.108775,
+        "lng": -64.311792,
+        "url": "https://parks.canada.ca/lhn-nhs/ns/grandpre"
+      }
+    ],
+    "Halifax Citadel National Historic Site": [
+      {
+        "name": "Halifax Citadel National Historic Site",
+        "lat": 44.647308,
+        "lng": -63.580392,
+        "url": "https://parks.canada.ca/lhn-nhs/ns/halifax"
+      }
+    ],
+    "Marconi National Historic Site": [
+      {
+        "name": "Marconi National Historic Site",
+        "lat": 46.21105,
+        "lng": -59.952577,
+        "url": "https://parks.canada.ca/lhn-nhs/ns/marconi"
+      }
+    ],
+    "Port-Royal National Historic Site": [
+      {
+        "name": "Port-Royal National Historic Site",
+        "lat": 44.711673,
+        "lng": -65.609643,
+        "url": "https://parks.canada.ca/lhn-nhs/ns/portroyal"
+      }
+    ],
+    "York Redoubt National Historic Site": [
+      {
+        "name": "York Redoubt National Historic Site",
+        "lat": 44.596822,
+        "lng": -63.553214,
+        "url": "https://parks.canada.ca/lhn-nhs/ns/york"
+      }
+    ],
+    "Carleton Martello Tower National Historic Site": [
+      {
+        "name": "Carleton Martello Tower National Historic Site",
+        "lat": 45.252063,
+        "lng": -66.076583,
+        "url": "https://parks.canada.ca/lhn-nhs/nb/carleton"
+      }
+    ],
+    "Fort Beauséjour - Fort Cumberland National Historic Site": [
+      {
+        "name": "Fort Beauséjour – Fort Cumberland National Historic Site",
+        "lat": 45.863618,
+        "lng": -64.292126,
+        "url": "https://parks.canada.ca/lhn-nhs/nb/beausejour"
+      }
+    ],
+    "Monument Lefebvre National Historic Site": [
+      {
+        "name": "Monument Lefebvre National Historic Site",
+        "lat": 45.97925,
+        "lng": -64.567103,
+        "url": "https://parks.canada.ca/lhn-nhs/nb/lefebvre"
+      }
+    ],
+    "St. Andrew's Blockhouse National Historic Site": [
+      {
+        "name": "St. Andrew's Blockhouse National Historic Site",
+        "lat": 45.077073,
+        "lng": -67.061998,
+        "url": "https://parks.canada.ca/lhn-nhs/nb/standrews"
+      }
+    ],
+    "Battle of the Châteauguay National Historic Site": [
+      {
+        "name": "Battle of the Châteauguay National Historic Site",
+        "lat": 45.158851,
+        "lng": -73.928586,
+        "url": "https://parks.canada.ca/lhn-nhs/qc/chateauguay"
+      }
+    ],
+    "Battle of Restigouche National Historic Site": [
+      {
+        "name": "Battle of Restigouche National Historic Site",
+        "lat": 48.013427,
+        "lng": -66.735395,
+        "url": "https://parks.canada.ca/lhn-nhs/qc/ristigouche"
+      }
+    ],
+    "Carillon Canal National Historic Site": [
+      {
+        "name": "Carillon Canal National Historic Site",
+        "lat": 45.567508,
+        "lng": -74.375634,
+        "url": "https://parks.canada.ca/lhn-nhs/qc/canalcarillon"
+      }
+    ],
+    "Cartier-Brébeuf National Historic Site": [
+      {
+        "name": "Cartier-Brébeuf National Historic Site",
+        "lat": 46.825454,
+        "lng": -71.239584,
+        "url": "https://parks.canada.ca/lhn-nhs/qc/cartierbrebeuf"
+      }
+    ],
+    "Chambly Canal National Historic Site": [
+      {
+        "name": "Chambly Canal National Historic Site",
+        "lat": 45.446911,
+        "lng": -73.283258,
+        "url": "https://parks.canada.ca/lhn-nhs/qc/chambly"
+      }
+    ],
+    "Coteau-du-Lac National Historic Site": [
+      {
+        "name": "Coteau-du-Lac National Historic Site",
+        "lat": 45.287624,
+        "lng": -74.177615,
+        "url": "https://parks.canada.ca/lhn-nhs/qc/coteaudulac"
+      }
+    ],
+    "Forges du Saint-Maurice National Historic Site": [
+      {
+        "name": "Forges du Saint-Maurice National Historic Site",
+        "lat": 46.398493,
+        "lng": -72.657947,
+        "url": "https://parks.canada.ca/lhn-nhs/qc/saintmaurice"
+      }
+    ],
+    "Fort Chambly National Historic Site": [
+      {
+        "name": "Fort Chambly National Historic Site",
+        "lat": 45.449445,
+        "lng": -73.276879,
+        "url": "https://parks.canada.ca/lhn-nhs/qc/fortchambly"
+      }
+    ],
+    "Fort Lennox National Historic Site": [
+      {
+        "name": "Fort Lennox National Historic Site",
+        "lat": 45.120657,
+        "lng": -73.267721,
+        "url": "https://parks.canada.ca/lhn-nhs/qc/lennox"
+      }
+    ],
+    "Obadjiwan–Fort Témiscamingue National Historic Site": [
+      {
+        "name": "Obadjiwan–Fort Témiscamingue National Historic Site",
+        "lat": 47.290331,
+        "lng": -79.455448,
+        "url": "https://parks.canada.ca/lhn-nhs/qc/obadjiwan-temiscamingue"
+      }
+    ],
+    "Fortifications of Québec National Historic Site": [
+      {
+        "name": "Fortifications of Québec National Historic Site",
+        "lat": 46.813603,
+        "lng": -71.213471,
+        "url": "https://parks.canada.ca/lhn-nhs/qc/fortifications"
+      }
+    ],
+    "Grosse Île and the Irish Memorial National Historic Site": [
+      {
+        "name": "Grosse Île and the Irish Memorial National Historic Site",
+        "lat": 47.020616,
+        "lng": -70.672328,
+        "url": "https://parks.canada.ca/lhn-nhs/qc/grosseile"
+      }
+    ],
+    "Lachine Canal National Historic Site": [
+      {
+        "name": "Lachine Canal National Historic Site",
+        "lat": 45.499022,
+        "lng": -73.55179,
+        "url": "https://parks.canada.ca/lhn-nhs/qc/canallachine"
+      }
+    ],
+    "Lévis Forts National Historic Site": [
+      {
+        "name": "Lévis Forts National Historic Site",
+        "lat": 46.8153123,
+        "lng": -71.1586778,
+        "url": "https://parks.canada.ca/lhn-nhs/qc/levis"
+      }
+    ],
+    "Louis S. St. Laurent National Historic Site": [
+      {
+        "name": "Louis S. St-Laurent National Historic Site",
+        "lat": 45.242191,
+        "lng": -71.826126,
+        "url": "https://parks.canada.ca/lhn-nhs/qc/stlaurent"
+      }
+    ],
+    "Manoir Papineau National Historic Site": [
+      {
+        "name": "Manoir Papineau National Historic Site",
+        "lat": 45.649864,
+        "lng": -74.943472,
+        "url": "https://parks.canada.ca/lhn-nhs/qc/manoirpapineau"
+      }
+    ],
+    "Pointe-au-Père Lighthouse National Historic Site": [
+      {
+        "name": "Pointe-au-Père Lighthouse National Historic Site",
+        "lat": 48.517426,
+        "lng": -68.468834,
+        "url": "https://parks.canada.ca/lhn-nhs/qc/pointeaupere"
+      }
+    ],
+    "Sainte-Anne-de-Bellevue Canal National Historic Site": [
+      {
+        "name": "Sainte-Anne-de-Bellevue Canal National Historic Site",
+        "lat": 45.404591,
+        "lng": -73.955921,
+        "url": "https://parks.canada.ca/lhn-nhs/qc/annedebellevue"
+      }
+    ],
+    "Saint-Ours Canal National Historic Site": [
+      {
+        "name": "Saint-Ours Canal National Historic Site",
+        "lat": 45.864729,
+        "lng": -73.146605,
+        "url": "https://parks.canada.ca/lhn-nhs/qc/saintours"
+      }
+    ],
+    "Sir George-Étienne Cartier National Historic Site": [
+      {
+        "name": "Sir George-Étienne Cartier National Historic Site",
+        "lat": 45.511192,
+        "lng": -73.551741,
+        "url": "https://parks.canada.ca/lhn-nhs/qc/etiennecartier"
+      }
+    ],
+    "Sir Wilfrid Laurier National Historic Site": [
+      {
+        "name": "Sir Wilfrid Laurier National Historic Site",
+        "lat": 45.852497,
+        "lng": -73.757696,
+        "url": "https://parks.canada.ca/lhn-nhs/qc/wilfridlaurier"
+      }
+    ],
+    "The Fur Trade at Lachine National Historic Site": [
+      {
+        "name": "The Fur Trade at Lachine National Historic Site",
+        "lat": 45.431429,
+        "lng": -73.675812,
+        "url": "https://parks.canada.ca/lhn-nhs/qc/lachine"
+      }
+    ],
+    "Bellevue House National Historic Site": [
+      {
+        "name": "Bellevue House National Historic Site",
+        "lat": 44.22285,
+        "lng": -76.504333,
+        "url": "https://parks.canada.ca/lhn-nhs/on/bellevue"
+      }
+    ],
+    "Bethune Memorial House National Historic Site": [
+      {
+        "name": "Bethune Memorial House National Historic Site",
+        "lat": 44.920933,
+        "lng": -79.37615,
+        "url": "https://parks.canada.ca/lhn-nhs/on/bethune"
+      }
+    ],
+    "Fort George National Historic Site": [
+      {
+        "name": "Fort George National Historic Site",
+        "lat": 43.251933,
+        "lng": -79.063117,
+        "url": "https://parks.canada.ca/lhn-nhs/on/fortgeorge"
+      }
+    ],
+    "Fort Malden National Historic Site": [
+      {
+        "name": "Fort Malden National Historic Site",
+        "lat": 42.1079,
+        "lng": -83.112417,
+        "url": "https://parks.canada.ca/lhn-nhs/on/malden"
+      }
+    ],
+    "Fort St. Joseph National Historic Site": [
+      {
+        "name": "Fort St. Joseph National Historic Site",
+        "lat": 46.0648557,
+        "lng": -83.9475307,
+        "url": "https://parks.canada.ca/lhn-nhs/on/stjoseph"
+      }
+    ],
+    "Fort Wellington National Historic Site": [
+      {
+        "name": "Fort Wellington National Historic Site",
+        "lat": 44.713266,
+        "lng": -75.508607,
+        "url": "https://parks.canada.ca/lhn-nhs/on/wellington"
+      }
+    ],
+    "HMCS Haida National Historic Site": [
+      {
+        "name": "HMCS Haida National Historic Site",
+        "lat": 43.275298,
+        "lng": -79.85535,
+        "url": "https://parks.canada.ca/lhn-nhs/on/haida"
+      }
+    ],
+    "Laurier House National Historic Site": [
+      {
+        "name": "Laurier House National Historic Site",
+        "lat": 45.427759,
+        "lng": -75.677976,
+        "url": "https://parks.canada.ca/lhn-nhs/on/laurier"
+      }
+    ],
+    "Queenston Heights National Historic Site": [
+      {
+        "name": "Queenston Heights National Historic Site",
+        "lat": 43.160074,
+        "lng": -79.052923,
+        "url": "https://parks.canada.ca/lhn-nhs/on/queenston"
+      }
+    ],
+    "Rideau Canal National Historic Site": [
+      {
+        "name": "Rideau Canal National Historic Site",
+        "lat": 44.897311,
+        "lng": -76.020767,
+        "url": "https://parks.canada.ca/lhn-nhs/on/rideau"
+      }
+    ],
+    "Sault Ste. Marie Canal National Historic Site": [
+      {
+        "name": "Sault Ste. Marie Canal National Historic Site",
+        "lat": 46.513007,
+        "lng": -84.349479,
+        "url": "https://parks.canada.ca/lhn-nhs/on/ssmarie"
+      }
+    ],
+    "Trent–Severn Waterway National Historic Site": [
+      {
+        "name": "Trent-Severn Waterway National Historic Site",
+        "lat": 44.53815,
+        "lng": -78.54465,
+        "url": "https://parks.canada.ca/lhn-nhs/on/trentsevern"
+      }
+    ],
+    "Woodside National Historic Site": [
+      {
+        "name": "Woodside National Historic Site",
+        "lat": 43.46367,
+        "lng": -80.480833,
+        "url": "https://parks.canada.ca/lhn-nhs/on/woodside"
+      }
+    ],
+    "Lower Fort Garry National Historic Site": [
+      {
+        "name": "Lower Fort Garry National Historic Site",
+        "lat": 50.109699,
+        "lng": -96.935293,
+        "url": "https://parks.canada.ca/lhn-nhs/mb/fortgarry"
+      }
+    ],
+    "Prince of Wales Fort National Historic Site": [
+      {
+        "name": "Prince of Wales Fort National Historic Site",
+        "lat": 58.796973,
+        "lng": -94.213579,
+        "url": "https://parks.canada.ca/lhn-nhs/mb/prince"
+      }
+    ],
+    "Riel House National Historic Site": [
+      {
+        "name": "Riel House National Historic Site",
+        "lat": 49.819232,
+        "lng": -97.136242,
+        "url": "https://parks.canada.ca/lhn-nhs/mb/riel"
+      }
+    ],
+    "The Forks National Historic Site": [
+      {
+        "name": "The Forks National Historic Site",
+        "lat": 49.888183,
+        "lng": -97.127171,
+        "url": "https://parks.canada.ca/lhn-nhs/mb/forks"
+      }
+    ],
+    "York Factory National Historic Site": [
+      {
+        "name": "York Factory National Historic Site",
+        "lat": 57.002805,
+        "lng": -92.30474,
+        "url": "https://parks.canada.ca/lhn-nhs/mb/yorkfactory"
+      }
+    ],
+    "Batoche National Historic Site": [
+      {
+        "name": "Batoche National Historic Site",
+        "lat": 52.753665,
+        "lng": -106.111193,
+        "url": "https://parks.canada.ca/lhn-nhs/sk/batoche"
+      }
+    ],
+    "Fort Battleford National Historic Site": [
+      {
+        "name": "Fort Battleford National Historic Site",
+        "lat": 52.72671,
+        "lng": -108.29514,
+        "url": "https://parks.canada.ca/lhn-nhs/sk/battleford"
+      }
+    ],
+    "Fort Walsh National Historic Site": [
+      {
+        "name": "Fort Walsh National Historic Site",
+        "lat": 49.572802,
+        "lng": -109.881435,
+        "url": "https://parks.canada.ca/lhn-nhs/sk/walsh"
+      }
+    ],
+    "Motherwell Homestead National Historic Site": [
+      {
+        "name": "Motherwell Homestead National Historic Site",
+        "lat": 50.71892,
+        "lng": -103.4244,
+        "url": "https://parks.canada.ca/lhn-nhs/sk/motherwell"
+      }
+    ],
+    "Banff Park Museum National Historic Site": [
+      {
+        "name": "Banff Park Museum National Historic Site",
+        "lat": 51.173769,
+        "lng": -115.571671,
+        "url": "https://parks.canada.ca/lhn-nhs/ab/banff"
+      }
+    ],
+    "Bar U Ranch National Historic Site": [
+      {
+        "name": "Bar U Ranch National Historic Site",
+        "lat": 50.422812,
+        "lng": -114.245099,
+        "url": "https://parks.canada.ca/lhn-nhs/ab/baru"
+      }
+    ],
+    "Cave and Basin National Historic Site": [
+      {
+        "name": "Cave and Basin National Historic Site",
+        "lat": 51.169388,
+        "lng": -115.590794,
+        "url": "https://parks.canada.ca/lhn-nhs/ab/caveandbasin"
+      }
+    ],
+    "Rocky Mountain House National Historic Site": [
+      {
+        "name": "Rocky Mountain House National Historic Site",
+        "lat": 52.361379,
+        "lng": -114.970761,
+        "url": "https://parks.canada.ca/lhn-nhs/ab/rockymountain"
+      }
+    ],
+    "Chilkoot Trail National Historic Site": [
+      {
+        "name": "Chilkoot Trail National Historic Site",
+        "lat": 59.767291,
+        "lng": -135.110395,
+        "url": "https://parks.canada.ca/lhn-nhs/yt/chilkoot"
+      }
+    ],
+    "Fort Langley National Historic Site": [
+      {
+        "name": "Fort Langley National Historic Site",
+        "lat": 49.168833,
+        "lng": -122.573067,
+        "url": "https://parks.canada.ca/lhn-nhs/bc/langley"
+      }
+    ],
+    "Fort Rodd Hill/Fisgard Lighthouse National Historic Sites": [
+      {
+        "name": "Fort Rodd Hill National Historic Site",
+        "lat": 48.430429,
+        "lng": -123.447934,
+        "url": "https://parks.canada.ca/lhn-nhs/bc/fortroddhill"
+      },
+      {
+        "name": "Fisgard Lighthouse National Historic Site",
+        "lat": 48.430429,
+        "lng": -123.447934,
+        "url": "https://parks.canada.ca/lhn-nhs/bc/fortroddhill"
+      }
+    ],
+    "Fort St. James National Historic Site": [
+      {
+        "name": "Fort St. James National Historic Site",
+        "lat": 54.4395351465807,
+        "lng": -124.255602355581,
+        "url": "https://parks.canada.ca/lhn-nhs/bc/stjames"
+      }
+    ],
+    "Gulf of Georgia Cannery National Historic Site": [
+      {
+        "name": "Gulf of Georgia Cannery National Historic Site",
+        "lat": 49.124967,
+        "lng": -123.18655,
+        "url": "https://parks.canada.ca/lhn-nhs/bc/georgia"
+      }
+    ],
+    "Rogers Pass National Historic Site": [
+      {
+        "name": "Rogers Pass National Historic Site",
+        "lat": 51.301457,
+        "lng": -117.521328,
+        "url": "https://parks.canada.ca/lhn-nhs/bc/rogers"
+      }
+    ],
+    "Klondike National Historic Sites": [
+      {
+        "name": "Klondike National Historic Sites",
+        "lat": 64.0627397,
+        "lng": -139.4305671,
+        "url": "https://parks.canada.ca/lhn-nhs/yt/klondike"
+      }
+    ],
+    "S.S. Klondike National Historic Site": [
+      {
+        "name": "S.S. Klondike National Historic Site",
+        "lat": 60.71329,
+        "lng": -135.048121,
+        "url": "https://parks.canada.ca/lhn-nhs/yt/ssklondike"
+      }
+    ],
+    "Province House National Historic Site": [
+      {
+        "name": "Province House National Historic Site",
+        "lat": 46.234859,
+        "lng": -63.126083,
+        "url": "https://parks.canada.ca/lhn-nhs/pe/provincehouse"
+      }
+    ],
+    "Prince of Wales Tower National Historic Site": [
+      {
+        "name": "Prince of Wales Tower National Historic Site",
+        "lat": 44.621483,
+        "lng": -63.569698,
+        "url": "https://parks.canada.ca/lhn-nhs/ns/prince"
+      }
+    ],
+    "St. Peter's Canal National Historic Site": [
+      {
+        "name": "St. Peters Canal National Historic Site",
+        "lat": 45.652382,
+        "lng": -60.870755,
+        "url": "https://parks.canada.ca/lhn-nhs/ns/stpeters"
+      }
+    ],
+    "Battle of the Windmill National Historic Site": [
+      {
+        "name": "Battle of the Windmill National Historic Site",
+        "lat": 44.721236,
+        "lng": -75.487364,
+        "url": "https://parks.canada.ca/lhn-nhs/on/windmill"
+      }
+    ],
+    "St. Andrew's Rectory National Historic Site": [
+      {
+        "name": "St. Andrew's Rectory National Historic Site",
+        "lat": 50.066484,
+        "lng": -96.977874,
+        "url": "https://parks.canada.ca/lhn-nhs/mb/standrews"
+      }
+    ],
+    "Jasper Park Information Centre National Historic Site": [
+      {
+        "name": "Jasper Park Information Centre National Historic Site",
+        "lat": 52.877293,
+        "lng": -118.080772,
+        "url": "https://parks.canada.ca/lhn-nhs/ab/jasperinformation"
+      }
+    ]
+  }
+}

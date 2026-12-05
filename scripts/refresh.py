@@ -1,5 +1,6 @@
 """Discover and combine Parks Canada attendance CSVs from the federal catalogue."""
 import csv
+import locations
 from io import StringIO
 import json
 import re
@@ -64,3 +65,9 @@ def refresh():
 
 if __name__ == "__main__":
     refresh()
+    try:
+        locations.refresh()
+    except (OSError, ValueError) as exc:
+        if not locations.OUTPUT.exists():
+            raise
+        print(f"::warning::Keeping previously dated park points. {exc}")

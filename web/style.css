@@ -27,3 +27,53 @@ footer{border-top:1px solid var(--line);border-bottom:none;padding-top:15px;marg
 .series::before{content:"";display:inline-block;width:1.5rem;border-top:3px solid #00665f;vertical-align:middle;margin-right:.4rem}
 .series-1::before{border-color:#a84417;border-top-style:dashed}.year-bar{font-size:.85rem;margin:.5rem 0}
 .track{background:#e7ebe2;height:.55rem;max-width:37rem;margin:.2rem 0}.track>div{height:100%}
+
+/* Lake blue and rust carry through to the two chart series. */
+:root{--paper:#f4f7fa;--ink:#112e48;--line:#bccdd8;--accent:#07566b;--wash:#d9efed}
+main{max-width:1100px}
+nav a:first-child{margin-right:auto}
+header{max-width:none;margin:22px 0;display:flex;align-items:center;gap:clamp(18px,3vw,38px);padding:clamp(18px,3vw,32px);background:#10344b;color:#fff9ea;border-radius:12px}
+header img{width:23%;height:auto;border-radius:8px}
+header .eyebrow{font:bold .82rem/1.4 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:#ffc27a}
+h1{font-size:clamp(36px,5.3vw,64px);letter-spacing:-.04em}
+header p{font-size:clamp(16px,1.8vw,19px);max-width:62ch}
+header .small{color:#c1e1eb;margin:0}
+#nearby,#explore{scroll-margin:1rem}
+#nearby{background:white;border:1px solid var(--line);border-radius:10px;padding:clamp(14px,2.6vw,26px)}
+#nearby h2{margin:0 0 .7rem}
+.town-line{display:flex;align-items:flex-end;gap:.75rem;flex-wrap:wrap}
+button,input{font:inherit;color:inherit;border-radius:5px;padding:.55rem .85rem;min-height:44px;border:1px solid #688192}
+button{cursor:pointer;font-weight:650;color:white;background:#07566b;border-color:#07566b}
+button:hover{background:#10344b}
+:focus-visible{outline:3px solid #cb5813;outline-offset:3px}
+#nearby details{border:0;margin:.5rem 0 0;padding:0;font-size:.93rem}
+#nearby summary{color:var(--accent);padding:.45rem 0}
+#nearby .small{margin:.3rem 0}
+#near-status:empty,#matches:empty{display:none}
+#matches{list-style:none;margin:0;padding:0}
+#matches li{display:grid;grid-template-columns:minmax(0,1fr) 10rem auto;gap:1rem;align-items:center;border-top:1px solid var(--line);padding:.85rem 0}
+#matches li>div:first-child>a:first-child{display:block;font-weight:700}
+#matches li>div:first-child>a:last-child,#matches small{font-size:.85rem}
+#matches strong{display:block;font-size:1.16rem;font-variant-numeric:tabular-nums}
+#matches li>div:last-child{display:flex;gap:.4rem;flex-wrap:wrap}
+#matches button{font-size:.9rem;background:white;color:var(--accent)}
+#matches button:hover{background:var(--wash)}
+.metric:last-child{background:#fce4cf;border-color:#a84417}
+.metric{min-width:0;overflow-wrap:anywhere}
+.controls label:last-child{flex:0 1 145px}
+.plots{background:white;padding:0 1rem 1rem;border:1px solid var(--line);border-radius:10px}
+.examples{font-size:.95rem}
+@media(max-width:750px){
+  #matches li{grid-template-columns:1fr;gap:.4rem}
+  #matches strong{display:inline;margin-right:.32rem}
+}
+@media(max-width:560px){
+  header{display:block}
+  header img{float:right;width:25%;margin:0 0 .4rem .65rem}
+  nav{font-size:.88rem;gap:.5rem}
+  nav a:first-child{flex-basis:100%}
+  .town-line button{width:100%}
+  .plots{padding:0 .5rem .75rem}
+  .metric{flex-basis:100%}
+  .controls label:last-child{flex:auto}
+}

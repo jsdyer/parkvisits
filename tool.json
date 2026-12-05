@@ -1,7 +1,7 @@
 {
   "id": "parkvisits",
   "title": "Park Visits",
-  "description": "Compare annual Parks Canada attendance for two sites, or start with a pair of national parks in the same province.",
+  "description": "Find Parks Canada sites near a town or your location. Compare annual visitor counts at national parks, marine parks and historic sites.",
   "category": "explorers",
   "tags": [
     "places",

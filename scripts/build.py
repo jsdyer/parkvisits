@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build a browser tool using Python's standard library; no network required."""
 from profiles import publish_profiles
+from result_pages import slug
 from html import escape
 import json
 from pathlib import Path
@@ -59,9 +60,21 @@ def build(root=ROOT):
             if placeholder not in page:
                 raise ValueError(f"Missing template placeholder: {placeholder}")
             page = page.replace(placeholder, escape(tool[key], quote=True))
+        edition = json.loads((stage / "data/edition.json").read_text())
+        page = page.replace("{{COVERAGE}}", escape(
+            f"{len(edition['sites'])} attendance records · Fiscal years {edition['start']} to {edition['end']}"))
+        nearby = json.loads((stage / "data/locations.json").read_text())
+        nearby["towns"] = json.loads((stage / "data/towns.json").read_text())
+        nearby["points"] = {name: points for name, points in nearby["points"].items()
+                            if any(type(v) is int for v in edition["sites"].get(name, {}).values())}
+        nearby["paths"] = {name: slug(name) for name in nearby["points"]}
+        (stage / "data/nearby.json").write_text(json.dumps(nearby, ensure_ascii=False))
         if re.search(r"\{\{[A-Z_]+\}\}", page):
             raise ValueError("Unresolved template placeholder in web/index.html")
         publish_profiles(stage, tool)
+        for path in nearby["paths"].values():
+            if not (stage / "places" / path / "index.html").exists():
+                raise ValueError("Missing nearby history page")
         index.write_text(page, encoding="utf-8")
         (stage / ".nojekyll").touch()
         if output.exists():

@@ -3,12 +3,20 @@
 Compare annual attendance at national parks, marine parks and historic sites across Canada. [Open the tool](https://coolcode.ca/parkvisits/).
 
 <!-- coolcode:guide -->
-Choose a regional pair such as Banff and Jasper or Fundy and Kouchibouguac to see their latest comparable counts, then open the same parks and year in the chart. You can change either park and share the resulting URL. The annual tables distinguish reporting gaps, temporary closures and recorded zeros.
+Choose a town such as Langley or Halifax, enter coordinates or allow a one-time device location lookup. The nearest matched sites show the latest fiscal year, including reporting gaps. Open an attendance history or set either side of the comparison chart. Distances use published map points and can differ substantially from travel distances. Annual counts include repeat visits.
 <!-- /coolcode:guide -->
 
 [Browse annual attendance by park and historic site](https://coolcode.ca/parkvisits/places/). The offline Pages build writes a dated HTML result for each qualifying record and lists it in the project sitemap. New records are published with the next successful data build.
 
 [Browse regional park pairs](https://coolcode.ca/parkvisits/comparisons/). These nine curated pairs rebuild from the same edition. Each comparison uses the most recent fiscal year with numeric counts for both parks and identifies newer reporting gaps. Site locations follow the [Parks Canada directory](https://parks.canada.ca/pn-np).
+
+## Nearby visits
+
+[Try Langley](https://coolcode.ca/parkvisits/?town=Langley%2C+BC#nearby) or [choose your own starting point](https://coolcode.ca/parkvisits/#nearby). Town presets in `web/data/towns.json` are approximate centres in decimal degrees, latitude first. Add another name and coordinate pair there and rebuild. The optional town link names an example. Entered coordinates and browser positions stay in memory and are never written into the address or sent to CoolCode. Browser location services may contact their providers. Selecting a comparison adds the site names and fiscal year to the address.
+
+The nearby list uses points published in the [Parks Canada directory](https://parks.canada.ca/voyage-travel/recherche-tous-parks-all?wbdisable=true) under its [terms](https://parks.canada.ca/termes-terms). Each row links to a Parks Canada location and the full attendance record. Distances follow a great circle to the representative point. For combined attendance, the nearer matched point determines the distance and the label identifies the combined count. A point can lie far from a park entrance or boundary. Only matched records with at least one numeric year enter the list. The latest fiscal year can be unavailable even when earlier years have counts.
+
+The monthly attendance refresh also updates `web/data/locations.json`. Run `python3 scripts/locations.py` to refresh just the directory. Matching requires one unique point per normalized name, with reviewed name variants and paired sites in `ALIASES`. Leave ambiguous and incomplete matches out. A failed directory check keeps the previous dated map and logs a warning. Review dropped names before accepting replacements. The offline build generates nearby history links using the same paths as the site pages.
 
 ## Sources and interpretation
 
