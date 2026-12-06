@@ -46,6 +46,9 @@ def main():
                 page.screenshot(path=str(screenshots / "mobile.png"), full_page=True)
                 root = f"http://127.0.0.1:{server.server_port}/example-tool/"
                 page.goto(root + "places/ivvavik-national-park/")
+                assert page.locator(".visit-track").count() > 0
+                assert page.locator(".visits tbody a").first.get_attribute("href").startswith("https://")
+                assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
                 href = page.locator('a[href*="?first="]').get_attribute("href")
                 page.goto(root + "?" + urlsplit(href).query)
                 page.locator("#explore").wait_for()

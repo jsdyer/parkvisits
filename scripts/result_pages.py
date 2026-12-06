@@ -29,7 +29,9 @@ def page(url, title, intro, navigation, body):
 <html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)} · CoolCode</title><meta name="description" content="{escape(intro, quote=True)}">
 <link rel="canonical" href="{escape(url, quote=True)}"><link rel="stylesheet" href="/assets/desk.css">
-<link rel="icon" href="/parkvisits/park.png"></head><body><a class="skip" href="#main">Skip to results</a>
+<meta property="og:title" content="{escape(title, quote=True)}"><meta property="og:description" content="{escape(intro, quote=True)}">
+<meta property="og:url" content="{escape(url, quote=True)}"><meta property="og:type" content="website">
+<link rel="stylesheet" href="/parkvisits/places.css"><link rel="icon" href="/parkvisits/park.png"></head><body><a class="skip" href="#main">Skip to results</a>
 <header><div class="bar"><a class="brand" href="/">CoolCode.ca</a><nav>{navigation}</nav></div></header>
 <main id="main"><h1>{escape(title)}</h1><p>{escape(intro)}</p>{body}</main></body></html>"""
 

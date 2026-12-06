@@ -3,13 +3,44 @@ from html import escape
 import json
 from urllib.parse import urlencode
 from comparisons import publish_comparisons
-from result_pages import link, publish, slug, table, write_sitemap
+from result_pages import link, publish, slug, write_sitemap
 
 STATUS = {"UR": "Unable to report", "TC": "Temporarily closed", "Blank": "Blank in source"}
 
 
 def visits(value):
     return f"{value:,}" if isinstance(value, int) else STATUS.get(value, "No entry")
+
+
+def attendance(history, years, sources):
+    numeric = [y for y in years if isinstance(history.get(y), int)]
+    peak = max(history[y] for y in numeric)
+    peaks = ", ".join(y for y in numeric if history[y] == peak)
+    rows = []
+    for year in years:
+        if year not in history:
+            continue
+        count = history[year]
+        mark = ""
+        if isinstance(count, int):
+            width = count * 100 / peak if peak else 0
+            mark = f'<span class="visit-track" aria-hidden="true"><i style="width:{width:.4f}%"></i></span>'
+        source = link(sources[year], year) if year in sources else escape(year)
+        rows.append(f'<tr><th scope="row">{source}</th><td>{visits(count)}{mark}</td></tr>')
+    return (f'<h2 id="history">Annual visits</h2><p>Highest attendance in the {len(numeric)} fiscal {"years" if len(numeric) != 1 else "year"} with reported counts '
+            f'· <strong>{visits(peak)}</strong> in {escape(peaks)}.</p>'
+            '<p>Each bar starts at zero. Follow a fiscal year to its Parks Canada file. '
+            'Years without a count have no bar.</p><table class="visits"><caption>Attendance by April–March fiscal year</caption>'
+            '<thead><tr><th scope="col">Fiscal year</th><th scope="col">Recorded visits</th></tr></thead>'
+            '<tbody>' + ''.join(rows) + '</tbody></table>')
+
+
+def change(current, previous, year):
+    delta = current - previous
+    if not delta:
+        return f" That matches {year}."
+    percent = f" ({abs(delta) / previous:.1%})" if previous else ""
+    return f" That was {abs(delta):,} {'more' if delta > 0 else 'fewer'} visits{percent} than in {year}."
 
 
 def publish_profiles(stage, tool):
@@ -27,14 +58,13 @@ def publish_profiles(stage, tool):
         if year != years[0]:
             intro += f" The entry for {years[0]} reads “{visits(history.get(years[0]))}”."
         previous = years.index(year) + 1
-        comparison = ""
+
         if previous < len(years) and isinstance(history.get(years[previous]), int):
             prior = years[previous]
-            comparison = f'<p>The preceding fiscal year, {prior}, had {visits(history[prior])} visits.</p>'
-        rows = [(y, visits(history.get(y))) for y in years if y in history]
-        body = comparison + table("Attendance by April–March fiscal year", ["Fiscal year", "Recorded visits"], rows)
+            intro += change(history[year], history[prior], prior)
         query = urlencode({"first": place, "year": year})
-        body += '<p>' + link(tool["url"] + "?" + query, "Compare this place with another park or historic site") + '</p>'
+        body = '<p class="compare-place">' + link(tool["url"] + "?" + query, "Compare this place with another park or historic site") + '</p>'
+        body += attendance(history, years, data["sources"])
         body += (f'<h2>Source and coverage</h2><p>Retrieved {escape(data["retrieved"])}. '
                  'Each visit counts separately, including repeat visits. A published zero is retained. '
                  'Parks Canada uses different attendance measures across places.</p><p>'

@@ -1,0 +1,10 @@
+/* Keep fiscal years and their source files readable alongside the counts. */
+main { max-width: 54rem; margin-inline: auto; overflow-wrap: anywhere }
+header .bar, header nav { flex-wrap: wrap; height: auto }
+.compare-place a { display: inline-block; padding: .75rem 1rem; background: #145347; color: white; border-radius: .45rem }
+.visits { width: 100%; table-layout: fixed; font-variant-numeric: tabular-nums }
+.visits th:first-child { width: 33% }
+.visits td, .visits th { text-align: left; white-space: normal; padding: .65rem }
+.visits tbody tr:hover { background: #71827618 }
+.visit-track { display: block; background: #7a918533; margin-top: .25rem }
+.visit-track i { display: block; height: .6rem; background: #178169; print-color-adjust: exact }

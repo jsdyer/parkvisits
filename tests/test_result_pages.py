@@ -23,3 +23,14 @@ class ResultPageTests(unittest.TestCase):
             self.assertIn("A &amp; B results", page)
             self.assertIn("Observed value &lt; 1", page)
             self.assertIn(f'rel="canonical" href="{url}new-item/"', page)
+
+class AttendanceTests(unittest.TestCase):
+    def test_gaps_ties_zero_and_source_links(self):
+        from profiles import attendance, change
+        history = {"new": 40, "gap": "UR", "old": 40, "zero": 0}
+        html = attendance(history, list(history), {"new": "https://example.org/file"})
+        self.assertEqual(html.count('class="visit-track"'), 3)
+        self.assertIn("new, old", html)
+        self.assertIn('href="https://example.org/file"', html)
+        self.assertNotIn("%", change(10, 0, "prior"))
+        self.assertIn("50.0%", change(10, 20, "prior"))
