@@ -1,12 +1,16 @@
 {
   "id": "parkvisits",
   "title": "Park Visits",
-  "description": "Find Parks Canada sites near a town or your location. Compare annual visitor counts at national parks, marine parks and historic sites.",
+  "description": "Find Parks Canada sites near you, compare annual visits and explore commercial filming fees, park revenue and federal funding.",
   "category": "explorers",
   "tags": [
     "places",
     "parks",
-    "attendance"
+    "attendance",
+    "commercial filming fees",
+    "Parks Canada revenue",
+    "park leases",
+    "federal funding"
   ],
   "icon": "landmark",
   "url": "/parkvisits/",
@@ -15,7 +19,7 @@
   "access": "browser",
   "data_info": {
     "mode": "snapshot",
-    "detail": "Parks Canada publishes fiscal-year visits for each place, including reporting gaps and temporary closures.",
+    "detail": "Parks Canada publishes attendance by place, agency financial statements and local film permit schedules. The financial examples have separate review dates.",
     "cadence": "Monthly",
     "probes": [
       {

@@ -35,6 +35,18 @@ class BuildTests(unittest.TestCase):
         self.assertFalse((self.root / "dist/private.txt").exists())
         self.assertTrue((self.root / "dist/.nojekyll").exists())
 
+    def test_finance_page_is_indexed_and_linked_from_sites(self):
+        build(self.root)
+        site=self.root/'dist'
+        url='https://coolcode.ca/parkvisits/money/'
+        html=(site/'money/index.html').read_text()
+        self.assertIn(f'rel="canonical" href="{url}"',html)
+        self.assertIn(url,(site/'sitemap.xml').read_text())
+        self.assertIn('money/?site=banff#film',(site/'places/banff-national-park/index.html').read_text())
+        self.assertIn('money/#revenue',(site/'places/ivvavik-national-park/index.html').read_text())
+        self.assertIn('Wapusk',html)
+        self.assertIn('$1,767.75',html)
+
     def test_url_matches_tool_id(self):
         self.edit(url="/different/")
         with self.assertRaises(ValueError): metadata(self.root)

@@ -1,0 +1,39 @@
+{
+  "reviewed": "2026-12-06",
+  "statement": "https://parks.canada.ca/agence-agency/dp-pd/ef-fs/etats-financiers-financial-statements-2025-2026",
+  "context": "https://parks.canada.ca/agence-agency/bib-lib/rapports-reports/impact-economique-economic-impact/impact-economique-2025-2026-economic-impact",
+  "accountsThousands": {
+    "2024-25": {"entry":106287,"rent":42248,"recreation":46512,"revenue":225008,"expenses":1409848,"funding":1212011,"cash":1138270},
+    "2025-26": {"entry":70390,"rent":53117,"recreation":31087,"revenue":194268,"expenses":1398826,"funding":1193815,"cash":1188235}
+  },
+  "leaseThousands": {"2027":29277,"2028":29796,"2029":29501,"2030":28552,"2031":28129,"2032 and later":580974},
+  "sites": {
+    "fort": {
+      "reviewBy":"2028-01-01",
+      "place":"Fort Rodd Hill/Fisgard Lighthouse National Historic Sites",
+      "label":"Fort Rodd Hill and Fisgard Lighthouse, BC",
+      "url":"https://parks.canada.ca/lhn-nhs/bc/fortroddhill/info/permis-permits/tournage-filming",
+      "period":"1 January 2026 to 31 December 2027",
+      "note":"The sites also list $510 for overnight parking and $52.25 per hour for overtime. Staff time beyond regular hours can add costs. Discounts may apply.",
+      "tiers":[[1,17725,58925],[7,44200,117875],[16,88400,176775],[31,294600,235725],[100,353550,294600]]
+    },
+    "banff": {
+      "reviewBy":"2027-04-01",
+      "place":"Banff National Park",
+      "label":"Banff, Alberta",
+      "url":"https://parks.canada.ca/pn-np/ab/banff/info/permis-permit",
+      "period":"Banff permit page reviewed 6 December 2026",
+      "note":"Banff lists different application amounts from the other two pages for crews of 16–30 and 100 or more. This example uses Banff’s own figures. Confirm with the park. Seasonal restrictions apply at popular locations including Moraine Lake.",
+      "tiers":[[1,17725,58925],[7,44200,117875],[16,84400,176775],[31,294600,235725],[100,353500,294600]]
+    },
+    "wapusk": {
+      "reviewBy":"2027-04-01",
+      "place":"Wapusk National Park",
+      "label":"Wapusk, Manitoba",
+      "url":"https://parks.canada.ca/pn-np/mb/wapusk/info/permis-permit",
+      "period":"2026–27",
+      "note":"Parks Canada assesses the project, location and crew. Discounts may apply. Insurance and access arrangements can also affect a production’s budget.",
+      "tiers":[[1,17725,58925],[7,44200,117875],[16,88400,176775],[31,294600,235725],[100,353550,294600]]
+    }
+  }
+}

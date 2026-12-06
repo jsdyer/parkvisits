@@ -3,12 +3,22 @@
 Compare annual attendance at national parks, marine parks and historic sites across Canada. [Open the tool](https://coolcode.ca/parkvisits/).
 
 <!-- coolcode:guide -->
-Choose a town such as Langley or Halifax, enter coordinates or allow a one-time device location lookup. The nearest matched sites show the latest fiscal year, including reporting gaps. Open an attendance history or set either side of the comparison chart. Distances use published map points and can differ substantially from travel distances. Annual counts include repeat visits.
+Choose a town such as Langley or Halifax, enter coordinates or allow a one-time device location lookup. The nearest matched sites show the latest fiscal year, including reporting gaps. Open an attendance history or set either side of the comparison chart. Distances use published map points and can differ substantially from travel distances. Annual counts include repeat visits. Explore what a film crew pays at three sites and compare agency-wide revenue, property leases and government funding with visits.
 <!-- /coolcode:guide -->
 
 [Browse annual attendance by park and historic site](https://coolcode.ca/parkvisits/places/). The offline Pages build writes a dated HTML result for each qualifying record and lists it in the project sitemap. New records are published with the next successful data build.
 
 [Browse regional park pairs](https://coolcode.ca/parkvisits/comparisons/). These nine curated pairs rebuild from the same edition. Each comparison uses the most recent fiscal year with numeric counts for both parks and identifies newer reporting gaps. Site locations follow the [Parks Canada directory](https://parks.canada.ca/pn-np).
+
+## Commercial filming and national accounts
+
+[Try the filming calculator and explore Parks Canada revenue](https://coolcode.ca/parkvisits/money/). The offline build includes the example in the sitemap, links three places directly to their film schedules and links the other place profiles to the national accounts. An example URL names the site, crew size and days. No coordinates enter the calculator.
+
+The example applies one published application fee plus a daily location charge for each day. It assumes full rates. It cannot determine permit eligibility, discounts, taxes or extra charges. The Banff permit page differs from Wapusk and Fort Rodd Hill/Fisgard Lighthouse for the 16–30 and 100+ application amounts. Use the specific site schedule and confirm with the park.
+
+The monthly refresh runs `scripts/film_checks.py` to compare crew bands and prices with the official pages linked in `web/data/money.json`. If a page changes or is unreachable, the status in `web/data/film-checks.json` flags the dated example for review. This checks the table amounts only. Review dates, expiration, application conditions and exceptions separately. After reviewing a change, update the source, period, manual review reminder (`reviewBy`), notes and tiers (minimum crew, application cents, daily cents), run the check again, and adjust examples and tests as necessary.
+
+Review the agency’s new unaudited financial statements each year. Use actual columns in the statement of operations and the future property lease row in note 16(b) for the March 2026 edition. Keep amounts in thousands of nominal CAD. Update both years, the forward schedule, source URLs, review date, text and tests together. Funding includes noncash transfers. Do not attribute agency totals to individual parks. Visits are recalculated from the same fiscal years in the attendance edition. Missing counts remain outside the sum. A later attendance year triggers a reminder on the finance page until its accounts are reviewed.
 
 ## Nearby visits
 

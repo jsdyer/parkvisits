@@ -1,5 +1,6 @@
 """Discover and combine Parks Canada attendance CSVs from the federal catalogue."""
 import csv
+import film_checks
 import locations
 from io import StringIO
 import json
@@ -65,6 +66,7 @@ def refresh():
 
 if __name__ == "__main__":
     refresh()
+    film_checks.refresh()
     try:
         locations.refresh()
     except (OSError, ValueError) as exc:

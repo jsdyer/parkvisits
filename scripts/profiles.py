@@ -2,6 +2,7 @@
 from html import escape
 import json
 from urllib.parse import urlencode
+from money import publish_money
 from comparisons import publish_comparisons
 from result_pages import link, publish, slug, write_sitemap
 
@@ -47,6 +48,8 @@ def publish_profiles(stage, tool):
     data = json.loads((stage / "data/edition.json").read_text())
     years = sorted(data["years"], reverse=True)
     pair_urls, comparisons = publish_comparisons(stage, tool, data, visits)
+    config = json.loads((stage / "data/money.json").read_text())
+    film_sites = {v["place"]: k for k,v in config["sites"].items()}
     records = []
     for place, history in data["sites"].items():
         numeric = [y for y in years if isinstance(history.get(y), int)]
@@ -64,6 +67,10 @@ def publish_profiles(stage, tool):
             intro += change(history[year], history[prior], prior)
         query = urlencode({"first": place, "year": year})
         body = '<p class="compare-place">' + link(tool["url"] + "?" + query, "Compare this place with another park or historic site") + '</p>'
+        if place in film_sites:
+            body += '<p>' + link('../../money/?site=' + film_sites[place] + '#film', 'What would a commercial film crew pay here?') + '</p>'
+        else:
+            body += '<p>' + link('../../money/#revenue', 'Compare visits, revenue and funding across Parks Canada') + '</p>'
         body += attendance(history, years, data["sources"])
         body += (f'<h2>Source and coverage</h2><p>Retrieved {escape(data["retrieved"])}. '
                  'Each visit counts separately, including repeat visits. A published zero is retained. '
@@ -79,4 +86,4 @@ def publish_profiles(stage, tool):
     place_urls = publish(stage, tool, "places", "Parks Canada attendance by park and historic site",
             "Choose a place to see annual visitor counts, reporting gaps and the original Parks Canada release.", records,
             related=(tool["url"] + "comparisons/", "Browse park pairs by province"))
-    write_sitemap(stage, place_urls + pair_urls)
+    write_sitemap(stage, place_urls + pair_urls + [publish_money(stage,tool,data,config)])
