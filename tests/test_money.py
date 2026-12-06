@@ -35,3 +35,14 @@ class FinanceTests(unittest.TestCase):
         self.assertIn('1 of 2 rows numeric',html)
         self.assertIn('rose by 5',html)
         self.assertIn('newer attendance year',html)
+
+    def test_changed_drone_rules_and_unreachable_source(self):
+        from film_checks import rules
+        def fetch(url):
+            if url=='fort':
+                return 'No drones are used. Restricted <b>activity</b> permit. Six people.'
+            if url=='wapusk':
+                raise TimeoutError()
+            return 'Different wording'
+        sites={key:dict(url=key) for key in ('fort','banff','wapusk')}
+        self.assertEqual(rules(sites,fetch),dict(national='review',fort='matched',banff='review',wapusk='unavailable'))

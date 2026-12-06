@@ -65,10 +65,31 @@ def check(sites, fetch=download):
     return statuses
 
 
+def rules(sites,fetch=download):
+    from drones import NATIONAL
+    from html import unescape
+    checks = {
+        'national': (NATIONAL, ['field unit superintendent','recreational','25000','film and photography permit']),
+        'fort': (sites['fort']['url'], ['no drones are used','restricted activity permit','six people']),
+        'banff': (sites['banff']['url'], ['micro-drones','commercial film permit and a restricted activity permit']),
+        'wapusk': (sites['wapusk']['url'], ['aerial filming','additional information and/or permissions'])
+    }
+    result = {}
+    for key,(url,terms) in checks.items():
+        try:
+            page = ' '.join(unescape(re.sub('<[^>]*>', ' ', fetch(url))).lower().split())
+            result[key] = 'matched' if all(term in page for term in terms) else 'review'
+        except (OSError,HTTPException,UnicodeError,ValueError):
+            result[key] = 'unavailable'
+        if result[key]!='matched':
+            print(f"::warning::Review drone guidance at {url}")
+    return result
+
+
 def refresh():
     config = json.loads((DATA/'money.json').read_text())
     now = datetime.now(timezone.utc)
-    dates = {'checked':now.date().isoformat(), 'status':check(config['sites'])}
+    dates = {'checked':now.date().isoformat(), 'status':check(config['sites']), 'rules':rules(config['sites'])}
     (DATA/'film-checks.json').write_text(json.dumps(dates,indent=2)+'\n')
 
 

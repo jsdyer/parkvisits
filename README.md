@@ -3,7 +3,7 @@
 Compare annual attendance at national parks, marine parks and historic sites across Canada. [Open the tool](https://coolcode.ca/parkvisits/).
 
 <!-- coolcode:guide -->
-Choose a town such as Langley or Halifax, enter coordinates or allow a one-time device location lookup. The nearest matched sites show the latest fiscal year, including reporting gaps. Open an attendance history or set either side of the comparison chart. Distances use published map points and can differ substantially from travel distances. Annual counts include repeat visits. Explore what a film crew pays at three sites and compare agency-wide revenue, property leases and government funding with visits.
+Choose a town such as Langley or Halifax, enter coordinates or allow a one-time device location lookup. The nearest matched sites show the latest fiscal year, including reporting gaps. Open an attendance history or set either side of the comparison chart. Distances use published map points and can differ substantially from travel distances. Annual counts include repeat visits. Explore what a film crew pays at three sites and compare agency-wide revenue, property leases and government funding with visits. Check how adding a drone changes the permits a film crew needs.
 <!-- /coolcode:guide -->
 
 [Browse annual attendance by park and historic site](https://coolcode.ca/parkvisits/places/). The offline Pages build writes a dated HTML result for each qualifying record and lists it in the project sitemap. New records are published with the next successful data build.
@@ -11,6 +11,8 @@ Choose a town such as Langley or Halifax, enter coordinates or allow a one-time 
 [Browse regional park pairs](https://coolcode.ca/parkvisits/comparisons/). These nine curated pairs rebuild from the same edition. Each comparison uses the most recent fiscal year with numeric counts for both parks and identifies newer reporting gaps. Site locations follow the [Parks Canada directory](https://parks.canada.ca/pn-np).
 
 ## Commercial filming and national accounts
+
+[Compare drone filming rules](https://coolcode.ca/parkvisits/money/drone-filming/). Review the three local pages and the national drone and aviation guidance when updating scripts/drones.py. Monthly phrase checks flag possible changes and outages. They cannot verify legal meaning.
 
 [Try the filming calculator and explore Parks Canada revenue](https://coolcode.ca/parkvisits/money/). The offline build includes the example in the sitemap, links three places directly to their film schedules and links the other place profiles to the national accounts. An example URL names the site, crew size and days. No coordinates enter the calculator.
 

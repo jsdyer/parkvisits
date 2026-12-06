@@ -1,13 +1,14 @@
 {
   "id": "parkvisits",
   "title": "Park Visits",
-  "description": "Find Parks Canada sites near you, compare annual visits and explore commercial filming fees, park revenue and federal funding.",
+  "description": "Find Parks Canada sites near you, compare annual visits and explore filming fees, drone rules, park revenue and federal funding.",
   "category": "explorers",
   "tags": [
     "places",
     "parks",
     "attendance",
     "commercial filming fees",
+    "drone permits",
     "Parks Canada revenue",
     "park leases",
     "federal funding"

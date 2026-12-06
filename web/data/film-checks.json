@@ -4,5 +4,11 @@
     "fort": "matched",
     "banff": "matched",
     "wapusk": "matched"
+  },
+  "rules": {
+    "national": "matched",
+    "fort": "matched",
+    "banff": "matched",
+    "wapusk": "matched"
   }
 }

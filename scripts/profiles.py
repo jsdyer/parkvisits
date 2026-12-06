@@ -2,6 +2,7 @@
 from html import escape
 import json
 from urllib.parse import urlencode
+from drones import publish_drones
 from money import publish_money
 from comparisons import publish_comparisons
 from result_pages import link, publish, slug, write_sitemap
@@ -86,4 +87,4 @@ def publish_profiles(stage, tool):
     place_urls = publish(stage, tool, "places", "Parks Canada attendance by park and historic site",
             "Choose a place to see annual visitor counts, reporting gaps and the original Parks Canada release.", records,
             related=(tool["url"] + "comparisons/", "Browse park pairs by province"))
-    write_sitemap(stage, place_urls + pair_urls + [publish_money(stage,tool,data,config)])
+    write_sitemap(stage, place_urls + pair_urls + [publish_money(stage,tool,data,config),publish_drones(stage,tool,config)])

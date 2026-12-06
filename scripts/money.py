@@ -1,4 +1,5 @@
 """Render an indexable film permit calculator and matched-year national accounts."""
+from drones import teaser
 from datetime import date
 from html import escape as h
 import json
@@ -34,6 +35,7 @@ def site_card(key,site,checks):
         status += " The next manual review is due. Treat these amounts as historical examples."
     return f'''<article data-site="{key}">
 <h3>{h(site['label'])}</h3>
+{teaser(key)}
 <p>{link(site['url'],'Parks Canada filming rules and rates')} · {h(site['period'])}</p>
 <p class="{'small' if matched and not review_due else 'warning'}">{h(status)} {h(site['note'])}</p>
 <table><caption>Published charges in Canadian dollars</caption>

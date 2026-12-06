@@ -37,3 +37,8 @@ a:focus-visible,input:focus-visible,button:focus-visible,select:focus-visible,su
  .accounts td,.accounts th{font-size:.8rem;padding:.5rem .18rem}
  .accounts td{white-space:nowrap}
 }
+.flight{margin:1rem 0;padding:1rem;background:#fff4dc;border-left:4px solid #b65c1e;border-radius:.4rem;color:#25384a}
+.flight a{color:#084960}
+#examples select{max-width:100%;width:100%}
+#examples h3{margin:.35rem 0}
+#examples small{font-weight:bold;color:#42576b}
