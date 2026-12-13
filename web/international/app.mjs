@@ -338,7 +338,11 @@ async function start() {
     const group = node("optgroup");
     group.label = title;
     group.append(
-      ...[...new Set(items)].sort().map((v) => new Option(v, prefix + v)),
+      ...[...new Set(items)].sort().map((v) => {
+        const shared = available.includes(v) && sleeping.includes(v);
+        const label = shared ? v + (prefix ? " · park services" : " · overnight guide") : v;
+        return new Option(label, prefix + v);
+      }),
     );
     el("stay").append(group);
   }

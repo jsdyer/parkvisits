@@ -170,7 +170,7 @@ def main():
                     assert 'preliminary' in page.inner_text('#caution')
                     page.locator('#slide').press('ArrowLeft')
                     assert page.input_value('#year') == '2024-25'
-                    page.select_option('#stay','Camping')
+                    page.select_option('#stay',value='Camping')
                     assert page.locator('#stays li.chosen').count() > 0
                     page.click('[data-pair=rockies]')
                     page.locator('#mix button').filter(has_text='Campground').click()
