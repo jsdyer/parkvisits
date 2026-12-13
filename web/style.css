@@ -77,3 +77,9 @@ button:hover{background:#10344b}
   .metric{flex-basis:100%}
   .controls label:last-child{flex:auto}
 }
+
+nav a[aria-current=page]{background:var(--accent);color:white;border-radius:.35rem;padding:.35rem .64rem}
+nav a[href$="international/"]{border:1px solid var(--accent);border-radius:.35rem;padding:.3rem .64rem}
+nav a:hover{text-decoration:underline}
+
+@media(min-width:760px){nav{font-size:.88rem;gap:.65rem}}

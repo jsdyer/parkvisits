@@ -4,11 +4,32 @@ Compare annual attendance at national parks, marine parks and historic sites acr
 
 <!-- coolcode:guide -->
 Choose a town such as Langley or Halifax, enter coordinates or allow a one-time device location lookup. The nearest matched sites show the latest fiscal year, including reporting gaps. Open an attendance history or set either side of the comparison chart. Distances use published map points and can differ substantially from travel distances. Annual counts include repeat visits. Explore what a film crew pays at three sites and compare agency-wide revenue, property leases and government funding with visits. Check how adding a drone changes the permits a film crew needs.
+Open Canada vs US and compare Banff with Yellowstone in 2024–25. Move the fiscal-year slider, switch to relative growth or find the closest US visit count. Choose a picnic area or cabin to find matching Canadian sites. Filter the US park’s facilities and check its busiest month.
 <!-- /coolcode:guide -->
 
 [Browse annual attendance by park and historic site](https://coolcode.ca/parkvisits/places/). The offline Pages build writes a dated HTML result for each qualifying record and lists it in the project sitemap. New records are published with the next successful data build.
 
 [Browse regional park pairs](https://coolcode.ca/parkvisits/comparisons/). These nine curated pairs rebuild from the same edition. Each comparison uses the most recent fiscal year with numeric counts for both parks and identifies newer reporting gaps. Site locations follow the [Parks Canada directory](https://parks.canada.ca/pn-np).
+
+## Canada and the United States
+
+[Banff and Yellowstone](https://coolcode.ca/parkvisits/international/?ca=banff-national-park&us=YELL&year=2024-25) recorded 4,230,156 Canadian visits and 4,737,240 US recreation visits respectively from April 2024 through March 2025. Rocky Mountain National Park was closer to Banff in that interval, with 4,152,253 visits. Try [Waterton Lakes and Glacier](https://coolcode.ca/parkvisits/international/?ca=waterton-lakes-national-park&us=GLAC&year=2024-25&scale=index) to see how two neighbouring parks grew from very different starting counts.
+
+### Attendance
+
+The international view uses all Canadian places with numeric attendance, including historic sites. On the US side the comparison covers 63 national parks. The [National Park Service Visitor Use Statistics programme](https://www.nps.gov/subjects/socialscience/visitor-use-statistics-dashboard.htm) reports calendar years. We use its monthly recreation visits via the [Data4ThePeople extract of IRMA public data](https://github.com/Data4ThePeople/NationalParks-public/blob/main/DATASETS.md) and [monthly CSV](https://raw.githubusercontent.com/Data4ThePeople/NationalParks-public/main/data/processed/visits_monthly.csv). See also [NPS Visitor Use Statistics Data Package, 2025](https://doi.org/10.57830/2317666) and the [NPS definitions and release schedule](https://www.nps.gov/subjects/socialscience/statistics-faq.htm). Data4ThePeople supplies the park codes and names. CoolCode builds its own fiscal totals and comparisons. The monthly extract is a secondary source and may lag revisions or new releases.
+
+We add April through March only when all twelve months appear. Missing months remain visible individually. Preliminary US months after December 2025 mark the whole fiscal year with an asterisk. The initial pair opens on its latest shared year through the final calendar cutoff. Latest shared year includes preliminary figures, still requiring complete records. The closest count uses absolute difference for the selected year among reporting US parks, breaking ties alphabetically by code. Relative growth starts at 100 in the first year when both counts were positive. There is no interpolation. Repeat entries, site boundaries and counting practices limit interpretation. For example, Canada reports Mount Revelstoke and Glacier together. The comparison describes volume, without adjusting for park area, visitor capacity or timing within the year.
+
+### Facilities
+
+Canadian stays use the linked options in a copy of [Camping and overnight accommodations at Parks Canada](https://parks.canada.ca/voyage-travel/hebergement-accommodation), by Parks Canada. Service labels are copies of the Facilities and services sections of individual Parks Canada visitor pages. Each list links to the original page by title and includes its check date. See [Parks Canada terms](https://parks.canada.ca/termes-terms). The visitor page collector only covers matched national and marine parks with a published feature list. The accommodation collector also covers some historic sites. Links with error targets and ambiguous name matches are omitted. Selecting a service or overnight option narrows the list of available Canadian sites.
+
+The US side reuses the [Recreation Atlas directory](https://coolcode.ca/recreationatlas/?view=us) derived from the [Recreation Information Database](https://ridb.recreation.gov/download). See its [access agreement](https://ridb.recreation.gov/access-agreement-ridb). The reviewed mapping in `scripts/us-parks.csv` identifies National Park Service recreation areas. Only exact parent area identifiers join facilities, permits and tickets. Channel Islands uses two area records. Kings Canyon and Sequoia share a directory, so listing counts must not be added across parks. Individual listings may include day-use units. Reservation flags describe directory entries. A missing entry tells us nothing about availability.
+
+### Refresh and privacy
+
+Run `python3 scripts/international.py` for the monthly extract, accommodation directory and US listings. Run `python3 scripts/park_services.py` for visitor facilities. Both run within `scripts/refresh.py` on the existing monthly schedule, day 6 at 14:24 UTC. No additional key is required. The collectors keep previously dated results if validation fails, including coverage loss, missing months from previously complete years, an unexpected Grand Canyon 2025 check total or a broken parent-area mapping. Individual stale service lists retain their dates. Advance the final calendar cutoff in `scripts/international.py` after confirming the agency has finalized a new year and the monthly extract reflects it. The offline build serves committed JSON snapshots. Comparison links contain the selected Canadian place, US park, year and chart scale. Text searches and facility filters run locally. The app stores no visitor queries.
 
 ## Commercial filming and national accounts
 

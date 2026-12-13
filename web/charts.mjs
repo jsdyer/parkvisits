@@ -8,7 +8,7 @@ function shape(tag, attributes, text) {
 const format = value => value.toLocaleString('en-CA');
 const compact = new Intl.NumberFormat('en-CA', {notation: 'compact', maximumFractionDigits: 1});
 
-export function plotAttendance(data, places, selected) {
+export function plotAttendance(data, places, selected, {indexed=false, pickYear} = {}) {
   const root = document.getElementById('trend');
   const width = Math.max(290, Math.min(860, root.clientWidth || 680));
   const left = 47, right = width - 14, top = 15, bottom = 204;
@@ -17,7 +17,7 @@ export function plotAttendance(data, places, selected) {
   const ceiling = Math.max(1, ...values);
   const y = value => bottom - value / ceiling * (bottom - top);
   const svg = shape('svg', {viewBox: '0 0 '+width+' 243', role:'img',
-    'aria-label':'Annual visits at '+places.join(' and ')+'. Exact counts and unavailable years appear in the table.'});
+    'aria-label':(indexed?'Annual visit index for ':'Annual visits at ')+places.join(' and ')+'. Exact counts and unavailable years appear in the table.'});
   for (let i = 0; i <= 4; i++) {
     const v = ceiling * i / 4;
     svg.append(shape('line',{x1:left,x2:right,y1:y(v),y2:y(v),stroke:'#d1d8d0'}),
@@ -43,18 +43,26 @@ export function plotAttendance(data, places, selected) {
       if (!Number.isFinite(v)) {start = true; return;}
       path += (start?'M':'L')+x(i)+' '+y(v)+' '; start = false;
       const dot = shape('circle',{cx:x(i),cy:y(v),r:year===selected?4.5:2.3,fill:colors[k]});
-      dot.append(shape('title',{},place+' · '+year+' · '+format(v)+' visits'));
+      dot.append(shape('title',{},place+' · '+year+' · '+format(v)+(indexed?' index points':' visits')));
       markers.push(dot);
     });
     svg.append(shape('path',{d:path,fill:'none',stroke:colors[k],'stroke-width':2.3,'stroke-dasharray':k?'6 3':'none'}), ...markers);
     const v = data.sites[place][selected];
     const bar = document.createElement('div'); bar.className='year-bar';
-    const desc = document.createElement('div'); desc.textContent=place+' · '+document.getElementById('value'+(k+1)).textContent;
+    const desc = document.createElement('div'); desc.textContent=place+' · '+(indexed?(Number.isFinite(v)?format(v)+' index points':'Unavailable'):document.getElementById('value'+(k+1)).textContent);
     const track = document.createElement('div'); track.className='track';
     if (Number.isFinite(v)) {
       const fill=document.createElement('div'); fill.style.width=(100*v/yearMax)+'%'; fill.style.background=colors[k]; track.append(fill);
     }
     bar.append(desc,track); bars.append(bar);
   });
+  if (pickYear) {
+    svg.addEventListener('click', event => {
+      const bounds = svg.getBoundingClientRect();
+      const offset = (event.clientX - bounds.left) * width / bounds.width;
+      const fraction = Math.min(1, Math.max(0, (offset - left)/(right-left)));
+      pickYear(data.years[Math.round(fraction * (data.years.length - 1))]);
+    });
+  }
   root.replaceChildren(svg);
 }

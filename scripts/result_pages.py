@@ -41,7 +41,7 @@ def publish(stage, tool, folder, directory_title, directory_intro, records, rela
     directory = stage / folder
     directory.mkdir()
     directory_url = root + folder + "/"
-    root_link = link(root, tool["title"]) + " " + link(root + "#nearby", "Find nearby sites")
+    root_link = link(root, tool["title"]) + " " + link(root + "#nearby", "Find nearby sites") + " " + link(root + "international/", "Canada vs US")
     nav = root_link + " " + link(directory_url, directory_title)
     urls = [directory_url]
     entries = []

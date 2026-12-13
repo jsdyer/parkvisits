@@ -137,6 +137,53 @@ def main():
                 page.click('[data-pick=research]')
                 assert page.is_visible('[data-case=research]')
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+                for width in (1280, 320):
+                    page.set_viewport_size({"width": width, "height": 940})
+                    page.goto(root)
+                    page.get_by_role('link', name='Canada vs US', exact=True).click()
+                    page.locator('#trend svg').wait_for()
+                    assert page.locator('#ca option').count() > 100
+                    assert page.locator('#us option').count() == 63
+                    page.select_option('#year', '2024-25')
+                    assert '4,230,156' in page.inner_text('#value1')
+                    assert '4,737,240' in page.inner_text('#value2')
+                    assert '507,084' in page.inner_text('#finding')
+                    assert page.locator('#monthly .month').count() == 12
+                    assert 'July' in page.inner_text('#peak')
+                    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+                    page.screenshot(path=str(screenshots / f'international-{width}.png'), full_page=True)
+                    page.locator('#features button').filter(has_text='Picnic area').first.click()
+                    assert page.input_value('#stay') == 'day-Picnic area'
+                    assert 1 < page.locator('#camatch option').count() < page.locator('#ca option').count()
+                    page.click('#similar')
+                    assert page.input_value('#us') == 'ROMO'
+                    assert 'Rocky Mountain' in page.inner_text('#matched')
+                    page.click('[data-pair=border]')
+                    page.select_option('#scale','index')
+                    assert '100' in page.inner_text('#basis')
+                    assert page.input_value('#us') == 'GLAC'
+                    page.reload()
+                    page.locator('#trend svg').wait_for()
+                    assert page.input_value('#ca') == 'Waterton Lakes National Park'
+                    assert page.input_value('#scale') == 'index'
+                    page.select_option('#year','2025-26')
+                    assert 'preliminary' in page.inner_text('#caution')
+                    page.locator('#slide').press('ArrowLeft')
+                    assert page.input_value('#year') == '2024-25'
+                    page.select_option('#stay','Camping')
+                    assert page.locator('#stays li.chosen').count() > 0
+                    page.click('[data-pair=rockies]')
+                    page.locator('#mix button').filter(has_text='Campground').click()
+                    assert page.input_value('#kind') == 'Campground'
+                    page.fill('#term','bridge')
+                    assert 'Bridge Bay' in page.inner_text('#listings')
+                    assert 'bridge' not in page.url
+                    assert page.locator('#listings a').first.get_attribute('href').startswith('https://www.recreation.gov/camping/')
+                    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+                    page.click('#capage')
+                    page.get_by_role('link',name='Compare visits with a US national park').click()
+                    page.locator('#trend svg').wait_for()
+                    assert page.input_value('#ca') == 'Banff National Park'
                 assert not errors, errors
                 browser.close()
             print("Browser checks passed: project subpath, data, filters and mobile layout")

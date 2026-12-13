@@ -68,6 +68,8 @@ def publish_profiles(stage, tool):
             intro += change(history[year], history[prior], prior)
         query = urlencode({"first": place, "year": year})
         body = '<p class="compare-place">' + link(tool["url"] + "?" + query, "Compare this place with another park or historic site") + '</p>'
+        body += '<p>' + link('../../international/?ca=' + slug(place) + '&year=' + year,
+                              'Compare visits with a US national park') + '</p>'
         if place in film_sites:
             body += '<p>' + link('../../money/?site=' + film_sites[place] + '#film', 'What would a commercial film crew pay here?') + '</p>'
         else:
@@ -87,4 +89,8 @@ def publish_profiles(stage, tool):
     place_urls = publish(stage, tool, "places", "Parks Canada attendance by park and historic site",
             "Choose a place to see annual visitor counts, reporting gaps and the original Parks Canada release.", records,
             related=(tool["url"] + "comparisons/", "Browse park pairs by province"))
-    write_sitemap(stage, place_urls + pair_urls + [publish_money(stage,tool,data,config),publish_drones(stage,tool,config)])
+    write_sitemap(stage, place_urls + pair_urls + [
+        "https://coolcode.ca/parkvisits/international/",
+        publish_money(stage, tool, data, config),
+        publish_drones(stage, tool, config),
+    ])

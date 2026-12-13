@@ -65,6 +65,7 @@ def refresh():
 
 
 if __name__ == "__main__":
+    import international
     refresh()
     film_checks.refresh()
     try:
@@ -73,3 +74,18 @@ if __name__ == "__main__":
         if not locations.OUTPUT.exists():
             raise
         print(f"::warning::Keeping previously dated park points. {exc}")
+
+    try:
+        international.collect()
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        if not international.OUTPUT.exists():
+            raise
+        print(f"::warning::Keeping previously dated international comparison. {exc}")
+
+    import park_services
+    try:
+        park_services.collect()
+    except (OSError, ValueError) as exc:
+        if not park_services.OUTPUT.exists():
+            raise
+        print(f"::warning::Keeping previously dated Canadian visitor facilities. {exc}")

@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Compare Canadian and US park visits · Park Visits</title>
+    <meta
+      name="description"
+      content="Compare park visits across Canada and the United States for matching April–March years. Explore busiest months, camping options and visitor facilities."
+    />
+    <link
+      rel="canonical"
+      href="https://coolcode.ca/parkvisits/international/"
+    />
+    <link rel="icon" href="../park.png" />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="./parks.css" />
+    <script
+      defer
+      src="/assets/tool-metrics.js"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script type="module" src="./app.mjs"></script>
+  </head>
+  <body data-tool="parkvisits">
+    <main>
+      <nav>
+        <a href="https://coolcode.ca/">← CoolCode</a><a href="../">Canada</a
+        ><a href="./" aria-current="page">Canada vs US</a
+        ><a href="../#nearby">Nearby sites</a
+        ><a href="../places/">Browse places</a
+        ><a href="../comparisons/">Regional pairs</a
+        ><a href="../money/">Film fees and park revenue</a
+        ><a href="../money/drone-filming/">Drone rules</a>
+      </nav>
+      <header>
+        <img src="../park.webp" width="480" height="480" alt="" />
+        <div>
+          <p class="eyebrow">Park Visits · Canada and the United States</p>
+          <h1>How do park visits compare?</h1>
+          <p>
+            Choose a Canadian park or historic site. Compare its annual visits
+            with a US national park, then explore places to stay and visitor
+            facilities.
+          </p>
+          <p class="small" id="coverage">
+            Both series run from April through March.
+          </p>
+        </div>
+      </header>
+      <noscript
+        >Enable JavaScript to compare parks or
+        <a href="../places/">browse the Canadian histories</a>.</noscript
+      >
+      <p id="status" role="status">Loading park records…</p>
+      <div id="work" hidden>
+        <section class="chooser box" aria-label="Choose parks">
+          <div class="presets">
+            <b>Try a pair</b
+            ><button data-pair="rockies">Banff and Yellowstone</button
+            ><button data-pair="border">Waterton and Glacier</button
+            ><button data-pair="coast">Pacific Rim and Olympic</button
+            ><button data-pair="atlantic">Fundy and Acadia</button>
+          </div>
+          <div class="pick">
+            <label>Canadian site<select id="ca"></select></label>
+            <label>US national park<select id="us"></select></label>
+            <label>April–March<select id="year"></select></label>
+          </div>
+          <div class="actions">
+            <button id="similar">Find the closest visit count</button
+            ><button id="latest">Latest shared year</button
+            ><a href="#facilities">Explore facilities ↓</a
+            ><a id="share">Link to this comparison</a>
+          </div>
+          <p id="matched" class="small" role="status"></p>
+        </section>
+        <section aria-label="Visit counts">
+          <div class="metrics" aria-live="polite">
+            <article class="metric">
+              <span id="label1"></span><strong id="value1"></strong
+              ><span id="change1"></span>
+            </article>
+            <article class="metric">
+              <span id="label2"></span><strong id="value2"></strong
+              ><span id="change2"></span>
+            </article>
+          </div>
+          <p id="finding"></p>
+          <p class="small" id="caution"></p>
+          <div class="plots">
+            <div class="sectionrow">
+              <h2>Annual visits</h2>
+              <label
+                >Show<select id="scale">
+                  <option value="count">Visit counts</option>
+                  <option value="index">Relative growth</option>
+                </select></label
+              >
+            </div>
+            <div id="legend"></div>
+            <p class="small" id="basis"></p>
+            <div id="trend"></div>
+            <label class="slider"
+              >Inspect fiscal year <output id="inspected" for="slide"></output
+              ><input type="range" id="slide" min="0" step="1"
+            /></label>
+            <div id="year-bars"></div>
+            <p class="small" id="finality"></p>
+            <details>
+              <summary>Exact annual counts and Canadian source files</summary>
+              <table id="history"></table>
+            </details>
+          </div>
+        </section>
+        <section class="box" aria-labelledby="season">
+          <h2 id="season">Which months were busiest?</h2>
+          <p id="peak"></p>
+          <div id="monthly"></div>
+          <p class="small">
+            These monthly figures are for the US park only. The Canadian
+            attendance release provides annual counts.
+          </p>
+        </section>
+        <section id="facilities" aria-labelledby="amenities">
+          <h2 id="amenities">Plan a visit</h2>
+          <p id="facilitySelection" aria-live="polite"></p>
+          <p id="dates" class="small"></p>
+          <p class="small">
+            Parks Canada lists visitor services and accommodation options.
+            Recreation.gov lists facilities, permits and activities. These
+            directories differ in scope. Missing entries do not mean an option
+            is unavailable. Check current conditions and reservations with the
+            park.
+          </p>
+          <div class="columns">
+            <article class="box">
+              <p class="eyebrow">Canadian facilities and stays</p>
+              <label
+                >Filter sites by facility or stay<select id="stay">
+                  <option value="">Any Canadian site</option>
+                </select></label
+              >
+              <label
+                >Choose a matching site<select id="camatch"></select
+              ></label>
+              <h3 id="caname"></h3>
+              <div id="features"></div>
+              <h4>Overnight options</h4>
+              <p id="canote" class="small"></p>
+              <ul id="stays"></ul>
+              <p><a id="capage">Canadian attendance history</a></p>
+              <p>
+                <a
+                  href="https://parks.canada.ca/voyage-travel/hebergement-accommodation"
+                  >Parks Canada accommodation guide ↗</a
+                >
+              </p>
+            </article>
+            <article class="box">
+              <p class="eyebrow">US facilities and activities</p>
+              <label
+                >Filter parks by listing type<select id="kind">
+                  <option value="">Any type of listing</option>
+                </select></label
+              >
+              <label
+                >Choose a matching park<select id="usmatch"></select
+              ></label>
+              <h3 id="usname"></h3>
+              <div
+                id="mix"
+                class="presets"
+                role="group"
+                aria-label="Filter these listings by type"
+              ></div>
+              <label
+                >Find in these listings<input
+                  id="term"
+                  type="search"
+                  placeholder="Campground, museum, permit…"
+                  autocomplete="off"
+              /></label>
+              <p id="usnote" class="small" role="status"></p>
+              <ul id="listings"></ul>
+              <p>
+                <a id="atlas">Explore in Recreation Atlas</a> ·
+                <a id="nps">Visit the park website ↗</a>
+              </p>
+            </article>
+          </div>
+          <a href="#work">Compare the selected parks ↑</a>
+        </section>
+        <section id="methods">
+          <h2>How the years line up</h2>
+          <p id="checked"></p>
+          <p>
+            <a id="caSource">Canadian attendance file for the selected year</a>
+            ·
+            <a href="https://open.canada.ca/en/open-government-licence-canada"
+              >Open Government Licence – Canada</a
+            >
+          </p>
+          <p>
+            Each Canadian year runs from April through March. For the same
+            period, we add the 12 monthly recreation visit counts from the
+            <a
+              href="https://www.nps.gov/subjects/socialscience/visitor-use-statistics-dashboard.htm"
+              >US National Park Service</a
+            >
+            using the
+            <a
+              href="https://github.com/Data4ThePeople/NationalParks-public/blob/main/DATASETS.md"
+              >Data4ThePeople monthly extract</a
+            >
+            of IRMA reports. <a id="usSource">Download monthly CSV</a>. These
+            are our fiscal totals. The park service publishes calendar years.
+          </p>
+          <p>
+            A missing month leaves a gap. Published zeros stay zero. Changes
+            require counts in consecutive years and a positive earlier count.
+            The closest match uses the smallest absolute difference for the
+            chosen year among reporting US parks. Individual parks count visits
+            differently. People can return many times. A national historic site,
+            an entire park and a combined attendance area can differ greatly in
+            scale. These figures cannot tell you how crowded a trail will be.
+          </p>
+          <p>
+            Service labels are copies of the linked Facilities and services
+            lists published by Parks Canada. A facility may serve only part of a
+            park. Accommodation links come from a copy of
+            <a
+              href="https://parks.canada.ca/voyage-travel/hebergement-accommodation"
+              >Camping and overnight accommodations at Parks Canada</a
+            >
+            by Parks Canada, available under its
+            <a href="https://parks.canada.ca/termes-terms">terms</a>. US
+            listings are from the
+            <a href="https://ridb.recreation.gov/download"
+              >Recreation Information Database</a
+            >
+            through CoolCode’s Recreation Atlas. See the
+            <a href="https://ridb.recreation.gov/access-agreement-ridb"
+              >RIDB agreement</a
+            >. The listing type and reservation flag come from the directory. A
+            listed unit may be a day-use site. Check the operator’s listing for
+            details.
+          </p>
+          <p>
+            Selections run in your browser. The link includes the places, year
+            and chart scale. Listing searches stay in this tab. Opening a source
+            or directory link can send the selected listing or place name to
+            that site.
+          </p>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

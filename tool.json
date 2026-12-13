@@ -1,7 +1,7 @@
 {
   "id": "parkvisits",
   "title": "Park Visits",
-  "description": "Find Parks Canada sites near you, compare annual visits and explore filming fees, drone rules, park revenue and federal funding.",
+  "description": "Find nearby Canadian parks, compare visits with US national parks and explore facilities, filming fees and revenue.",
   "category": "explorers",
   "tags": [
     "places",
@@ -11,7 +11,14 @@
     "drone permits",
     "Parks Canada revenue",
     "park leases",
-    "federal funding"
+    "federal funding",
+    "Canada vs US",
+    "US National Park Service",
+    "Recreation.gov",
+    "camping",
+    "visitor facilities",
+    "Banff",
+    "Yellowstone"
   ],
   "icon": "landmark",
   "url": "/parkvisits/",
@@ -20,7 +27,7 @@
   "access": "browser",
   "data_info": {
     "mode": "snapshot",
-    "detail": "Parks Canada publishes attendance by place, agency financial statements and local film permit schedules. The financial examples have separate review dates.",
+    "detail": "Parks Canada fiscal years align with monthly US recreation counts. Preliminary US years, directory dates, agency finances and permit schedules are labelled separately.",
     "cadence": "Monthly",
     "probes": [
       {
@@ -44,6 +51,26 @@
         ],
         "end_path": [
           "coverageEnd"
+        ]
+      },
+      {
+        "label": "International comparison checked",
+        "url": "https://coolcode.ca/parkvisits/data/international.json",
+        "path": [
+          "checked"
+        ],
+        "count_at": {
+          "path": [
+            "count"
+          ],
+          "unit": "US national parks"
+        }
+      },
+      {
+        "label": "US facilities export",
+        "url": "https://coolcode.ca/parkvisits/data/international.json",
+        "path": [
+          "exported"
         ]
       }
     ]

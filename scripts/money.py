@@ -110,7 +110,7 @@ def publish_money(stage,tool,data,config):
 <link rel="icon" href="../park.png"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="./money.css">
 <script type="module" src="./money.mjs"></script><script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script>
 </head><body data-tool="parkvisits"><main>
-<nav><a href="../">← Park Visits</a><a href="#film">Film permits</a><a href="#revenue">Revenue and funding</a><a href="../places/">Park attendance</a></nav>
+<nav><a href="../">← Park Visits</a><a href="../international/">Canada vs US</a><a href="#film">Film permits</a><a href="#revenue">Revenue and funding</a><a href="../places/">Park attendance</a></nav>
 <header><img src="../park.webp" alt="" width="480" height="480"><div><p class="eyebrow">Park Visits · Canadian dollars</p>
 <h1>What do companies pay to film in a national park?</h1>
 <p>One more person can change the fee for every day of a shoot. At Fort Rodd Hill and Fisgard Lighthouse, a three-day example jumps from $1,945 to $3,978.25 when the seventh person joins.</p></div></header>

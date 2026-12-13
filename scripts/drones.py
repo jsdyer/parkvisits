@@ -45,7 +45,7 @@ def publish_drones(stage,tool,config):
 <meta property="og:description" content="{intro}"><meta property="og:type" content="article">
 <link rel="icon" href="../../park.png"><link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../money.css">
 <script type="module" src="../drones.mjs"></script><script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script>
-</head><body data-tool="parkvisits"><main><nav><a href="../../">← Park Visits</a><a href="../">Film fees and revenue</a><a href="/connections/company-costs/">Try the business quiz</a></nav>
+</head><body data-tool="parkvisits"><main><nav><a href="../../">← Park Visits</a><a href="../../international/">Canada vs US</a><a href="../">Film fees and revenue</a><a href="/connections/company-costs/">Try the business quiz</a></nav>
 <header><img src="../../park.webp" alt="" width="480" height="480"><div><p class="eyebrow">Parks Canada · Aerial photography</p>
 <h1>{title}</h1><p><strong>A film permit alone is insufficient.</strong> {intro}</p></div></header>
 <section id="examples"><h2>What are you filming?</h2>{alert}
