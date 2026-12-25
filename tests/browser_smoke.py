@@ -29,7 +29,35 @@ def main():
                 page = browser.new_page(viewport={"width": 1280, "height": 1000})
                 errors = []
                 page.on("pageerror", lambda error: errors.append(str(error)))
-                page.goto(f"http://127.0.0.1:{server.server_port}/example-tool/")
+                root = f"http://127.0.0.1:{server.server_port}/example-tool/"
+                for width in (320, 768, 980, 1120, 1280):
+                    page.set_viewport_size({"width":width,"height":900})
+                    page.goto(root+"?tie=atlantic&at=2012-13#near-ties")
+                    page.locator("#near-ties").wait_for()
+                    assert '1 visit apart' in page.inner_text('#tie-answer')
+                    page.locator('#tie-years button').last.click()
+                    assert '3,041' in page.inner_text('#tie-answer')
+                    page.locator('[data-id=ships]').click()
+                    assert '153 visits' in page.inner_text('#tie-answer')
+                    page.locator('#tie-years button').first.click()
+                    assert '13,022' in page.inner_text('#tie-answer')
+                    page.reload()
+                    page.locator("#near-ties").wait_for()
+                    assert '13,022' in page.inner_text('#tie-answer')
+                    page.locator('#tie-summary').click()
+                    assert page.locator('#tie-rows a').count()==3
+                    assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
+                    page.locator('[data-id=canal]').click()
+                    assert '7 visits apart' in page.inner_text('#tie-answer')
+                    page.locator('#tie-next').click()
+                    assert 'tie=canal' not in page.url
+                    page.locator('[data-id=atlantic]').click()
+                    page.locator('#tie-history').click()
+                    page.locator('#explore').wait_for()
+                    assert "Grand-Pré" in page.input_value('#first')
+                    assert page.input_value('#year')=='2012-13'
+                page.set_viewport_size({"width":1280,"height":1000})
+                page.goto(root)
                 page.locator("#explore").wait_for()
                 page.locator("#year").select_option("2025-26")
                 assert page.locator("#value1").inner_text() == "98,327"

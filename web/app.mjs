@@ -1,3 +1,4 @@
+import { mountPairs } from './pairs.mjs';
 import { nearby } from './nearby.mjs';
 import { plotAttendance } from './charts.mjs';
 import { el, fmt, put, setOptions, showLink, start, table } from './ui.mjs';
@@ -6,6 +7,7 @@ start(data => {
   nearby(data).catch(() => put('near-status','Nearby places are unavailable. You can still compare the attendance records below.'));
   const sites = Object.keys(data.sites).sort((a,b) => a.localeCompare(b,'en-CA'));
   const params = new URLSearchParams(location.search);
+  mountPairs(data);
   // A bookmarked comparison should open directly on its values.
   if (params.has('first') && location.hash !== '#nearby') el('nearby').before(el('explore'));
   const examples = ['Fort Langley National Historic Site', 'Halifax Citadel National Historic Site'];
@@ -43,6 +45,9 @@ start(data => {
     render();
     const url = new URL(location.href);
     for (const field of ['first', 'second', 'year']) url.searchParams.set(field, el(field).value);
+    url.searchParams.delete('tie');
+    url.searchParams.delete('at');
+    if(url.hash==='#near-ties')url.hash='#explore';
     history.replaceState(null, '', url);
   });
   new ResizeObserver(render).observe(el('trend').parentElement);

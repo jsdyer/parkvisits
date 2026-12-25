@@ -3,13 +3,22 @@
 Compare annual attendance at national parks, marine parks and historic sites across Canada. [Open the tool](https://coolcode.ca/parkvisits/).
 
 <!-- coolcode:guide -->
-Choose a town such as Langley or Halifax, enter coordinates or allow a one-time device location lookup. The nearest matched sites show the latest fiscal year, including reporting gaps. Open an attendance history or set either side of the comparison chart. Distances use published map points and can differ substantially from travel distances. Annual counts include repeat visits. Explore what a film crew pays at three sites and compare agency-wide revenue, property leases and government funding with visits. Check how adding a drone changes the permits a film crew needs.
-Open Canada vs US and compare Banff with Yellowstone in 2024–25. Move the fiscal-year slider, switch to relative growth or find the closest US visit count. Choose a picnic area or cabin to find matching Canadian sites. Filter the US park’s facilities and check its busiest month.
+Grand-Pré and L’Anse aux Meadows reported 24,249 and 24,248 visits in 2012–13. Try the years on either side, then choose Two ships to compare HMCS Haida and S.S. Klondike. See all years opens the full records.
 <!-- /coolcode:guide -->
 
 [Browse annual attendance by park and historic site](https://coolcode.ca/parkvisits/places/). The offline Pages build writes a dated HTML result for each qualifying record and lists it in the project sitemap. New records are published with the next successful data build.
 
 [Browse regional park pairs](https://coolcode.ca/parkvisits/comparisons/). These nine curated pairs rebuild from the same edition. Each comparison uses the most recent fiscal year with numeric counts for both parks and identifies newer reporting gaps. Site locations follow the [Parks Canada directory](https://parks.canada.ca/pn-np).
+
+## One visit apart
+
+[Grand-Pré and L’Anse aux Meadows](https://coolcode.ca/parkvisits/?tie=atlantic&at=2012-13#near-ties) were 3,389 visits apart in 2011–12, one in 2012–13, and 3,041 in 2013–14. [HMCS Haida and S.S. Klondike](https://coolcode.ca/parkvisits/?tie=ships&at=2017-18#near-ties) were 153 apart, then 25,249 apart. The [2017 free admission year](https://www.canada.ca/en/parks-canada/news/2018/05/hmcs-haida-national-historic-site-officially-opens-for-the-visitor-season.html) overlaps two fiscal years. The totals cannot tell us why attendance changed. These are reported site visits, with repeats and differences in counting methods. The pictures are illustrations.
+
+The middle year in each group of three consecutive fiscal years must have at least 10,000 visits to each place, with the absolute gap no greater than 1% of the larger count. Both places must have positive counts throughout. This removes zeros, unavailable figures and closures from the matching feature only. It finds 323 pairs in the December 6, 2026 extract. Each source link opens the release for that year. Match the Place labels in the details panel and the fiscal year column. The six bars share a scale within a comparison. Previous and following years show how long a close result lasted.
+
+### Expand or customize
+
+New qualifying pairs are detected when you refresh attendance as described below. To add a featured pair put a stable key, fiscal year and exact Place strings in featured in web/near-ties.mjs. Add its button to tie-featured in web/index.html, verify the locations and Parks Canada links for both places in web/pairs.mjs in sorted name order, and add a dedicated illustration only if appropriate. The default for other records is a plain count and bar. Recheck the guide, source labels and presets if the publisher revises a series. Run all tests, the offline build and the phone interaction check before publishing.
 
 ## Canada and the United States
 

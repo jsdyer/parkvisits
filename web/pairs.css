@@ -1,0 +1,79 @@
+#tie-invite{display:block;background:#e4eee7;padding:.8rem 1rem;border-left:5px solid #24534e;font-size:1rem;font-weight:650;line-height:1.35}
+#tie-invite[hidden],#near-ties[hidden]{display:none}
+#near-ties{background:#fffdf4;margin:1.75rem 0;border-radius:.68rem;overflow:hidden;line-height:1.32;border:1px solid #9daea4;scroll-margin-top:.6rem}
+#near-ties p{margin:0}
+.tie-head,.tie-body{padding:1.05rem 1.25rem}
+.tie-body{padding-bottom:0}
+.tie-head{color:#fff8df;background:#153e3b}
+.tie-head p{font-size:.8rem;color:#f6c78b;font-weight:720;letter-spacing:.09em;text-transform:uppercase}
+#tie-title{font-size:clamp(1.7rem,3.2vw,2.25rem);margin:.35rem 0 .75rem}
+#near-ties button{cursor:pointer;border-radius:.36rem;padding:.4rem .8rem;border:1px solid #91ada6;font:680 .93rem/1.25 system-ui;background:#214e48;color:#fffdf3;min-height:42px}
+#near-ties button:hover{text-decoration:underline}
+#tie-featured,#tie-years,.tie-nav,.tie-links{display:flex;gap:.55rem;flex-wrap:wrap}
+#tie-featured [aria-pressed=true]{background:#ffcf90;color:#173630;border-color:#ffcf90}
+#tie-years button{flex:1;background:#f4f1e4;color:#294b47}
+#tie-years [aria-pressed=true]{background:#163e3c;color:#fffdf2}
+#tie-sites{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin:.8rem 0}
+.tie-site{background:#f1ede1;border:1px solid #d3cfbf;border-radius:.45rem;overflow:hidden}
+.tie-data{padding:.7rem .92rem .9rem}
+.tie-art{aspect-ratio:400/110;background:url(atlantic.svg) no-repeat left center/200% auto}
+#near-ties[data-story=ships] .tie-art{background-image:url(ships.svg)}
+#near-ties:is([data-story=canal],[data-story=other]) .tie-art{display:none}
+.tie-site+.tie-site .tie-art{background-position:right center}
+#tie-sites h3{overflow-wrap:anywhere;font-size:clamp(1.09rem,2.1vw,1.45rem);font-weight:680;margin:0 0 .14rem}
+#tie-sites strong{font-size:clamp(1.4rem,3.25vw,2rem);line-height:1.25;letter-spacing:-.04em}
+#tie-sites p{color:#265456;font-size:1rem;font-variant-numeric:tabular-nums}
+#tie-sites .tie-place{font-size:.85rem;margin-bottom:.38rem;color:#455350}
+#tie-sites>div+div strong{color:#99351e}
+.tie-track{margin-top:.34rem;background:#dedac8;overflow:hidden;border-radius:.14rem}
+.tie-track i{height:.58rem;display:block;background:#156657}
+#tie-width1{background:#b14c2e}
+#tie-answer{font-size:1.06rem;font-weight:710}
+.tie-nav{align-items:flex-end;margin:.83rem 0}
+.tie-nav label{flex:1 1 0;font-size:.91rem}
+#tie-select{font-size:1rem;text-overflow:ellipsis;min-height:43px}
+#tie-next{flex:none}
+.tie-links{gap:.5rem 1.1rem;font-weight:680;font-size:.93rem}
+#near-ties details{margin:.9rem 0 0;padding:.8rem 0 1rem;font-size:.95rem}
+#near-ties details p{margin:.8rem 0;max-width:90ch}
+#near-ties :focus-visible,#tie-invite:focus-visible{outline:3px solid #c56728;outline-offset:2px}
+.tie-table{overflow-x:auto}
+.tie-table table{min-width:520px}
+.tie-table caption{text-align:left;font-size:.9rem}
+@media(max-width:720px){
+ .tie-head,.tie-body{padding:.8rem}
+ .tie-body{padding-bottom:0}
+ #near-ties button{font-size:.86rem;padding:.45rem}
+ #tie-featured,#tie-years{gap:.38rem;flex-wrap:nowrap}
+ #tie-featured button{flex:1}
+ #tie-sites{gap:.5rem}
+ .tie-data{padding:.6rem .65rem}
+ .tie-nav label{flex-basis:100%}
+ #tie-sites .tie-place{font-size:.8rem}
+}
+@media(max-width:510px){
+ #near-ties{margin-inline:-.6rem}
+ #tie-sites{grid-template-columns:minmax(0,1fr)}
+ .tie-site{position:relative}
+ .tie-art{position:absolute;right:0;bottom:0;width:31%;height:100%;background-size:auto 100%;background-position:20% center;aspect-ratio:auto}
+ .tie-site+.tie-site .tie-art{background-position:79% center}
+ .tie-art{background-size:auto 78%;background-color:#316256}
+ #near-ties:is([data-story=ships],[data-story=atlantic]) .tie-data{width:69%}
+ #near-ties[data-story=ships] .tie-art{background-size:auto 56%}
+ #tie-sites p{font-size:.87rem}
+ #tie-sites h3{font-size:1rem}
+ #tie-sites .tie-place{margin-bottom:.15rem}
+ #tie-answer{font-size:.97rem}
+ #near-ties button{font-size:.79rem;padding:.35rem .24rem}
+ #tie-featured button{min-height:51px}
+}
+@media(min-width:980px){
+ .tie-head{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:1.2rem;align-items:center}
+ #tie-title{font-size:clamp(1.7rem,2.55vw,2.05rem);margin-bottom:0}
+ #tie-featured{grid-area:1/2/3/3;flex-wrap:nowrap}
+ #tie-featured button{padding:.36rem .55rem}
+ .tie-nav{margin:.6rem 0}
+ .tie-body{padding-top:.85rem}
+ #near-ties details{margin-top:.72rem;padding:.68rem 0}
+ .tie-data{padding:.6rem .85rem}
+}

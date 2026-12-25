@@ -1,5 +1,5 @@
 <!doctype html><html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{{DESCRIPTION}}"><title>Parks Canada visitor statistics and nearby parks · Park Visits</title>
-<link rel="icon" href="./park.png">
+<link rel="stylesheet" href="./pairs.css"><link rel="icon" href="./park.png">
 <meta property="og:title" content="Park Visits · Parks Canada attendance by site">
 <meta property="og:description" content="{{DESCRIPTION}}">
 <meta property="og:type" content="website">
@@ -13,6 +13,7 @@
 <h1>How many visits did each site record?</h1>
 <p>Compare annual visits to national parks, marine parks and historic sites. Parks Canada counts repeat visits separately.</p>
 <p class="small">{{COVERAGE}}</p></div></header>
+<a href="#near-ties" id="tie-invite" hidden>Two Atlantic historic sites, one visit apart. Try the year before or after →</a>
 <section id="nearby" aria-labelledby="near-title">
   <h2 id="near-title">Find nearby parks and historic sites</h2>
   <div id="near-controls" hidden>
@@ -29,6 +30,54 @@
     <p class="small"><span id="mapped"></span> <a href="https://parks.canada.ca/voyage-travel/recherche-tous-parks-all?wbdisable=true">Parks Canada map</a> · <a href="https://parks.canada.ca/termes-terms">Terms</a></p>
   </div>
   <p id="near-status" role="status"></p><p id="near-source" hidden><a>Open the attendance source for these counts</a></p><ol id="matches"></ol><button id="more" hidden>Show five more</button>
+</section>
+<section id="near-ties" hidden aria-labelledby="tie-title">
+  <div class="tie-head">
+    <p>Park Visits · April to March</p>
+    <h2 id="tie-title">How long did the near tie last?</h2>
+    <div id="tie-featured" aria-label="Featured pairs" role="group">
+      <button type="button" data-id="atlantic">One visit apart</button>
+      <button type="button" data-id="ships">Two ships</button>
+      <button type="button" data-id="canal">A park and a canal</button>
+    </div>
+  </div>
+  <div class="tie-body">
+    <p id="tie-warning" role="status" hidden>That pair or year is unavailable. Showing a listed comparison.</p>
+    <div id="tie-years" role="group" aria-label="Fiscal year"></div>
+    <div id="tie-sites">
+      <div class="tie-site">
+        <div class="tie-art" aria-hidden="true"></div>
+        <div class="tie-data">
+          <h3 id="tie-site0"></h3><p class="tie-place" id="tie-place0"></p>
+          <p><strong id="tie-count0"></strong> visits</p>
+          <div class="tie-track" aria-hidden="true"><i id="tie-width0"></i></div>
+        </div>
+      </div>
+      <div class="tie-site">
+        <div class="tie-art" aria-hidden="true"></div>
+        <div class="tie-data">
+          <h3 id="tie-site1"></h3><p class="tie-place" id="tie-place1"></p>
+          <p><strong id="tie-count1"></strong> visits</p>
+          <div class="tie-track" aria-hidden="true"><i id="tie-width1"></i></div>
+        </div>
+      </div>
+    </div>
+    <p id="tie-answer" aria-live="polite"></p>
+    <div class="tie-nav">
+      <label>Find another close year<select id="tie-select"></select></label>
+      <button type="button" id="tie-next">Next pair →</button>
+    </div>
+    <div class="tie-links"><a id="tie-share">Link to this year</a><a id="tie-history">See all years</a><a id="tie-source">Source CSV</a></div>
+    <details>
+      <summary id="tie-summary">Check the records</summary>
+      <p id="tie-names"></p>
+      <p id="tie-rule"></p>
+      <p>Parks Canada reports visits for fiscal years from April 1 to March 31. Repeat visits count. Sites can estimate attendance differently. A tiny gap in reported figures doesn’t establish which place actually had more people.</p>
+      <p id="tie-ships" hidden>Parks Canada offered <a href="https://www.canada.ca/en/parks-canada/news/2018/05/hmcs-haida-national-historic-site-officially-opens-for-the-visitor-season.html">free admission in calendar 2017</a>. That period spans parts of two fiscal years. The counts alone can’t establish what caused the changes at either ship.</p>
+      <p id="tie-info"></p>
+      <div class="tie-table"><table><caption>Visits by fiscal year · select a year for its source file</caption><thead><tr><th scope="col">Year</th><th scope="col" id="tie-a"></th><th scope="col" id="tie-b"></th><th scope="col">Gap</th></tr></thead><tbody id="tie-rows"></tbody></table></div>
+    </details>
+  </div>
 </section>
 <p class="examples">Explore <a href="./places/fort-langley-national-historic-site/">Fort Langley</a>, <a href="./places/halifax-citadel-national-historic-site/">Halifax Citadel</a> or <a href="./comparisons/banff-and-jasper/">Banff and Jasper</a>.</p>
 <noscript>Open a place above for its history. Enable JavaScript for nearby sites and custom comparisons.</noscript>
