@@ -36,7 +36,8 @@ start(data => {
     } else if (diff === 0) {
       finding = a + ' and ' + b + ' each recorded ' + fmt(va) + ' visits in ' + year + '.';
     } else {
-      finding = (diff > 0 ? b : a) + ' recorded ' + fmt(Math.abs(diff)) + ' more visits than ' + (diff > 0 ? a : b) + ' in ' + year + '.';
+      const lead = Math.abs(diff) === 1 ? 'one more visit' : fmt(Math.abs(diff)) + ' more visits';
+      finding = (diff > 0 ? b : a) + ' recorded ' + lead + ' than ' + (diff > 0 ? a : b) + ' in ' + year + '.';
     }
     put('finding', finding);
     table('history', ['Fiscal year', a, b], [...data.years].reverse().map(y =>
