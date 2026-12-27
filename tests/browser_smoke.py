@@ -74,6 +74,7 @@ def main():
                 assert "Grand-Pré" in page.input_value("#first")
                 assert page.input_value("#year") == "2012-13"
                 assert "24,249" in page.inner_text("#value1")
+                assert abs(page.locator("#explore").bounding_box()["y"]) < 100
 
                 for width in (320, 768, 980, 1120, 1280):
                     page.set_viewport_size({"width":width,"height":900})

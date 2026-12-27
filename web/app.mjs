@@ -56,4 +56,9 @@ start(data => {
   });
   new ResizeObserver(render).observe(el('trend').parentElement);
   render();
+}).then(() => {
+  // A fragment can resolve while the async chart is still hidden on slow connections.
+  if (location.hash === '#explore' && !el('explore').hidden) {
+    el('explore').scrollIntoView({block:'start'});
+  }
 });
