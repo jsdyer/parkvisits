@@ -30,6 +30,51 @@ def main():
                 errors = []
                 page.on("pageerror", lambda error: errors.append(str(error)))
                 root = f"http://127.0.0.1:{server.server_port}/example-tool/"
+                page.set_viewport_size({"width":320,"height":730})
+                page.goto(root)
+                page.locator("#photo-years button").first.wait_for()
+                assert "One visit apart" in page.inner_text("#photo-title")
+                assert page.locator("#photo-count-a").text_content() == "24,249"
+                assert page.locator("#photo-count-b").text_content() == "24,248"
+                assert page.locator("#photo-years button").count() == 3
+                assert page.locator("#photo-years").bounding_box()["y"] < 430
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+                page.locator("#photo-years button").first.click()
+                assert "3,389" in page.inner_text("#photo-verdict")
+                assert "2012–13" in page.inner_text("#photo-title")
+                assert page.url == root+"#photo=atlantic&view=answer"
+                page.reload()
+                page.locator("#photo-replay").wait_for()
+                assert "Grand-Pré" in page.inner_text("#photo-verdict")
+                assert page.locator("#photo-source").get_attribute("href").startswith("https://")
+                page.click("#photo-replay")
+                assert "2011–12" in page.inner_text("#photo-title")
+                page.click("#photo-replay")
+                page.locator("#photo-years button").last.click()
+                assert "3,041" in page.inner_text("#photo-title")
+                assert page.url.endswith("&year=2013-14")
+                page.click("#photo-reset")
+                assert page.url == root+"#photo=atlantic&view=play"
+                page.locator("#photo-years button").nth(1).press("Enter")
+                assert "Correct!" in page.inner_text("#photo-verdict")
+                page.click("#photo-next")
+                assert page.url == root+"#photo=ships&view=play"
+                page.locator("#photo-years button").first.click()
+                assert "2017–18" in page.inner_text("#photo-title")
+                page.select_option("#photo-pair", "canal")
+                page.locator("#photo-years button").last.click()
+                assert "2015–16" in page.inner_text("#photo-title")
+                assert "Correct!" in page.inner_text("#photo-verdict")
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+                page.goto(root+"#photo=atlantic&view=answer")
+                page.wait_for_function("document.getElementById('photo-title').textContent.includes('2012–13')")
+                page.click("#photo-open")
+                page.locator("#explore").wait_for()
+                assert not page.is_visible("#photo")
+                assert "Grand-Pré" in page.input_value("#first")
+                assert page.input_value("#year") == "2012-13"
+                assert "24,249" in page.inner_text("#value1")
+
                 for width in (320, 768, 980, 1120, 1280):
                     page.set_viewport_size({"width":width,"height":900})
                     page.goto(root+"?tie=atlantic&at=2012-13#near-ties")

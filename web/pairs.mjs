@@ -1,4 +1,4 @@
-import {pairList,resolve,minimum} from './near-ties.mjs';
+import {resolve,minimum} from './near-ties.mjs';
 import {fmt} from './ui.mjs';
 
 const $=id=>document.getElementById('tie-'+id);
@@ -13,8 +13,7 @@ function make(tag,text){
   if(text!=null)e.textContent=text;
   return e;
 }
-export function mountPairs(data){
-  const list=pairList(data);
+export function mountPairs(data,list){
   const initial=resolve(list,location.search);
   if(!initial)return;
   let {pair,i}=initial;
@@ -95,5 +94,5 @@ export function mountPairs(data){
   if(direct){
     document.getElementById('nearby').before(panel);
     panel.scrollIntoView({behavior:'instant'});
-  }else if(!location.search&&!location.hash)$('invite').hidden=false;
+  }
 }

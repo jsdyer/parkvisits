@@ -1,14 +1,24 @@
 # Park Visits
 
-Compare annual attendance at national parks, marine parks and historic sites across Canada. [Open the tool](https://coolcode.ca/parkvisits/).
+Compare annual attendance at national parks, marine parks and historic sites across Canada. [Play Photo Finish](https://coolcode.ca/parkvisits/#photo=atlantic&view=play) · [Reveal the answer](https://coolcode.ca/parkvisits/#photo=atlantic&view=answer) · [Find nearby places](https://coolcode.ca/parkvisits/#nearby).
 
 <!-- coolcode:guide -->
-Grand-Pré and L’Anse aux Meadows reported 24,249 and 24,248 visits in 2012–13. Try the years on either side, then choose Two ships to compare HMCS Haida and S.S. Klondike. See all years opens the full records.
+Grand-Pré and L’Anse aux Meadows were one visit apart. Pick the fiscal year, then replay the three years to see the gap change from 3,389 visits to one to 3,041. Try the two ships next or open All years to chart both sites.
 <!-- /coolcode:guide -->
 
 [Browse annual attendance by park and historic site](https://coolcode.ca/parkvisits/places/). The offline Pages build writes a dated HTML result for each qualifying record and lists it in the project sitemap. New records are published with the next successful data build.
 
 [Browse regional park pairs](https://coolcode.ca/parkvisits/comparisons/). These nine curated pairs rebuild from the same edition. Each comparison uses the most recent fiscal year with numeric counts for both parks and identifies newer reporting gaps. Site locations follow the [Parks Canada directory](https://parks.canada.ca/pn-np).
+
+## Photo Finish
+
+The two counters show visits for the year you need to find. Pick one of three fiscal years. The answer highlights in gold and the gap under each year shows how far apart the two totals were. Choose any year to inspect its numbers, or select **Replay 3 years** to step through the three records in order. **Stop replay** holds a year on screen. **All years** opens the full comparison and **Parks Canada CSV** opens the release for the displayed year.
+
+**Next pair** starts with [HMCS Haida and S.S. Klondike](https://coolcode.ca/parkvisits/#photo=ships&view=play), followed by [Cape Breton Highlands and Chambly Canal](https://coolcode.ca/parkvisits/#photo=canal&view=play). Browse 323 playable comparisons in the December 6, 2026 extract. Some places recur in different years. Drawings are illustrative. The flip counters show annual totals. Parks Canada counts visits, including repeat visits. Fiscal years run from April to March.
+
+The question starts with a qualifying site pair and target year from the archive below. The game looks for a three-year window that includes this year in first, second or third position. It requires six positive numeric counts and exactly one match for the stated gap. It prefers windows where this is the smallest gap but always asks for the exact difference. Five of the 323 current rounds have another year that was even closer. The archive keeps its original centred windows.
+
+Your guess stays in this tab. The URL keeps the pair, whether the answer is showing and any year under inspection. **Hide answer** restores a shareable question. The game reads the same published snapshot as the charts. Links to saved cities, pairs and annual comparisons still open the original tools directly.
 
 ## One visit apart
 

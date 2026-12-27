@@ -1,7 +1,7 @@
 {
   "id": "parkvisits",
   "title": "Park Visits",
-  "description": "Find nearby Canadian parks, compare visits with US national parks and explore facilities, filming fees and revenue.",
+  "description": "Guess the year two Canadian sites were one visit apart. Replay the counts, find nearby parks and compare visits with US parks.",
   "category": "explorers",
   "tags": [
     "places",
@@ -18,7 +18,9 @@
     "camping",
     "visitor facilities",
     "Banff",
-    "Yellowstone"
+    "Yellowstone",
+    "historic sites",
+    "quiz"
   ],
   "icon": "landmark",
   "url": "/parkvisits/",

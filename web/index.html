@@ -1,5 +1,5 @@
 <!doctype html><html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{{DESCRIPTION}}"><title>Parks Canada visitor statistics and nearby parks · Park Visits</title>
-<link rel="stylesheet" href="./pairs.css"><link rel="icon" href="./park.png">
+<link rel="preload" href="./data/edition.json" as="fetch" crossorigin><link rel="stylesheet" href="./pairs.css"><link rel="stylesheet" href="./photo.css"><link rel="icon" href="./park.png">
 <meta property="og:title" content="Park Visits · Parks Canada attendance by site">
 <meta property="og:description" content="{{DESCRIPTION}}">
 <meta property="og:type" content="website">
@@ -7,13 +7,56 @@
 <meta property="og:image" content="https://coolcode.ca/parkvisits/park.webp">
 <meta property="og:image:alt" content="Illustration of a canoe below sunlit mountain peaks">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Park Visits","url":"https://coolcode.ca/parkvisits/","applicationCategory":"ReferenceApplication","operatingSystem":"Any","isAccessibleForFree":true,"author":{"@type":"Person","name":"Jeffrey Dyer"},"about":"Annual attendance at Parks Canada sites"}</script><link rel="stylesheet" href="./style.css"><script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script>
-<link rel="canonical" href="https://coolcode.ca/parkvisits/"></head><body data-tool="{{TOOL_ID}}"><main><nav><a href="https://coolcode.ca/">← CoolCode</a><a href="./" aria-current="page">Canada</a><a href="./international/">Canada vs US</a><a href="#nearby">Nearby sites</a><a href="./places/">Browse places</a><a href="./comparisons/">Regional pairs</a><a href="./money/">Film fees and park revenue</a><a href="./money/drone-filming/">Drone rules</a></nav>
+<link rel="canonical" href="https://coolcode.ca/parkvisits/"></head><body data-tool="{{TOOL_ID}}">
+<section id="photo" aria-labelledby="photo-title" hidden>
+  <div class="photo-inner">
+    <div class="photo-brand">
+      <span><svg aria-hidden="true" viewBox="0 0 30 26" width="26" height="23">
+        <path fill="#ffc968" d="M8 22L19 3l10 19z"/><path fill="#194642" d="M19 12l5 10H14Z"/>
+        <path fill="#b3d8b1" d="M7 0L2 9h3l-4 7h3l-4 6h6v3h2v-3h6l-4-6h3L9 9h3Z"/>
+      </svg>Park Visits <b>Photo Finish</b></span>
+      <a href="#nearby">Nearby sites ↓</a>
+    </div>
+    <h2 id="photo-title">One visit apart.</h2>
+    <p id="photo-verdict" role="status"></p>
+    <div class="photo-pair">
+      <article class="photo-ticket">
+        <div class="photo-scene" aria-hidden="true"></div>
+        <h3 id="photo-a"></h3>
+        <p id="photo-place-a" class="photo-place"></p>
+        <div id="photo-count-a" class="photo-counter"></div>
+        <p class="photo-unit" aria-hidden="true">Visits</p>
+      </article>
+      <article class="photo-ticket">
+        <div class="photo-scene" aria-hidden="true"></div>
+        <h3 id="photo-b"></h3>
+        <p id="photo-place-b" class="photo-place"></p>
+        <div id="photo-count-b" class="photo-counter"></div>
+        <p class="photo-unit" aria-hidden="true">Visits</p>
+      </article>
+    </div>
+    <div id="photo-years" role="group" aria-label="Fiscal years"></div>
+    <div class="photo-actions">
+      <select id="photo-pair" aria-label="Choose a pair of places"></select>
+      <button id="photo-replay" type="button" hidden>Replay 3 years</button>
+      <button id="photo-next" type="button">Next pair →</button>
+    </div>
+    <div class="photo-links">
+      <a id="photo-open">All years</a>
+      <a id="photo-source">Parks Canada CSV</a>
+      <a id="photo-reset" hidden>Hide answer</a>
+    </div>
+    <p class="photo-note" id="photo-note" hidden></p>
+  </div>
+</section>
+<div data-coolcode-header></div>
+<p data-coolcode-commitments><small>No CoolCode account · No ads · <a href="https://coolcode.ca/about/#our-commitments">How CoolCode works</a></small></p>
+<main><nav><a href="https://coolcode.ca/">← CoolCode</a><a href="./" aria-current="page">Canada</a><a href="./international/">Canada vs US</a><a href="#nearby">Nearby sites</a><a href="./places/">Browse places</a><a href="./comparisons/">Regional pairs</a><a href="./money/">Film fees and park revenue</a><a href="./money/drone-filming/">Drone rules</a></nav>
 <header><img src="./park.webp" width="480" height="480" alt=""><div>
 <p class="eyebrow">Park Visits · Canada</p>
 <h1>How many visits did each site record?</h1>
 <p>Compare annual visits to national parks, marine parks and historic sites. Parks Canada counts repeat visits separately.</p>
 <p class="small">{{COVERAGE}}</p></div></header>
-<a href="#near-ties" id="tie-invite" hidden>Two Atlantic historic sites, one visit apart. Try the year before or after →</a>
 <section id="nearby" aria-labelledby="near-title">
   <h2 id="near-title">Find nearby parks and historic sites</h2>
   <div id="near-controls" hidden>
@@ -81,4 +124,4 @@
 </section>
 <p class="examples">Explore <a href="./places/fort-langley-national-historic-site/">Fort Langley</a>, <a href="./places/halifax-citadel-national-historic-site/">Halifax Citadel</a> or <a href="./comparisons/banff-and-jasper/">Banff and Jasper</a>.</p>
 <noscript>Open a place above for its history. Enable JavaScript for nearby sites and custom comparisons.</noscript>
-<section id="explore" hidden><h2>Compare two places</h2><p id="finding" aria-live="polite"></p><div class="controls"><label>First place<select id="first"></select></label><label>Compare with<select id="second"></select></label><label>Fiscal year<select id="year"></select></label></div><div class="metrics"><div class="metric"><span id="label1"></span><strong id="value1"></strong></div><div class="metric"><span id="label2"></span><strong id="value2"></strong></div></div><section class="plots"><h2>Attendance over time</h2><p id="legend"></p><div id="trend"></div><p class="small">Lines break when a place has no numeric attendance figure. The vertical marker shows your fiscal year.</p><h3 id="bar-title"></h3><div id="year-bars"></div></section><h2>Attendance history</h2><table id="history" aria-label="Fiscal year attendance"></table><details><summary>Sources and method</summary><p>Parks Canada reports visits for each April–March fiscal year. A person can visit more than once. Facilities differ in how visitors reach them and how attendance is estimated. UR means unable to report, TC means temporarily closed, and a published zero stays zero. The source gives no cause for an individual zero.</p><a id="source" href="https://open.canada.ca/data/en/dataset/1e2bd6b2-d6c7-415b-8c95-f5f6b2459759">Parks Canada CSV for this year</a><p></p></details></section><p id="edition" role="status">Loading the published data…</p><footer><a href="{{SOURCE_URL}}">{{TITLE}} code and documentation</a><a href="https://coolcode.ca/">CoolCode catalogue</a> <a href="https://coolcode.ca/report/?tool=parkvisits" referrerpolicy="no-referrer">Report an issue</a></footer></main><script type="module" src="./app.mjs"></script></body></html>
+<section id="explore" hidden><h2>Compare two places</h2><p id="finding" aria-live="polite"></p><div class="controls"><label>First place<select id="first"></select></label><label>Compare with<select id="second"></select></label><label>Fiscal year<select id="year"></select></label></div><div class="metrics"><div class="metric"><span id="label1"></span><strong id="value1"></strong></div><div class="metric"><span id="label2"></span><strong id="value2"></strong></div></div><section class="plots"><h2>Attendance over time</h2><p id="legend"></p><div id="trend"></div><p class="small">Lines break when a place has no numeric attendance figure. The vertical marker shows your fiscal year.</p><h3 id="bar-title"></h3><div id="year-bars"></div></section><h2>Attendance history</h2><table id="history" aria-label="Fiscal year attendance"></table><details><summary>Sources and method</summary><p>Parks Canada reports visits for each April–March fiscal year. A person can visit more than once. Facilities differ in how visitors reach them and how attendance is estimated. UR means unable to report, TC means temporarily closed, and a published zero stays zero. The source gives no cause for an individual zero.</p><a id="source" href="https://open.canada.ca/data/en/dataset/1e2bd6b2-d6c7-415b-8c95-f5f6b2459759">Parks Canada CSV for this year</a><p></p></details></section><p id="edition" role="status">Loading the published data…</p><footer><a href="{{SOURCE_URL}}">{{TITLE}} code and documentation</a><a href="https://coolcode.ca/">CoolCode catalogue</a> <a href="https://coolcode.ca/report/?tool=parkvisits" referrerpolicy="no-referrer">Report an issue</a></footer></main><script type="module" src="./app.mjs?v=photo"></script></body></html>

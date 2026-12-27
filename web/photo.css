@@ -1,0 +1,222 @@
+/* A two-window attendance board. The printed totals remain legible without motion. */
+#photo {
+  --honey:#ffcd75;
+  --cream:#fff9dc;
+  color:var(--cream);
+  line-height:1.35;
+  background:radial-gradient(ellipse at 50% 75%,#226b5c,#133e3b 75%);
+  border-bottom:4px double #89a689;
+  text-align:center;
+  position:relative;
+  isolation:isolate;
+  scroll-margin-top:3.5rem;
+}
+#photo::before {
+  content:"";
+  pointer-events:none;
+  position:absolute;
+  inset:0;
+  background:repeating-radial-gradient(ellipse at 7% 78%,transparent 0 20px,#cde39a14 21px 22px,transparent 23px 31px);
+  mask-image:linear-gradient(100deg,#000,transparent 35%,transparent 68%,#000);
+  z-index:-1;
+}
+#photo :focus-visible { outline:3px solid #ffe8a2; outline-offset:3px }
+#photo p { margin:0 }
+.photo-inner { max-width:52rem; padding:1rem clamp(.62rem,2vw,1.3rem) 1.15rem; margin:auto }
+.photo-brand,.photo-brand span,.photo-links,.photo-actions {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:clamp(.4rem,1.8vw,1.2rem);
+}
+.photo-brand {
+  justify-content:space-between;
+  padding-bottom:.8rem;
+  font-size:.9rem;
+  border-bottom:1px solid #91af9566;
+}
+#photo a { color:#fff9dc; font-weight:600; text-underline-offset:.2em }
+.photo-brand span { gap:.45rem; font-weight:800; font-size:1.07rem }
+.photo-brand b {
+  color:var(--honey);
+  font:700 .8rem/1.2 ui-monospace,monospace;
+  text-transform:uppercase;
+  letter-spacing:.1em;
+  margin-left:.42rem;
+}
+#photo-title {
+  margin:.3em 0 .1em;
+  font-size:clamp(2.2rem,5.6vw,3.65rem);
+  line-height:1.05;
+  letter-spacing:-.045em;
+  font-weight:700;
+  text-wrap:balance;
+}
+#photo-verdict {
+  font-size:clamp(1rem,2.1vw,1.24rem);
+  color:#d5edda;
+  text-wrap:balance;
+}
+#photo.is-open #photo-title { font-size:clamp(1.58rem,4.8vw,2.9rem) }
+.photo-pair,#photo-years { display:grid; gap:clamp(.55rem,1.6vw,1rem) }
+.photo-pair {
+  position:relative;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  margin:1.1rem 0;
+}
+.photo-pair::after {
+  content:"VS";
+  position:absolute;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%) rotate(-8deg);
+  background:#123836;
+  color:#ffcf87;
+  border:2px solid #f4d49b;
+  border-radius:50%;
+  width:2.44rem;
+  aspect-ratio:1;
+  font:800 1rem/1 system-ui,sans-serif;
+  display:grid;
+  place-items:center;
+}
+.photo-ticket {
+  --text:#0a5047;
+  --paper:#f3f7df;
+  display:flex;
+  flex-direction:column;
+  color:var(--text);
+  border:3px solid var(--paper);
+  background:var(--paper);
+  border-radius:.75rem;
+  overflow:hidden;
+  box-shadow:0 5px 0 #092a2999;
+}
+.photo-ticket + .photo-ticket { --text:#883e27; --paper:#fff0d8 }
+.photo-scene {
+  aspect-ratio:400/110;
+  background:url("./parks.svg") left center/200% auto no-repeat;
+}
+#photo[data-pair=atlantic] .photo-scene { background-image:url("./atlantic.svg") }
+#photo[data-pair=ships] .photo-scene { background-image:url("./ships.svg") }
+.photo-ticket + .photo-ticket .photo-scene { background-position:right center }
+.photo-ticket h3 {
+  margin:.5rem .75rem .16rem;
+  font-size:clamp(1.11rem,3vw,1.65rem);
+  line-height:1.05;
+  letter-spacing:-.035em;
+  font-weight:700;
+  text-wrap:balance;
+  overflow-wrap:anywhere;
+}
+.photo-place { font-size:clamp(.75rem,1.75vw,.93rem); padding:0 .7rem .75rem; flex:1; text-wrap:balance }
+.photo-counter {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:.052em;
+  padding:.65rem .12rem .22rem;
+  border-top:1.5px dashed #44604b75;
+  font-family:ui-monospace,'Courier New',monospace;
+  font-size:clamp(1.1rem,calc(32vw / var(--places)),2.45rem);
+  line-height:1.25;
+  font-variant-numeric:tabular-nums;
+}
+.photo-counter b {
+  position:relative;
+  width:.91em;
+  border-radius:.11em;
+  background:linear-gradient(#234c48 49%,#0e2f30 49%);
+  color:#fffbdf;
+  box-shadow:0 2px 0 #0003;
+  text-shadow:0 1px 0 #000;
+}
+.photo-counter b::after {
+  content:"";
+  position:absolute;
+  left:0;
+  top:49%;
+  right:0;
+  border-top:1px solid #061a244f;
+}
+.photo-counter span { width:.4em; font-weight:700; line-height:1.23; align-self:flex-end }
+.photo-unit {
+  font:700 .78rem/1.15 ui-monospace,monospace;
+  letter-spacing:.11em;
+  text-transform:uppercase;
+  padding:.35rem 0 .75rem;
+}
+#photo-years { grid-template-columns:repeat(3,minmax(0,1fr)) }
+#photo button,#photo select {
+  border-radius:.42rem;
+  min-height:44px;
+  cursor:pointer;
+  font-weight:710;
+  line-height:1.25;
+}
+#photo-years button {
+  padding:.65rem .05rem;
+  font-size:clamp(1rem,2.5vw,1.26rem);
+  background:var(--honey);
+  border:1px solid #ffd18a;
+  box-shadow:0 3px #a8633b;
+  color:#0f3631;
+}
+#photo-years button[aria-pressed] {
+  background:#154a42;
+  color:var(--cream);
+  border-color:#80b3a0;
+  box-shadow:none;
+}
+#photo-years button.is-answer { background:var(--honey); color:#123936; border-color:#ffdc99 }
+#photo-years button[aria-pressed=true] { outline:2px solid #fffbe5; outline-offset:2px }
+#photo-years button[aria-pressed=true]:focus-visible { outline:3px dotted #fffbe5 }
+#photo-years button small { display:block; margin-top:.2rem; font-size:.77em; font-variant-numeric:tabular-nums }
+#photo-years button:hover { background:#fff5bd; color:#0b3d3c }
+#photo-years button:active { transform:translateY(2px) }
+.photo-actions { margin:1.15rem 0 .78rem }
+#photo .photo-actions :is(button,select) {
+  width:auto;
+  font-size:1rem;
+  padding:.5rem .75rem;
+  border:1px solid #82b3a1;
+  color:#fdf9df;
+  background:#103b38;
+  flex-shrink:0;
+}
+#photo .photo-actions button:hover { background:#071f1e }
+#photo .photo-actions select { width:12rem; flex-shrink:1; text-overflow:ellipsis }
+.photo-links { font-size:.92rem; flex-wrap:wrap }
+#photo #photo-note { margin:.68rem auto 0; font-size:.82rem; color:#d3e9d8; text-wrap:balance }
+[data-coolcode-commitments] { text-align:center; margin:.8rem .65rem; font-size:.97rem; text-wrap:balance }
+#photo[hidden] ~ [data-coolcode-commitments] { display:none }
+@media(prefers-reduced-motion:no-preference) {
+  .is-replaying .photo-counter b { animation:roll .34s ease-out }
+  @keyframes roll { from { transform:perspective(135px) rotateX(-80deg) } }
+}
+@media(max-width:610px) {
+  .photo-inner { padding-block:.65rem .88rem }
+  .photo-brand { padding-bottom:.5rem; font-size:.77rem }
+  .photo-brand span { font-size:.92rem; gap:.22rem }
+  .photo-brand svg { width:1.25rem }
+  .photo-brand b { font-size:.66rem; letter-spacing:.05em; margin-left:.3rem }
+  .photo-pair { margin:.85rem 0 1rem }
+  .photo-ticket h3 { margin:.48rem .6rem .2rem; display:grid; align-content:center; min-height:2.1em }
+  .photo-pair::after { width:1.4rem; font-size:.71rem; border-width:1px }
+  .photo-place { line-height:1.16; padding:0 .55rem .48rem; min-height:2.8em }
+  .photo-counter { padding-top:.52rem }
+  .photo-unit { font-size:.65rem; padding:.2rem 0 .46rem }
+  .photo-actions { margin:.9rem 0 .63rem }
+  #photo .photo-actions :is(button,select) { font-size:.86rem; padding:.45rem .48rem }
+  #photo.is-open .photo-actions { display:grid; grid-template-columns:1fr 1fr }
+  #photo.is-open .photo-actions select { grid-row:2; grid-column:1/-1; width:100% }
+  #photo-years button small { font-size:.7rem }
+  .photo-links { font-size:.82rem; gap:1rem }
+}
+@media(max-width:365px) {
+  .photo-ticket { border-width:2px }
+  #photo-years button { font-size:.92rem }
+  #photo-years button small { font-size:.64rem }
+  .photo-links { font-size:.77rem; gap:.7rem }
+  .photo-brand a { font-size:.72rem }
+}

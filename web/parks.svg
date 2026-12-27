@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 110">
+  <defs>
+    <linearGradient id="day" x1="0" y1="1" x2="0" y2="0">
+      <stop stop-color="#ffdfa2"/><stop offset="1" stop-color="#70b7bb"/>
+    </linearGradient>
+    <linearGradient id="dusk" x1="0" y1="1" x2="0" y2="0">
+      <stop stop-color="#ffd598"/><stop offset="1" stop-color="#db8265"/>
+    </linearGradient>
+    <g id="pine">
+      <path fill="#173f35" d="M-4 0V-10H-25L-12-31H-20L-8-51H-15L0-80L15-51H8L20-31H12L25-10H4V0Z"/>
+      <path fill="#2e5843" d="M-4-10H-25L-12-31H-20L-8-51H-15L0-80Z"/>
+    </g>
+    <path id="gull" fill="none" stroke="#653c31" stroke-width="2" d="M0-2Q7-3 10 2Q13-3 20-3"/>
+  </defs>
+  <path fill="url(#day)" d="M0 0H400V110H0Z"/>
+  <circle fill="#fff7c6" cx="118" cy="34" r="26"/>
+  <path fill="#588389" d="M0 55L68 24L144 59L217 9L241 31L266 19L339 69L400 50V110H0Z"/>
+  <path fill="#ecf1e2" d="M178 36L217 9L241 31L266 19L306 47L265 32L242 44L214 24L206 34L206 28Z"/>
+  <path fill="#326e61" d="M0 49L57 45L129 69L217 62L333 47L400 52V110H0Z"/>
+  <path fill="#77b0ae" d="M0 68H400V110H0Z"/>
+  <path fill="#d7dec2" d="M92 74H224L175 76L105 77ZM233 83H294L226 86ZM100 98H221L176 100Z"/>
+  <path fill="#143e33" d="M0 67L97 98L149 110H0ZM400 65L321 85L276 110H400Z"/>
+  <use href="#pine" transform="translate(45 95)"/><use href="#pine" transform="translate(78 100) scale(.62)"/>
+  <use href="#pine" transform="translate(327 102) scale(.74)"/><use href="#pine" transform="translate(363 93)"/>
+  <path fill="#8c3221" d="M159 81Q190 87 222 81L212 90H169Z"/>
+  <path stroke="#683e25" stroke-width="2" d="M182 80L211 94"/>
+  <path fill="url(#dusk)" d="M400 0H800V110H400Z"/>
+  <circle fill="#ffedaf" cx="642" cy="53" r="42"/>
+  <path fill="#a26750" d="M400 60L451 38L549 65L596 46L634 56L719 36L800 52V110H400Z"/>
+  <path fill="#895542" d="M400 64Q517 40 603 67T800 54V110H400Z"/>
+  <path fill="#605c44" d="M400 74L499 81L609 64L703 76L800 53V110H400Z"/>
+  <path fill="#dbb074" d="M580 77L625 72L541 95L662 110H570L492 91Z"/>
+  <path fill="#443e33" d="M400 73L510 110H400ZM800 62L667 110H800Z"/>
+  <use href="#gull" transform="translate(520 21)"/><use href="#gull" transform="translate(551 28) scale(.8)"/>
+  <use href="#gull" transform="translate(528 37) scale(.65)"/>
+  <use href="#pine" transform="translate(428 92) scale(.86)"/><use href="#pine" transform="translate(460 100) scale(.63)"/>
+  <use href="#pine" transform="translate(762 86)"/><use href="#pine" transform="translate(731 90) scale(.71)"/>
+</svg>
