@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build a browser tool using Python's standard library; no network required."""
-from profiles import publish_profiles
+from profiles import publish_profiles, reservation_links
 from result_pages import slug
 from html import escape
 import json
@@ -53,7 +53,12 @@ def add_tool_navigation(site):
             continue
         if re.search(r"""http-equiv\s*=\s*["']?refresh""", html, re.I):
             continue
-        updated = re.sub(r"</head\s*>", script + "\n</head>", html, count=1, flags=re.I)
+        includes = script
+        # Individual place histories can be opened directly from Camp Calendar.
+        # Keep their finder and use the count-only bundle under Park Visits.
+        if path.parent.parent == site / "places":
+            includes += '\n<script defer src="/assets/page-views.js" referrerpolicy="no-referrer"></script>'
+        updated = re.sub(r"</head\s*>", includes + "\n</head>", html, count=1, flags=re.I)
         if updated != html:
             path.write_text(updated, encoding="utf-8")
 
@@ -79,6 +84,8 @@ def build(root=ROOT):
         edition = json.loads((stage / "data/edition.json").read_text())
         page = page.replace("{{COVERAGE}}", escape(
             f"{len(edition['sites'])} attendance records · Fiscal years {edition['start']} to {edition['end']}"))
+        bookings = reservation_links(edition["sites"])
+        page = page.replace("{{BOOKINGS}}", escape(json.dumps(bookings), quote=True))
         nearby = json.loads((stage / "data/locations.json").read_text())
         nearby["towns"] = json.loads((stage / "data/towns.json").read_text())
         nearby["points"] = {name: points for name, points in nearby["points"].items()
@@ -87,7 +94,7 @@ def build(root=ROOT):
         (stage / "data/nearby.json").write_text(json.dumps(nearby, ensure_ascii=False))
         if re.search(r"\{\{[A-Z_]+\}\}", page):
             raise ValueError("Unresolved template placeholder in web/index.html")
-        publish_profiles(stage, tool)
+        publish_profiles(stage, tool, bookings)
         for path in nearby["paths"].values():
             if not (stage / "places" / path / "index.html").exists():
                 raise ValueError("Missing nearby history page")

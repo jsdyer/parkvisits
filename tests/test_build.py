@@ -1,5 +1,6 @@
 import json
 from pathlib import Path
+from urllib.parse import urlencode
 import shutil
 import sys
 import tempfile
@@ -46,6 +47,31 @@ class BuildTests(unittest.TestCase):
         self.assertIn('money/#revenue',(site/'places/ivvavik-national-park/index.html').read_text())
         self.assertIn('Wapusk',html)
         self.assertIn('$1,767.75',html)
+
+    def test_only_reviewed_sites_link_to_reservation_searches(self):
+        build(self.root)
+        directory = self.root / "dist/places"
+        links = json.loads((ROOT / "scripts/park-links.json").read_text())
+        self.assertEqual(len(links), len(set(links.values())))
+        self.assertEqual(links["Trent-Severn Waterway National Historic Site"],
+                         "trentsevern-waterway-national-historic-site")
+        for name, key in links.items():
+            with self.subTest(name=name):
+                markup = (directory / key / "index.html").read_text()
+                self.assertIn('/campcalendar/booking-dates/#' + urlencode({"park": name}), markup)
+        for key in ("mount-revelstoke-glacier-national-parks", "ivvavik-national-park"):
+            self.assertNotIn("/campcalendar/booking-dates/#", (directory / key / "index.html").read_text())
+
+    def test_place_histories_use_one_counter_and_keep_the_finder(self):
+        build(self.root)
+        directory = self.root / "dist/places"
+        for history in directory.glob("*/index.html"):
+            markup = history.read_text()
+            self.assertEqual(markup.count('/assets/page-views.js'), 1)
+            self.assertEqual(markup.count('/assets/tool-finder.js'), 1)
+            self.assertNotIn('/assets/tool-metrics.js', markup)
+        for other in (directory / "index.html", directory.parent / "index.html"):
+            self.assertNotIn('/assets/page-views.js', other.read_text())
 
     def test_url_matches_tool_id(self):
         self.edit(url="/different/")

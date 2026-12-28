@@ -1,6 +1,7 @@
 """Build a fiscal-year attendance history for each Parks Canada place."""
 from html import escape
 import json
+from pathlib import Path
 from urllib.parse import urlencode
 from drones import publish_drones
 from money import publish_money
@@ -45,7 +46,15 @@ def change(current, previous, year):
     return f" That was {abs(delta):,} {'more' if delta > 0 else 'fewer'} visits{percent} than in {year}."
 
 
-def publish_profiles(stage, tool):
+def reservation_links(sites):
+    """Only reviewed, single-site matches, including differences in official labels."""
+    names = json.loads(Path(__file__).with_name("park-links.json").read_text())
+    by_slug = {key: "/campcalendar/booking-dates/#" + urlencode({"park": name})
+               for name, key in names.items()}
+    return {name: by_slug[slug(name)] for name in sites if slug(name) in by_slug}
+
+
+def publish_profiles(stage, tool, bookings):
     data = json.loads((stage / "data/edition.json").read_text())
     years = sorted(data["years"], reverse=True)
     pair_urls, comparisons = publish_comparisons(stage, tool, data, visits)
@@ -68,6 +77,8 @@ def publish_profiles(stage, tool):
             intro += change(history[year], history[prior], prior)
         query = urlencode({"first": place, "year": year})
         body = '<p class="compare-place">' + link(tool["url"] + "?" + query, "Compare this place with another park or historic site") + '</p>'
+        if place in bookings:
+            body += '<p class="booking">' + link(bookings[place], 'Check reservation dates in Camp Calendar') + '</p>'
         body += '<p>' + link('../../international/?ca=' + slug(place) + '&year=' + year,
                               'Compare visits with a US national park') + '</p>'
         if place in film_sites:

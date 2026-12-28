@@ -9,6 +9,7 @@ start(data => {
   nearby(data).catch(() => put('near-status','Nearby places are unavailable. You can still compare the attendance records below.'));
   const sites = Object.keys(data.sites).sort((a,b) => a.localeCompare(b,'en-CA'));
   const params = new URLSearchParams(location.search);
+  const bookings = JSON.parse(el('explore').dataset.bookings || '{}');
   const pairs = pairList(data);
   mountPhoto(data, pairs);
   mountPairs(data, pairs);
@@ -27,6 +28,17 @@ start(data => {
     const va = data.sites[a][year], vb = data.sites[b][year], diff = change(va, vb);
     put('label1', a); put('label2', b);
     put('value1', display(va)); put('value2', display(vb));
+    for (const [index, place] of [a, b].entries()) {
+      const link = el('booking' + (index + 1));
+      link.hidden = !Object.hasOwn(bookings, place) || (index === 1 && a === b);
+      if (link.hidden) {
+        link.removeAttribute('href');
+        link.removeAttribute('aria-label');
+      } else {
+        link.href = bookings[place];
+        link.setAttribute('aria-label', 'Reservation dates for ' + place + ' in Camp Calendar');
+      }
+    }
     const attendance = value => typeof value === 'number' ? display(value) + ' visits' : display(value).toLowerCase();
     let finding;
     if (a === b) {

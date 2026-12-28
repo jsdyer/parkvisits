@@ -58,6 +58,7 @@ button:hover{background:#10344b}
 #matches li>div:last-child{display:flex;gap:.4rem;flex-wrap:wrap}
 #matches button{font-size:.9rem;background:white;color:var(--accent)}
 #matches button:hover{background:var(--wash)}
+.metric a:not([hidden]){display:block;font-size:.92rem;font-weight:650;padding:.6rem 0;min-height:44px}
 .metric:last-child{background:#fce4cf;border-color:#a84417}
 .metric{min-width:0;overflow-wrap:anywhere}
 .controls label:last-child{flex:0 1 145px}

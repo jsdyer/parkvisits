@@ -139,6 +139,16 @@ def main():
                 page.locator("#explore").wait_for()
                 assert page.locator("#first").input_value() == "Banff National Park"
                 assert page.locator("#second").input_value() == "Jasper National Park"
+                for index, name in enumerate(("Banff", "Jasper"), 1):
+                    assert page.locator(f"#booking{index}").get_attribute("href") == (
+                        f"/campcalendar/booking-dates/#park={name}+National+Park")
+                page.locator("#first").select_option("Jasper National Park")
+                assert page.locator("#booking2").is_hidden()
+                page.locator("#first").select_option("Ivvavik National Park")
+                assert page.locator("#booking1").is_hidden()
+                assert page.locator("#booking1").get_attribute("href") is None
+                assert page.locator("#booking2").is_visible()
+                page.locator("#first").select_option("Banff National Park")
                 page.locator("#year").select_option("2023-24")
                 page.reload()
                 page.locator("#explore").wait_for()

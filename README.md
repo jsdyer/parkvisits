@@ -3,12 +3,18 @@
 Compare annual attendance at national parks, marine parks and historic sites across Canada. [Play Photo Finish](https://coolcode.ca/parkvisits/#photo=atlantic&view=play) · [Reveal the answer](https://coolcode.ca/parkvisits/#photo=atlantic&view=answer) · [Find nearby places](https://coolcode.ca/parkvisits/#nearby).
 
 <!-- coolcode:guide -->
-Grand-Pré and L’Anse aux Meadows were one visit apart. Pick the fiscal year, then replay the three years to see the gap change from 3,389 visits to one to 3,041. Try the two ships next or open All years to chart both sites.
+Grand-Pré and L’Anse aux Meadows were one visit apart. Pick the fiscal year, then replay the three years to see the gap change from 3,389 visits to one to 3,041. Try the two ships next or open All years to chart both sites. Planning a trip? Choose Banff National Park and follow Reservation dates to see when bookings open in Camp Calendar.
 <!-- /coolcode:guide -->
 
 [Browse annual attendance by park and historic site](https://coolcode.ca/parkvisits/places/). The offline Pages build writes a dated HTML result for each qualifying record and lists it in the project sitemap. New records are published with the next successful data build.
 
 [Browse regional park pairs](https://coolcode.ca/parkvisits/comparisons/). These nine curated pairs rebuild from the same edition. Each comparison uses the most recent fiscal year with numeric counts for both parks and identifies newer reporting gaps. Site locations follow the [Parks Canada directory](https://parks.canada.ca/pn-np).
+
+## Parks Canada reservations and visits
+
+[Banff attendance history](https://coolcode.ca/parkvisits/places/banff-national-park/) and [Banff reservation openings](https://coolcode.ca/campcalendar/booking-dates/#park=Banff+National+Park) link in both directions. The `#park=` link matches the park heading, including every listing for that park. Editing the search restores the wider `#q=` search across activities and locations. Fiscal-year attendance includes repeat visits and cannot predict campsite availability. The standard CoolCode counter attributes each eligible place history view to Park Visits. It sends the tool ID without a park name, address or coordinates.
+
+Both projects build offline from the same reviewed `scripts/park-links.json` file. When updating the schedule, match each park name in Camp Calendar’s `web/data/launches.json` to its published Park Visits `places/` slug. Check both directions before updating the file in both projects. Kejimkujik, Mingan and Trent–Severn have different labels in the two sources. Mount Revelstoke and Glacier have a combined attendance record, so neither individual listing gets a site link. A new listing without a reviewed match keeps the general directory link.
 
 ## Photo Finish
 
