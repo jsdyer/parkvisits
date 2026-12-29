@@ -32,6 +32,7 @@ def main():
                 root = f"http://127.0.0.1:{server.server_port}/example-tool/"
                 page.set_viewport_size({"width":320,"height":730})
                 page.goto(root)
+                assert page.get_attribute('#wildlife-quiz','href') == '/parkvisits/parkencounters/#a=Beaver&b=Wolf&year=2024&mode=hours&quiz=1'
                 page.locator("#photo-years button").first.wait_for()
                 assert "One visit apart" in page.inner_text("#photo-title")
                 assert page.locator("#photo-count-a").text_content() == "24,249"

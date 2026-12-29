@@ -4,6 +4,7 @@ Compare annual attendance at national parks, marine parks and historic sites acr
 
 <!-- coolcode:guide -->
 Grand-Pré and L’Anse aux Meadows were one visit apart. Pick the fiscal year, then replay the three years to see the gap change from 3,389 visits to one to 3,041. Try the two ships next or open All years to chart both sites. Planning a trip? Choose Banff National Park and follow Reservation dates to see when bookings open in Camp Calendar.
+Beavers or wolves? Try the Park Encounters quiz and compare reports with staff hours. These wildlife records cover Parks Canada nationally and cannot tell you which animals you might see at a particular park.
 <!-- /coolcode:guide -->
 
 [Browse annual attendance by park and historic site](https://coolcode.ca/parkvisits/places/). The offline Pages build writes a dated HTML result for each qualifying record and lists it in the project sitemap. New records are published with the next successful data build.
@@ -101,3 +102,14 @@ The [CoolCode VPS watchdog](https://github.com/jsdyer/jsdyer.github.io/tree/main
 <!-- /schedule-reliability -->
 
 Individual place histories link each fiscal year to its attendance file. Bars share the highest reported count for that place. Changes use consecutive fiscal years only and omit percentages when the earlier count was zero.
+
+## Park Encounters section
+
+[Open Park Encounters](https://coolcode.ca/parkvisits/parkencounters/) · [Source, inputs and refresh instructions](merged/parkencounters/README.md) · [Original revision](https://github.com/jsdyer/parkencounters/tree/840a72b88764c98adc4b9462cc4776e3dea31235)
+
+Maintain this section in `merged/parkencounters/`. The host build runs its offline build before publishing both tools together. Existing URLs under `/parkencounters/` redirect to the same relative paths in the section. Keep its original counter ID, saved settings and data filenames so Park Visits can report the two sections separately and together. The archived repository holds earlier commits. This section has no scheduled collector.
+
+```sh
+(cd merged/parkencounters && node --test tests/*.test.mjs && python3 -m unittest discover -s tests && python3 scripts/build.py && python3 tests/browser_smoke.py)
+python3 scripts/build.py
+```

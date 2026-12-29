@@ -1,0 +1,5731 @@
+species,year,incidents,staff_hours
+American Coot,2010,,
+American Coot,2011,,
+American Coot,2012,,
+American Coot,2013,,
+American Coot,2014,,
+American Coot,2015,,
+American Coot,2016,,
+American Coot,2017,,
+American Coot,2018,3,1
+American Coot,2019,2,2
+American Coot,2020,1,1
+American Coot,2021,,
+American Coot,2022,1,3
+American Coot,2023,1,1
+American Coot,2024,,
+American Dipper,2010,,
+American Dipper,2011,,
+American Dipper,2012,,
+American Dipper,2013,,
+American Dipper,2014,,
+American Dipper,2015,,
+American Dipper,2016,,
+American Dipper,2017,,
+American Dipper,2018,,
+American Dipper,2019,,
+American Dipper,2020,,
+American Dipper,2021,1,2
+American Dipper,2022,1,0
+American Dipper,2023,1,1
+American Dipper,2024,,
+American eel,2010,,
+American eel,2011,,
+American eel,2012,,
+American eel,2013,,
+American eel,2014,,
+American eel,2015,,
+American eel,2016,1,1
+American eel,2017,,
+American eel,2018,,
+American eel,2019,,
+American eel,2020,,
+American eel,2021,1,0
+American eel,2022,1,0
+American eel,2023,,
+American eel,2024,,
+American Kestrel,2010,,
+American Kestrel,2011,,
+American Kestrel,2012,,
+American Kestrel,2013,,
+American Kestrel,2014,,
+American Kestrel,2015,,
+American Kestrel,2016,,
+American Kestrel,2017,,
+American Kestrel,2018,,
+American Kestrel,2019,,
+American Kestrel,2020,,
+American Kestrel,2021,,
+American Kestrel,2022,1,1
+American Kestrel,2023,,
+American Kestrel,2024,,
+American Robin,2010,,
+American Robin,2011,4,5
+American Robin,2012,,
+American Robin,2013,1,1
+American Robin,2014,4,2
+American Robin,2015,3,4
+American Robin,2016,1,0
+American Robin,2017,1,2
+American Robin,2018,8,5
+American Robin,2019,2,0
+American Robin,2020,4,4
+American Robin,2021,4,8
+American Robin,2022,10,11
+American Robin,2023,8,8
+American Robin,2024,10,10
+American sand lance,2010,,
+American sand lance,2011,,
+American sand lance,2012,,
+American sand lance,2013,,
+American sand lance,2014,,
+American sand lance,2015,,
+American sand lance,2016,,
+American sand lance,2017,,
+American sand lance,2018,,
+American sand lance,2019,,
+American sand lance,2020,1,3
+American sand lance,2021,,
+American sand lance,2022,,
+American sand lance,2023,,
+American sand lance,2024,,
+American Toad,2010,,
+American Toad,2011,,
+American Toad,2012,1,4
+American Toad,2013,1,8
+American Toad,2014,,
+American Toad,2015,,
+American Toad,2016,,
+American Toad,2017,,
+American Toad,2018,,
+American Toad,2019,,
+American Toad,2020,,
+American Toad,2021,,
+American Toad,2022,1,1
+American Toad,2023,,
+American Toad,2024,,
+American Tree Sparrow,2010,1,1
+American Tree Sparrow,2011,,
+American Tree Sparrow,2012,2,2
+American Tree Sparrow,2013,2,2
+American Tree Sparrow,2014,3,3
+American Tree Sparrow,2015,3,3
+American Tree Sparrow,2016,,
+American Tree Sparrow,2017,,
+American Tree Sparrow,2018,,
+American Tree Sparrow,2019,,
+American Tree Sparrow,2020,,
+American Tree Sparrow,2021,,
+American Tree Sparrow,2022,,
+American Tree Sparrow,2023,1,1
+American Tree Sparrow,2024,,
+Ant,2010,,
+Ant,2011,,
+Ant,2012,1,1
+Ant,2013,,
+Ant,2014,,
+Ant,2015,,
+Ant,2016,,
+Ant,2017,,
+Ant,2018,,
+Ant,2019,,
+Ant,2020,1,1
+Ant,2021,2,2
+Ant,2022,,
+Ant,2023,,
+Ant,2024,,
+Arctic Fox,2010,,
+Arctic Fox,2011,,
+Arctic Fox,2012,,
+Arctic Fox,2013,,
+Arctic Fox,2014,1,1
+Arctic Fox,2015,,
+Arctic Fox,2016,,
+Arctic Fox,2017,,
+Arctic Fox,2018,1,12
+Arctic Fox,2019,,
+Arctic Fox,2020,,
+Arctic Fox,2021,,
+Arctic Fox,2022,,
+Arctic Fox,2023,1,0
+Arctic Fox,2024,1,1
+Arctic Ground Squirrel,2010,,
+Arctic Ground Squirrel,2011,,
+Arctic Ground Squirrel,2012,,
+Arctic Ground Squirrel,2013,,
+Arctic Ground Squirrel,2014,,
+Arctic Ground Squirrel,2015,,
+Arctic Ground Squirrel,2016,1,2
+Arctic Ground Squirrel,2017,,
+Arctic Ground Squirrel,2018,1,2
+Arctic Ground Squirrel,2019,,
+Arctic Ground Squirrel,2020,,
+Arctic Ground Squirrel,2021,,
+Arctic Ground Squirrel,2022,,
+Arctic Ground Squirrel,2023,,
+Arctic Ground Squirrel,2024,1,6
+Atlantic Puffin,2010,1,1
+Atlantic Puffin,2011,,
+Atlantic Puffin,2012,,
+Atlantic Puffin,2013,,
+Atlantic Puffin,2014,,
+Atlantic Puffin,2015,,
+Atlantic Puffin,2016,,
+Atlantic Puffin,2017,,
+Atlantic Puffin,2018,,
+Atlantic Puffin,2019,,
+Atlantic Puffin,2020,,
+Atlantic Puffin,2021,,
+Atlantic Puffin,2022,,
+Atlantic Puffin,2023,,
+Atlantic Puffin,2024,,
+Atlantic Salmon,2010,1,1
+Atlantic Salmon,2011,,
+Atlantic Salmon,2012,,
+Atlantic Salmon,2013,,
+Atlantic Salmon,2014,,
+Atlantic Salmon,2015,,
+Atlantic Salmon,2016,,
+Atlantic Salmon,2017,,
+Atlantic Salmon,2018,,
+Atlantic Salmon,2019,,
+Atlantic Salmon,2020,,
+Atlantic Salmon,2021,,
+Atlantic Salmon,2022,,
+Atlantic Salmon,2023,,
+Atlantic Salmon,2024,,
+Atlantic White Shark,2010,,
+Atlantic White Shark,2011,,
+Atlantic White Shark,2012,,
+Atlantic White Shark,2013,,
+Atlantic White Shark,2014,,
+Atlantic White Shark,2015,,
+Atlantic White Shark,2016,,
+Atlantic White Shark,2017,,
+Atlantic White Shark,2018,,
+Atlantic White Shark,2019,,
+Atlantic White Shark,2020,1,2
+Atlantic White Shark,2021,1,2
+Atlantic White Shark,2022,,
+Atlantic White Shark,2023,2,59
+Atlantic White Shark,2024,,
+Atlantic White-sided Dolphin,2010,,
+Atlantic White-sided Dolphin,2011,,
+Atlantic White-sided Dolphin,2012,,
+Atlantic White-sided Dolphin,2013,,
+Atlantic White-sided Dolphin,2014,,
+Atlantic White-sided Dolphin,2015,2,4
+Atlantic White-sided Dolphin,2016,3,3
+Atlantic White-sided Dolphin,2017,,
+Atlantic White-sided Dolphin,2018,3,24
+Atlantic White-sided Dolphin,2019,3,13
+Atlantic White-sided Dolphin,2020,,
+Atlantic White-sided Dolphin,2021,,
+Atlantic White-sided Dolphin,2022,2,2
+Atlantic White-sided Dolphin,2023,,
+Atlantic White-sided Dolphin,2024,1,12
+Badger,2010,2,4
+Badger,2011,1,2
+Badger,2012,,
+Badger,2013,,
+Badger,2014,1,1
+Badger,2015,,
+Badger,2016,1,0
+Badger,2017,2,1
+Badger,2018,1,1
+Badger,2019,,
+Badger,2020,4,13
+Badger,2021,1,0
+Badger,2022,1,0
+Badger,2023,3,20
+Badger,2024,,
+Bald Eagle,2010,2,4
+Bald Eagle,2011,6,17
+Bald Eagle,2012,3,9
+Bald Eagle,2013,1,1
+Bald Eagle,2014,8,26
+Bald Eagle,2015,5,15
+Bald Eagle,2016,6,9
+Bald Eagle,2017,10,14
+Bald Eagle,2018,7,15
+Bald Eagle,2019,8,33
+Bald Eagle,2020,5,34
+Bald Eagle,2021,10,24
+Bald Eagle,2022,9,37
+Bald Eagle,2023,10,15
+Bald Eagle,2024,7,62
+Banff Springs Snail,2010,,
+Banff Springs Snail,2011,,
+Banff Springs Snail,2012,,
+Banff Springs Snail,2013,,
+Banff Springs Snail,2014,1,1
+Banff Springs Snail,2015,,
+Banff Springs Snail,2016,,
+Banff Springs Snail,2017,,
+Banff Springs Snail,2018,,
+Banff Springs Snail,2019,,
+Banff Springs Snail,2020,,
+Banff Springs Snail,2021,,
+Banff Springs Snail,2022,,
+Banff Springs Snail,2023,,
+Banff Springs Snail,2024,,
+Bank Swallow,2010,2,1
+Bank Swallow,2011,,
+Bank Swallow,2012,,
+Bank Swallow,2013,,
+Bank Swallow,2014,,
+Bank Swallow,2015,,
+Bank Swallow,2016,,
+Bank Swallow,2017,,
+Bank Swallow,2018,2,3
+Bank Swallow,2019,1,1
+Bank Swallow,2020,,
+Bank Swallow,2021,,
+Bank Swallow,2022,,
+Bank Swallow,2023,,
+Bank Swallow,2024,,
+Barn Swallow,2010,,
+Barn Swallow,2011,,
+Barn Swallow,2012,1,1
+Barn Swallow,2013,3,3
+Barn Swallow,2014,1,2
+Barn Swallow,2015,2,7
+Barn Swallow,2016,4,4
+Barn Swallow,2017,4,6
+Barn Swallow,2018,8,8
+Barn Swallow,2019,6,20
+Barn Swallow,2020,3,6
+Barn Swallow,2021,6,6
+Barn Swallow,2022,12,12
+Barn Swallow,2023,6,19
+Barn Swallow,2024,21,62
+Barred Owl,2010,,
+Barred Owl,2011,2,7
+Barred Owl,2012,2,2
+Barred Owl,2013,2,2
+Barred Owl,2014,2,2
+Barred Owl,2015,3,12
+Barred Owl,2016,4,9
+Barred Owl,2017,4,3
+Barred Owl,2018,2,2
+Barred Owl,2019,2,9
+Barred Owl,2020,3,3
+Barred Owl,2021,4,15
+Barred Owl,2022,,
+Barred Owl,2023,1,1
+Barred Owl,2024,,
+Bearded Seal,2010,,
+Bearded Seal,2011,,
+Bearded Seal,2012,,
+Bearded Seal,2013,,
+Bearded Seal,2014,,
+Bearded Seal,2015,1,8
+Bearded Seal,2016,,
+Bearded Seal,2017,,
+Bearded Seal,2018,,
+Bearded Seal,2019,,
+Bearded Seal,2020,,
+Bearded Seal,2021,,
+Bearded Seal,2022,,
+Bearded Seal,2023,,
+Bearded Seal,2024,,
+Beaver,2010,8,18
+Beaver,2011,27,107
+Beaver,2012,17,34
+Beaver,2013,19,36
+Beaver,2014,62,83
+Beaver,2015,22,69
+Beaver,2016,26,51
+Beaver,2017,104,499
+Beaver,2018,23,69
+Beaver,2019,43,171
+Beaver,2020,75,458
+Beaver,2021,21,210
+Beaver,2022,20,183
+Beaver,2023,35,382
+Beaver,2024,36,386
+Belted Kingfisher,2010,2,5
+Belted Kingfisher,2011,1,1
+Belted Kingfisher,2012,,
+Belted Kingfisher,2013,,
+Belted Kingfisher,2014,,
+Belted Kingfisher,2015,,
+Belted Kingfisher,2016,2,1
+Belted Kingfisher,2017,,
+Belted Kingfisher,2018,,
+Belted Kingfisher,2019,1,0
+Belted Kingfisher,2020,1,2
+Belted Kingfisher,2021,,
+Belted Kingfisher,2022,,
+Belted Kingfisher,2023,,
+Belted Kingfisher,2024,,
+Beluga Whale,2010,4,15
+Beluga Whale,2011,2,3
+Beluga Whale,2012,3,10
+Beluga Whale,2013,5,8
+Beluga Whale,2014,3,14
+Beluga Whale,2015,5,46
+Beluga Whale,2016,7,55
+Beluga Whale,2017,6,62
+Beluga Whale,2018,5,55
+Beluga Whale,2019,3,25
+Beluga Whale,2020,1,2
+Beluga Whale,2021,3,6
+Beluga Whale,2022,,
+Beluga Whale,2023,1,2
+Beluga Whale,2024,1,9
+Big Brown Bat,2010,1,1
+Big Brown Bat,2011,2,5
+Big Brown Bat,2012,,
+Big Brown Bat,2013,5,8
+Big Brown Bat,2014,5,6
+Big Brown Bat,2015,2,2
+Big Brown Bat,2016,1,1
+Big Brown Bat,2017,,
+Big Brown Bat,2018,2,10
+Big Brown Bat,2019,,
+Big Brown Bat,2020,4,10
+Big Brown Bat,2021,3,3
+Big Brown Bat,2022,4,9
+Big Brown Bat,2023,4,5
+Big Brown Bat,2024,4,5
+Big Skate,2010,,
+Big Skate,2011,,
+Big Skate,2012,,
+Big Skate,2013,,
+Big Skate,2014,,
+Big Skate,2015,,
+Big Skate,2016,,
+Big Skate,2017,,
+Big Skate,2018,,
+Big Skate,2019,1,0
+Big Skate,2020,2,2
+Big Skate,2021,2,2
+Big Skate,2022,,
+Big Skate,2023,,
+Big Skate,2024,1,2
+Bighorn Sheep,2010,73,126
+Bighorn Sheep,2011,89,160
+Bighorn Sheep,2012,98,178
+Bighorn Sheep,2013,84,170
+Bighorn Sheep,2014,83,147
+Bighorn Sheep,2015,96,228
+Bighorn Sheep,2016,78,124
+Bighorn Sheep,2017,103,227
+Bighorn Sheep,2018,114,161
+Bighorn Sheep,2019,122,178
+Bighorn Sheep,2020,119,226
+Bighorn Sheep,2021,164,239
+Bighorn Sheep,2022,191,233
+Bighorn Sheep,2023,246,318
+Bighorn Sheep,2024,253,308
+Black Bear,2010,884,2294
+Black Bear,2011,1243,2935
+Black Bear,2012,1349,2480
+Black Bear,2013,1137,2897
+Black Bear,2014,1549,3111
+Black Bear,2015,1224,2485
+Black Bear,2016,1299,2072
+Black Bear,2017,1870,3940
+Black Bear,2018,2441,5880
+Black Bear,2019,3802,6408
+Black Bear,2020,1693,3064
+Black Bear,2021,2344,4830
+Black Bear,2022,3766,8084
+Black Bear,2023,3212,5847
+Black Bear,2024,3215,5806
+Black Duck,2010,,
+Black Duck,2011,,
+Black Duck,2012,,
+Black Duck,2013,,
+Black Duck,2014,,
+Black Duck,2015,,
+Black Duck,2016,,
+Black Duck,2017,,
+Black Duck,2018,1,4
+Black Duck,2019,,
+Black Duck,2020,,
+Black Duck,2021,,
+Black Duck,2022,3,57
+Black Duck,2023,,
+Black Duck,2024,3,14
+Black Oystercatcher,2010,,
+Black Oystercatcher,2011,1,2
+Black Oystercatcher,2012,,
+Black Oystercatcher,2013,,
+Black Oystercatcher,2014,,
+Black Oystercatcher,2015,,
+Black Oystercatcher,2016,,
+Black Oystercatcher,2017,,
+Black Oystercatcher,2018,,
+Black Oystercatcher,2019,,
+Black Oystercatcher,2020,,
+Black Oystercatcher,2021,,
+Black Oystercatcher,2022,,
+Black Oystercatcher,2023,,
+Black Oystercatcher,2024,,
+Black Rat,2010,1,1
+Black Rat,2011,1,10
+Black Rat,2012,,
+Black Rat,2013,,
+Black Rat,2014,,
+Black Rat,2015,3,8
+Black Rat,2016,1,1
+Black Rat,2017,,
+Black Rat,2018,,
+Black Rat,2019,,
+Black Rat,2020,,
+Black Rat,2021,,
+Black Rat,2022,,
+Black Rat,2023,,
+Black Rat,2024,,
+Black Swift,2010,,
+Black Swift,2011,,
+Black Swift,2012,,
+Black Swift,2013,,
+Black Swift,2014,,
+Black Swift,2015,,
+Black Swift,2016,,
+Black Swift,2017,,
+Black Swift,2018,1,32
+Black Swift,2019,1,31
+Black Swift,2020,1,14
+Black Swift,2021,,
+Black Swift,2022,1,1
+Black Swift,2023,1,23
+Black Swift,2024,1,10
+Black Widow Spider,2010,,
+Black Widow Spider,2011,,
+Black Widow Spider,2012,,
+Black Widow Spider,2013,1,1
+Black Widow Spider,2014,,
+Black Widow Spider,2015,,
+Black Widow Spider,2016,1,1
+Black Widow Spider,2017,,
+Black Widow Spider,2018,,
+Black Widow Spider,2019,,
+Black Widow Spider,2020,,
+Black Widow Spider,2021,,
+Black Widow Spider,2022,,
+Black Widow Spider,2023,,
+Black Widow Spider,2024,,
+Black-billed Cuckoo,2010,,
+Black-billed Cuckoo,2011,,
+Black-billed Cuckoo,2012,,
+Black-billed Cuckoo,2013,,
+Black-billed Cuckoo,2014,,
+Black-billed Cuckoo,2015,,
+Black-billed Cuckoo,2016,,
+Black-billed Cuckoo,2017,,
+Black-billed Cuckoo,2018,,
+Black-billed Cuckoo,2019,,
+Black-billed Cuckoo,2020,,
+Black-billed Cuckoo,2021,,
+Black-billed Cuckoo,2022,,
+Black-billed Cuckoo,2023,1,1
+Black-billed Cuckoo,2024,,
+Black-footed Albatross,2010,,
+Black-footed Albatross,2011,,
+Black-footed Albatross,2012,,
+Black-footed Albatross,2013,2,2
+Black-footed Albatross,2014,,
+Black-footed Albatross,2015,,
+Black-footed Albatross,2016,,
+Black-footed Albatross,2017,,
+Black-footed Albatross,2018,,
+Black-footed Albatross,2019,1,0
+Black-footed Albatross,2020,,
+Black-footed Albatross,2021,,
+Black-footed Albatross,2022,,
+Black-footed Albatross,2023,,
+Black-footed Albatross,2024,,
+Black-footed Ferret,2010,,
+Black-footed Ferret,2011,,
+Black-footed Ferret,2012,,
+Black-footed Ferret,2013,1,1
+Black-footed Ferret,2014,,
+Black-footed Ferret,2015,,
+Black-footed Ferret,2016,,
+Black-footed Ferret,2017,,
+Black-footed Ferret,2018,,
+Black-footed Ferret,2019,,
+Black-footed Ferret,2020,,
+Black-footed Ferret,2021,,
+Black-footed Ferret,2022,,
+Black-footed Ferret,2023,,
+Black-footed Ferret,2024,,
+Black-legged Kittiwake,2010,,
+Black-legged Kittiwake,2011,,
+Black-legged Kittiwake,2012,,
+Black-legged Kittiwake,2013,,
+Black-legged Kittiwake,2014,,
+Black-legged Kittiwake,2015,,
+Black-legged Kittiwake,2016,,
+Black-legged Kittiwake,2017,,
+Black-legged Kittiwake,2018,,
+Black-legged Kittiwake,2019,,
+Black-legged Kittiwake,2020,,
+Black-legged Kittiwake,2021,,
+Black-legged Kittiwake,2022,,
+Black-legged Kittiwake,2023,,
+Black-legged Kittiwake,2024,1,1
+Black-tailed deer,2010,5,8
+Black-tailed deer,2011,5,13
+Black-tailed deer,2012,2,3
+Black-tailed deer,2013,1,3
+Black-tailed deer,2014,5,11
+Black-tailed deer,2015,2,3
+Black-tailed deer,2016,1,5
+Black-tailed deer,2017,9,8
+Black-tailed deer,2018,9,8
+Black-tailed deer,2019,5,7
+Black-tailed deer,2020,7,10
+Black-tailed deer,2021,3,4
+Black-tailed deer,2022,6,9
+Black-tailed deer,2023,11,19
+Black-tailed deer,2024,10,63
+Black-tailed prairie dog,2010,4,9
+Black-tailed prairie dog,2011,1,2
+Black-tailed prairie dog,2012,8,5
+Black-tailed prairie dog,2013,,
+Black-tailed prairie dog,2014,2,4
+Black-tailed prairie dog,2015,5,7
+Black-tailed prairie dog,2016,17,4
+Black-tailed prairie dog,2017,16,21
+Black-tailed prairie dog,2018,8,3
+Black-tailed prairie dog,2019,6,2
+Black-tailed prairie dog,2020,11,2
+Black-tailed prairie dog,2021,6,1
+Black-tailed prairie dog,2022,42,7
+Black-tailed prairie dog,2023,,
+Black-tailed prairie dog,2024,,
+Black-throated Green Warbler,2010,,
+Black-throated Green Warbler,2011,,
+Black-throated Green Warbler,2012,,
+Black-throated Green Warbler,2013,,
+Black-throated Green Warbler,2014,,
+Black-throated Green Warbler,2015,,
+Black-throated Green Warbler,2016,,
+Black-throated Green Warbler,2017,,
+Black-throated Green Warbler,2018,,
+Black-throated Green Warbler,2019,,
+Black-throated Green Warbler,2020,,
+Black-throated Green Warbler,2021,,
+Black-throated Green Warbler,2022,,
+Black-throated Green Warbler,2023,,
+Black-throated Green Warbler,2024,2,1
+Black-throated Sparrow,2010,1,0
+Black-throated Sparrow,2011,,
+Black-throated Sparrow,2012,,
+Black-throated Sparrow,2013,,
+Black-throated Sparrow,2014,,
+Black-throated Sparrow,2015,,
+Black-throated Sparrow,2016,,
+Black-throated Sparrow,2017,,
+Black-throated Sparrow,2018,,
+Black-throated Sparrow,2019,,
+Black-throated Sparrow,2020,,
+Black-throated Sparrow,2021,,
+Black-throated Sparrow,2022,,
+Black-throated Sparrow,2023,,
+Black-throated Sparrow,2024,,
+Blanding's Turtle,2010,,
+Blanding's Turtle,2011,,
+Blanding's Turtle,2012,,
+Blanding's Turtle,2013,1,4
+Blanding's Turtle,2014,,
+Blanding's Turtle,2015,,
+Blanding's Turtle,2016,,
+Blanding's Turtle,2017,,
+Blanding's Turtle,2018,,
+Blanding's Turtle,2019,,
+Blanding's Turtle,2020,,
+Blanding's Turtle,2021,,
+Blanding's Turtle,2022,,
+Blanding's Turtle,2023,6,7
+Blanding's Turtle,2024,,
+Blue Grouse,2010,3,4
+Blue Grouse,2011,1,1
+Blue Grouse,2012,,
+Blue Grouse,2013,1,1
+Blue Grouse,2014,,
+Blue Grouse,2015,,
+Blue Grouse,2016,,
+Blue Grouse,2017,2,0
+Blue Grouse,2018,1,2
+Blue Grouse,2019,3,2
+Blue Grouse,2020,,
+Blue Grouse,2021,1,3
+Blue Grouse,2022,,
+Blue Grouse,2023,4,2
+Blue Grouse,2024,1,1
+Blue Jay,2010,,
+Blue Jay,2011,1,1
+Blue Jay,2012,,
+Blue Jay,2013,,
+Blue Jay,2014,,
+Blue Jay,2015,,
+Blue Jay,2016,,
+Blue Jay,2017,,
+Blue Jay,2018,,
+Blue Jay,2019,,
+Blue Jay,2020,,
+Blue Jay,2021,,
+Blue Jay,2022,1,0
+Blue Jay,2023,,
+Blue Jay,2024,,
+Blue Shark,2010,,
+Blue Shark,2011,,
+Blue Shark,2012,,
+Blue Shark,2013,,
+Blue Shark,2014,,
+Blue Shark,2015,,
+Blue Shark,2016,,
+Blue Shark,2017,,
+Blue Shark,2018,2,6
+Blue Shark,2019,,
+Blue Shark,2020,,
+Blue Shark,2021,,
+Blue Shark,2022,,
+Blue Shark,2023,,
+Blue Shark,2024,,
+Blue Whale,2010,,
+Blue Whale,2011,,
+Blue Whale,2012,,
+Blue Whale,2013,,
+Blue Whale,2014,1,7
+Blue Whale,2015,,
+Blue Whale,2016,1,4
+Blue Whale,2017,,
+Blue Whale,2018,,
+Blue Whale,2019,,
+Blue Whale,2020,,
+Blue Whale,2021,,
+Blue Whale,2022,,
+Blue Whale,2023,,
+Blue Whale,2024,,
+Blue-winged Teal,2010,,
+Blue-winged Teal,2011,,
+Blue-winged Teal,2012,,
+Blue-winged Teal,2013,,
+Blue-winged Teal,2014,,
+Blue-winged Teal,2015,,
+Blue-winged Teal,2016,1,3
+Blue-winged Teal,2017,,
+Blue-winged Teal,2018,1,2
+Blue-winged Teal,2019,,
+Blue-winged Teal,2020,,
+Blue-winged Teal,2021,,
+Blue-winged Teal,2022,,
+Blue-winged Teal,2023,,
+Blue-winged Teal,2024,,
+Bluefin tuna,2010,,
+Bluefin tuna,2011,,
+Bluefin tuna,2012,,
+Bluefin tuna,2013,1,2
+Bluefin tuna,2014,1,1
+Bluefin tuna,2015,1,0
+Bluefin tuna,2016,1,1
+Bluefin tuna,2017,,
+Bluefin tuna,2018,,
+Bluefin tuna,2019,,
+Bluefin tuna,2020,,
+Bluefin tuna,2021,,
+Bluefin tuna,2022,1,0
+Bluefin tuna,2023,,
+Bluefin tuna,2024,,
+Bluntnose Sixgill Shark,2010,,
+Bluntnose Sixgill Shark,2011,,
+Bluntnose Sixgill Shark,2012,1,2
+Bluntnose Sixgill Shark,2013,,
+Bluntnose Sixgill Shark,2014,,
+Bluntnose Sixgill Shark,2015,,
+Bluntnose Sixgill Shark,2016,,
+Bluntnose Sixgill Shark,2017,,
+Bluntnose Sixgill Shark,2018,,
+Bluntnose Sixgill Shark,2019,,
+Bluntnose Sixgill Shark,2020,,
+Bluntnose Sixgill Shark,2021,,
+Bluntnose Sixgill Shark,2022,,
+Bluntnose Sixgill Shark,2023,,
+Bluntnose Sixgill Shark,2024,,
+Bobcat,2010,3,5
+Bobcat,2011,1,1
+Bobcat,2012,1,17
+Bobcat,2013,,
+Bobcat,2014,,
+Bobcat,2015,,
+Bobcat,2016,,
+Bobcat,2017,1,1
+Bobcat,2018,,
+Bobcat,2019,1,1
+Bobcat,2020,,
+Bobcat,2021,,
+Bobcat,2022,2,0
+Bobcat,2023,2,2
+Bobcat,2024,,
+Bohemian Waxwing,2010,,
+Bohemian Waxwing,2011,,
+Bohemian Waxwing,2012,,
+Bohemian Waxwing,2013,,
+Bohemian Waxwing,2014,,
+Bohemian Waxwing,2015,1,1
+Bohemian Waxwing,2016,,
+Bohemian Waxwing,2017,,
+Bohemian Waxwing,2018,,
+Bohemian Waxwing,2019,1,1
+Bohemian Waxwing,2020,,
+Bohemian Waxwing,2021,2,3
+Bohemian Waxwing,2022,1,1
+Bohemian Waxwing,2023,1,0
+Bohemian Waxwing,2024,,
+Boreal Chorus Frog,2010,,
+Boreal Chorus Frog,2011,,
+Boreal Chorus Frog,2012,,
+Boreal Chorus Frog,2013,,
+Boreal Chorus Frog,2014,,
+Boreal Chorus Frog,2015,,
+Boreal Chorus Frog,2016,,
+Boreal Chorus Frog,2017,,
+Boreal Chorus Frog,2018,,
+Boreal Chorus Frog,2019,,
+Boreal Chorus Frog,2020,,
+Boreal Chorus Frog,2021,,
+Boreal Chorus Frog,2022,,
+Boreal Chorus Frog,2023,1,1
+Boreal Chorus Frog,2024,,
+Boreal Owl,2010,,
+Boreal Owl,2011,,
+Boreal Owl,2012,,
+Boreal Owl,2013,4,5
+Boreal Owl,2014,,
+Boreal Owl,2015,,
+Boreal Owl,2016,,
+Boreal Owl,2017,,
+Boreal Owl,2018,1,1
+Boreal Owl,2019,1,1
+Boreal Owl,2020,,
+Boreal Owl,2021,,
+Boreal Owl,2022,,
+Boreal Owl,2023,1,5
+Boreal Owl,2024,,
+Broad-winged Hawk,2010,,
+Broad-winged Hawk,2011,1,1
+Broad-winged Hawk,2012,,
+Broad-winged Hawk,2013,,
+Broad-winged Hawk,2014,,
+Broad-winged Hawk,2015,,
+Broad-winged Hawk,2016,,
+Broad-winged Hawk,2017,,
+Broad-winged Hawk,2018,,
+Broad-winged Hawk,2019,,
+Broad-winged Hawk,2020,,
+Broad-winged Hawk,2021,,
+Broad-winged Hawk,2022,,
+Broad-winged Hawk,2023,,
+Broad-winged Hawk,2024,,
+Brook Trout,2010,,
+Brook Trout,2011,,
+Brook Trout,2012,,
+Brook Trout,2013,,
+Brook Trout,2014,,
+Brook Trout,2015,1,8
+Brook Trout,2016,,
+Brook Trout,2017,1,15
+Brook Trout,2018,1,1
+Brook Trout,2019,,
+Brook Trout,2020,,
+Brook Trout,2021,,
+Brook Trout,2022,,
+Brook Trout,2023,,
+Brook Trout,2024,,
+Brown Rat,2010,1,0
+Brown Rat,2011,1,4
+Brown Rat,2012,,
+Brown Rat,2013,,
+Brown Rat,2014,,
+Brown Rat,2015,1,1
+Brown Rat,2016,1,1
+Brown Rat,2017,,
+Brown Rat,2018,,
+Brown Rat,2019,,
+Brown Rat,2020,,
+Brown Rat,2021,,
+Brown Rat,2022,,
+Brown Rat,2023,,
+Brown Rat,2024,,
+Brown-headed cowbird,2010,,
+Brown-headed cowbird,2011,,
+Brown-headed cowbird,2012,1,1
+Brown-headed cowbird,2013,,
+Brown-headed cowbird,2014,,
+Brown-headed cowbird,2015,,
+Brown-headed cowbird,2016,,
+Brown-headed cowbird,2017,1,1
+Brown-headed cowbird,2018,,
+Brown-headed cowbird,2019,,
+Brown-headed cowbird,2020,,
+Brown-headed cowbird,2021,,
+Brown-headed cowbird,2022,1,1
+Brown-headed cowbird,2023,1,0
+Brown-headed cowbird,2024,2,1
+Bufflehead,2010,,
+Bufflehead,2011,1,1
+Bufflehead,2012,,
+Bufflehead,2013,,
+Bufflehead,2014,,
+Bufflehead,2015,,
+Bufflehead,2016,,
+Bufflehead,2017,,
+Bufflehead,2018,1,3
+Bufflehead,2019,,
+Bufflehead,2020,,
+Bufflehead,2021,,
+Bufflehead,2022,,
+Bufflehead,2023,,
+Bufflehead,2024,1,3
+Bullfrog,2010,,
+Bullfrog,2011,,
+Bullfrog,2012,,
+Bullfrog,2013,,
+Bullfrog,2014,,
+Bullfrog,2015,,
+Bullfrog,2016,,
+Bullfrog,2017,1,1
+Bullfrog,2018,,
+Bullfrog,2019,,
+Bullfrog,2020,,
+Bullfrog,2021,,
+Bullfrog,2022,,
+Bullfrog,2023,,
+Bullfrog,2024,,
+Bullsnake,2010,,
+Bullsnake,2011,,
+Bullsnake,2012,,
+Bullsnake,2013,,
+Bullsnake,2014,,
+Bullsnake,2015,1,2
+Bullsnake,2016,2,1
+Bullsnake,2017,,
+Bullsnake,2018,1,1
+Bullsnake,2019,1,1
+Bullsnake,2020,,
+Bullsnake,2021,2,5
+Bullsnake,2022,5,1
+Bullsnake,2023,,
+Bullsnake,2024,,
+Burrowing Owl,2010,,
+Burrowing Owl,2011,,
+Burrowing Owl,2012,2,1
+Burrowing Owl,2013,5,14
+Burrowing Owl,2014,,
+Burrowing Owl,2015,2,3
+Burrowing Owl,2016,10,3
+Burrowing Owl,2017,,
+Burrowing Owl,2018,,
+Burrowing Owl,2019,,
+Burrowing Owl,2020,2,3
+Burrowing Owl,2021,5,3
+Burrowing Owl,2022,1,0
+Burrowing Owl,2023,,
+Burrowing Owl,2024,,
+California Gull,2010,,
+California Gull,2011,1,0
+California Gull,2012,,
+California Gull,2013,1,1
+California Gull,2014,2,2
+California Gull,2015,,
+California Gull,2016,,
+California Gull,2017,,
+California Gull,2018,,
+California Gull,2019,,
+California Gull,2020,,
+California Gull,2021,,
+California Gull,2022,1,4
+California Gull,2023,1,1
+California Gull,2024,1,30
+California Sea Lion,2010,,
+California Sea Lion,2011,1,2
+California Sea Lion,2012,2,7
+California Sea Lion,2013,3,5
+California Sea Lion,2014,2,7
+California Sea Lion,2015,,
+California Sea Lion,2016,1,2
+California Sea Lion,2017,3,0
+California Sea Lion,2018,6,7
+California Sea Lion,2019,1,4
+California Sea Lion,2020,4,6
+California Sea Lion,2021,1,0
+California Sea Lion,2022,3,9
+California Sea Lion,2023,2,2
+California Sea Lion,2024,2,11
+Calliope Hummingbird,2010,,
+Calliope Hummingbird,2011,,
+Calliope Hummingbird,2012,,
+Calliope Hummingbird,2013,,
+Calliope Hummingbird,2014,,
+Calliope Hummingbird,2015,,
+Calliope Hummingbird,2016,,
+Calliope Hummingbird,2017,,
+Calliope Hummingbird,2018,,
+Calliope Hummingbird,2019,,
+Calliope Hummingbird,2020,,
+Calliope Hummingbird,2021,,
+Calliope Hummingbird,2022,,
+Calliope Hummingbird,2023,,
+Calliope Hummingbird,2024,2,4
+Canada Goose,2010,4,4
+Canada Goose,2011,16,18
+Canada Goose,2012,5,7
+Canada Goose,2013,9,14
+Canada Goose,2014,21,24
+Canada Goose,2015,42,44
+Canada Goose,2016,27,22
+Canada Goose,2017,15,13
+Canada Goose,2018,23,42
+Canada Goose,2019,22,28
+Canada Goose,2020,11,7
+Canada Goose,2021,20,23
+Canada Goose,2022,23,50
+Canada Goose,2023,16,16
+Canada Goose,2024,25,30
+Canvasback,2010,,
+Canvasback,2011,,
+Canvasback,2012,,
+Canvasback,2013,,
+Canvasback,2014,,
+Canvasback,2015,,
+Canvasback,2016,,
+Canvasback,2017,,
+Canvasback,2018,,
+Canvasback,2019,,
+Canvasback,2020,,
+Canvasback,2021,,
+Canvasback,2022,1,6
+Canvasback,2023,,
+Canvasback,2024,,
+Capelin,2010,,
+Capelin,2011,,
+Capelin,2012,,
+Capelin,2013,,
+Capelin,2014,,
+Capelin,2015,,
+Capelin,2016,1,0
+Capelin,2017,,
+Capelin,2018,,
+Capelin,2019,,
+Capelin,2020,1,3
+Capelin,2021,,
+Capelin,2022,1,0
+Capelin,2023,,
+Capelin,2024,,
+Caribou,2010,3,10
+Caribou,2011,7,17
+Caribou,2012,11,22
+Caribou,2013,5,23
+Caribou,2014,3,3
+Caribou,2015,5,14
+Caribou,2016,2,13
+Caribou,2017,4,20
+Caribou,2018,7,28
+Caribou,2019,5,11
+Caribou,2020,3,8
+Caribou,2021,4,21
+Caribou,2022,10,149
+Caribou,2023,6,34
+Caribou,2024,2,137
+Cave Swallow,2010,,
+Cave Swallow,2011,,
+Cave Swallow,2012,1,1
+Cave Swallow,2013,,
+Cave Swallow,2014,,
+Cave Swallow,2015,,
+Cave Swallow,2016,,
+Cave Swallow,2017,,
+Cave Swallow,2018,,
+Cave Swallow,2019,,
+Cave Swallow,2020,,
+Cave Swallow,2021,,
+Cave Swallow,2022,,
+Cave Swallow,2023,,
+Cave Swallow,2024,,
+Cedar Waxwing,2010,1,2
+Cedar Waxwing,2011,1,1
+Cedar Waxwing,2012,1,1
+Cedar Waxwing,2013,1,1
+Cedar Waxwing,2014,2,1
+Cedar Waxwing,2015,,
+Cedar Waxwing,2016,,
+Cedar Waxwing,2017,10,9
+Cedar Waxwing,2018,5,3
+Cedar Waxwing,2019,1,1
+Cedar Waxwing,2020,1,1
+Cedar Waxwing,2021,3,2
+Cedar Waxwing,2022,1,1
+Cedar Waxwing,2023,5,21
+Cedar Waxwing,2024,2,3
+Chestnut-backed Chickadee,2010,,
+Chestnut-backed Chickadee,2011,,
+Chestnut-backed Chickadee,2012,,
+Chestnut-backed Chickadee,2013,1,0
+Chestnut-backed Chickadee,2014,1,2
+Chestnut-backed Chickadee,2015,,
+Chestnut-backed Chickadee,2016,,
+Chestnut-backed Chickadee,2017,4,4
+Chestnut-backed Chickadee,2018,1,1
+Chestnut-backed Chickadee,2019,,
+Chestnut-backed Chickadee,2020,,
+Chestnut-backed Chickadee,2021,,
+Chestnut-backed Chickadee,2022,,
+Chestnut-backed Chickadee,2023,1,1
+Chestnut-backed Chickadee,2024,,
+Chipping Sparrow,2010,,
+Chipping Sparrow,2011,,
+Chipping Sparrow,2012,,
+Chipping Sparrow,2013,,
+Chipping Sparrow,2014,1,1
+Chipping Sparrow,2015,,
+Chipping Sparrow,2016,,
+Chipping Sparrow,2017,,
+Chipping Sparrow,2018,,
+Chipping Sparrow,2019,2,1
+Chipping Sparrow,2020,4,2
+Chipping Sparrow,2021,2,4
+Chipping Sparrow,2022,1,2
+Chipping Sparrow,2023,1,0
+Chipping Sparrow,2024,3,4
+Cliff Swallow,2010,,
+Cliff Swallow,2011,,
+Cliff Swallow,2012,,
+Cliff Swallow,2013,,
+Cliff Swallow,2014,1,2
+Cliff Swallow,2015,,
+Cliff Swallow,2016,,
+Cliff Swallow,2017,,
+Cliff Swallow,2018,,
+Cliff Swallow,2019,1,1
+Cliff Swallow,2020,,
+Cliff Swallow,2021,2,3
+Cliff Swallow,2022,,
+Cliff Swallow,2023,4,7
+Cliff Swallow,2024,1,3
+Columbian Ground Squirrel,2010,7,7
+Columbian Ground Squirrel,2011,4,3
+Columbian Ground Squirrel,2012,2,6
+Columbian Ground Squirrel,2013,4,3
+Columbian Ground Squirrel,2014,2,1
+Columbian Ground Squirrel,2015,6,10
+Columbian Ground Squirrel,2016,11,31
+Columbian Ground Squirrel,2017,25,76
+Columbian Ground Squirrel,2018,24,34
+Columbian Ground Squirrel,2019,16,27
+Columbian Ground Squirrel,2020,15,16
+Columbian Ground Squirrel,2021,31,46
+Columbian Ground Squirrel,2022,27,62
+Columbian Ground Squirrel,2023,29,26
+Columbian Ground Squirrel,2024,32,71
+Common Eider,2010,,
+Common Eider,2011,,
+Common Eider,2012,,
+Common Eider,2013,,
+Common Eider,2014,,
+Common Eider,2015,,
+Common Eider,2016,,
+Common Eider,2017,,
+Common Eider,2018,,
+Common Eider,2019,,
+Common Eider,2020,,
+Common Eider,2021,1,1
+Common Eider,2022,3,56
+Common Eider,2023,,
+Common Eider,2024,1,1
+Common Gartersnake,2010,1,8
+Common Gartersnake,2011,1,1
+Common Gartersnake,2012,4,14
+Common Gartersnake,2013,4,16
+Common Gartersnake,2014,,
+Common Gartersnake,2015,,
+Common Gartersnake,2016,1,1
+Common Gartersnake,2017,1,0
+Common Gartersnake,2018,,
+Common Gartersnake,2019,5,3
+Common Gartersnake,2020,1,0
+Common Gartersnake,2021,5,14
+Common Gartersnake,2022,5,3
+Common Gartersnake,2023,18,7
+Common Gartersnake,2024,13,13
+Common Goldeneye,2010,1,1
+Common Goldeneye,2011,,
+Common Goldeneye,2012,3,6
+Common Goldeneye,2013,1,1
+Common Goldeneye,2014,1,4
+Common Goldeneye,2015,1,2
+Common Goldeneye,2016,1,2
+Common Goldeneye,2017,1,10
+Common Goldeneye,2018,3,24
+Common Goldeneye,2019,3,4
+Common Goldeneye,2020,,
+Common Goldeneye,2021,1,2
+Common Goldeneye,2022,3,5
+Common Goldeneye,2023,1,1
+Common Goldeneye,2024,,
+Common Grackle,2010,,
+Common Grackle,2011,,
+Common Grackle,2012,,
+Common Grackle,2013,,
+Common Grackle,2014,,
+Common Grackle,2015,,
+Common Grackle,2016,,
+Common Grackle,2017,,
+Common Grackle,2018,,
+Common Grackle,2019,,
+Common Grackle,2020,,
+Common Grackle,2021,,
+Common Grackle,2022,,
+Common Grackle,2023,,
+Common Grackle,2024,4,6
+Common Loon,2010,7,34
+Common Loon,2011,2,7
+Common Loon,2012,3,6
+Common Loon,2013,5,30
+Common Loon,2014,4,48
+Common Loon,2015,7,28
+Common Loon,2016,8,42
+Common Loon,2017,6,13
+Common Loon,2018,4,21
+Common Loon,2019,3,25
+Common Loon,2020,9,68
+Common Loon,2021,9,19
+Common Loon,2022,12,34
+Common Loon,2023,6,12
+Common Loon,2024,7,29
+Common Merganser,2010,,
+Common Merganser,2011,,
+Common Merganser,2012,,
+Common Merganser,2013,,
+Common Merganser,2014,,
+Common Merganser,2015,,
+Common Merganser,2016,1,1
+Common Merganser,2017,,
+Common Merganser,2018,,
+Common Merganser,2019,,
+Common Merganser,2020,1,3
+Common Merganser,2021,5,11
+Common Merganser,2022,3,6
+Common Merganser,2023,,
+Common Merganser,2024,1,1
+Common Murre,2010,2,2
+Common Murre,2011,,
+Common Murre,2012,,
+Common Murre,2013,,
+Common Murre,2014,1,1
+Common Murre,2015,1,1
+Common Murre,2016,,
+Common Murre,2017,,
+Common Murre,2018,,
+Common Murre,2019,2,3
+Common Murre,2020,,
+Common Murre,2021,2,3
+Common Murre,2022,4,57
+Common Murre,2023,4,5
+Common Murre,2024,,
+Common Nighthawk,2010,,
+Common Nighthawk,2011,,
+Common Nighthawk,2012,,
+Common Nighthawk,2013,,
+Common Nighthawk,2014,,
+Common Nighthawk,2015,1,1
+Common Nighthawk,2016,,
+Common Nighthawk,2017,,
+Common Nighthawk,2018,,
+Common Nighthawk,2019,1,8
+Common Nighthawk,2020,1,5
+Common Nighthawk,2021,,
+Common Nighthawk,2022,,
+Common Nighthawk,2023,,
+Common Nighthawk,2024,1,2
+Common Redpoll,2010,,
+Common Redpoll,2011,,
+Common Redpoll,2012,,
+Common Redpoll,2013,,
+Common Redpoll,2014,,
+Common Redpoll,2015,2,1
+Common Redpoll,2016,,
+Common Redpoll,2017,,
+Common Redpoll,2018,,
+Common Redpoll,2019,,
+Common Redpoll,2020,,
+Common Redpoll,2021,1,0
+Common Redpoll,2022,,
+Common Redpoll,2023,,
+Common Redpoll,2024,,
+Common Tern,2010,,
+Common Tern,2011,,
+Common Tern,2012,,
+Common Tern,2013,1,12
+Common Tern,2014,,
+Common Tern,2015,,
+Common Tern,2016,,
+Common Tern,2017,,
+Common Tern,2018,1,0
+Common Tern,2019,,
+Common Tern,2020,,
+Common Tern,2021,,
+Common Tern,2022,,
+Common Tern,2023,,
+Common Tern,2024,,
+Cooper's Hawk,2010,1,7
+Cooper's Hawk,2011,,
+Cooper's Hawk,2012,,
+Cooper's Hawk,2013,1,8
+Cooper's Hawk,2014,,
+Cooper's Hawk,2015,,
+Cooper's Hawk,2016,,
+Cooper's Hawk,2017,3,2
+Cooper's Hawk,2018,1,1
+Cooper's Hawk,2019,,
+Cooper's Hawk,2020,,
+Cooper's Hawk,2021,3,5
+Cooper's Hawk,2022,,
+Cooper's Hawk,2023,,
+Cooper's Hawk,2024,,
+Cougar,2010,45,169
+Cougar,2011,117,690
+Cougar,2012,80,213
+Cougar,2013,57,347
+Cougar,2014,90,252
+Cougar,2015,57,207
+Cougar,2016,49,161
+Cougar,2017,72,176
+Cougar,2018,62,156
+Cougar,2019,70,214
+Cougar,2020,40,118
+Cougar,2021,85,552
+Cougar,2022,27,94
+Cougar,2023,42,174
+Cougar,2024,43,309
+Coyote,2010,114,152
+Coyote,2011,161,210
+Coyote,2012,134,154
+Coyote,2013,149,358
+Coyote,2014,96,137
+Coyote,2015,122,343
+Coyote,2016,99,135
+Coyote,2017,81,88
+Coyote,2018,110,248
+Coyote,2019,91,123
+Coyote,2020,120,260
+Coyote,2021,65,205
+Coyote,2022,116,229
+Coyote,2023,129,597
+Coyote,2024,110,190
+Crow,2010,1,1
+Crow,2011,3,2
+Crow,2012,3,6
+Crow,2013,6,2
+Crow,2014,5,5
+Crow,2015,8,8
+Crow,2016,7,7
+Crow,2017,4,2
+Crow,2018,10,5
+Crow,2019,11,8
+Crow,2020,9,8
+Crow,2021,13,13
+Crow,2022,18,68
+Crow,2023,12,21
+Crow,2024,15,12
+Dall's Porpoise,2010,,
+Dall's Porpoise,2011,,
+Dall's Porpoise,2012,1,4
+Dall's Porpoise,2013,,
+Dall's Porpoise,2014,,
+Dall's Porpoise,2015,,
+Dall's Porpoise,2016,,
+Dall's Porpoise,2017,,
+Dall's Porpoise,2018,1,3
+Dall's Porpoise,2019,,
+Dall's Porpoise,2020,,
+Dall's Porpoise,2021,,
+Dall's Porpoise,2022,,
+Dall's Porpoise,2023,,
+Dall's Porpoise,2024,,
+Dall's sheep,2010,2,3
+Dall's sheep,2011,2,8
+Dall's sheep,2012,,
+Dall's sheep,2013,,
+Dall's sheep,2014,1,4
+Dall's sheep,2015,1,2
+Dall's sheep,2016,5,7
+Dall's sheep,2017,8,19
+Dall's sheep,2018,2,16
+Dall's sheep,2019,1,2
+Dall's sheep,2020,1,13
+Dall's sheep,2021,3,8
+Dall's sheep,2022,,
+Dall's sheep,2023,2,10
+Dall's sheep,2024,3,13
+Dark-eyed Junco,2010,,
+Dark-eyed Junco,2011,,
+Dark-eyed Junco,2012,1,1
+Dark-eyed Junco,2013,1,5
+Dark-eyed Junco,2014,1,1
+Dark-eyed Junco,2015,2,7
+Dark-eyed Junco,2016,1,1
+Dark-eyed Junco,2017,2,1
+Dark-eyed Junco,2018,,
+Dark-eyed Junco,2019,4,3
+Dark-eyed Junco,2020,4,5
+Dark-eyed Junco,2021,2,2
+Dark-eyed Junco,2022,7,11
+Dark-eyed Junco,2023,1,1
+Dark-eyed Junco,2024,10,9
+Deer Mouse,2010,,
+Deer Mouse,2011,,
+Deer Mouse,2012,,
+Deer Mouse,2013,,
+Deer Mouse,2014,,
+Deer Mouse,2015,,
+Deer Mouse,2016,4,10
+Deer Mouse,2017,,
+Deer Mouse,2018,,
+Deer Mouse,2019,1,0
+Deer Mouse,2020,,
+Deer Mouse,2021,1,23
+Deer Mouse,2022,1,0
+Deer Mouse,2023,1,9
+Deer Mouse,2024,1,0
+DeKay's Brownsnake,2010,1,8
+DeKay's Brownsnake,2011,,
+DeKay's Brownsnake,2012,3,13
+DeKay's Brownsnake,2013,3,16
+DeKay's Brownsnake,2014,,
+DeKay's Brownsnake,2015,,
+DeKay's Brownsnake,2016,,
+DeKay's Brownsnake,2017,,
+DeKay's Brownsnake,2018,,
+DeKay's Brownsnake,2019,,
+DeKay's Brownsnake,2020,,
+DeKay's Brownsnake,2021,,
+DeKay's Brownsnake,2022,1,0
+DeKay's Brownsnake,2023,4,5
+DeKay's Brownsnake,2024,3,7
+Domestic Bison,2010,,
+Domestic Bison,2011,,
+Domestic Bison,2012,1,1
+Domestic Bison,2013,,
+Domestic Bison,2014,1,2
+Domestic Bison,2015,,
+Domestic Bison,2016,1,0
+Domestic Bison,2017,,
+Domestic Bison,2018,2,28
+Domestic Bison,2019,,
+Domestic Bison,2020,,
+Domestic Bison,2021,,
+Domestic Bison,2022,,
+Domestic Bison,2023,1,50
+Domestic Bison,2024,1,1
+Domestic Cat,2010,3,5
+Domestic Cat,2011,5,4
+Domestic Cat,2012,2,1
+Domestic Cat,2013,3,7
+Domestic Cat,2014,12,19
+Domestic Cat,2015,7,12
+Domestic Cat,2016,2,1
+Domestic Cat,2017,11,11
+Domestic Cat,2018,7,13
+Domestic Cat,2019,6,6
+Domestic Cat,2020,13,19
+Domestic Cat,2021,9,13
+Domestic Cat,2022,6,4
+Domestic Cat,2023,19,29
+Domestic Cat,2024,27,60
+Domestic Cattle,2010,6,18
+Domestic Cattle,2011,,
+Domestic Cattle,2012,4,5
+Domestic Cattle,2013,2,7
+Domestic Cattle,2014,,
+Domestic Cattle,2015,2,20
+Domestic Cattle,2016,,
+Domestic Cattle,2017,2,1
+Domestic Cattle,2018,1,2
+Domestic Cattle,2019,1,6
+Domestic Cattle,2020,1,1
+Domestic Cattle,2021,,
+Domestic Cattle,2022,1,62
+Domestic Cattle,2023,1,1
+Domestic Cattle,2024,,
+Domestic Chicken,2010,,
+Domestic Chicken,2011,,
+Domestic Chicken,2012,,
+Domestic Chicken,2013,,
+Domestic Chicken,2014,,
+Domestic Chicken,2015,,
+Domestic Chicken,2016,,
+Domestic Chicken,2017,,
+Domestic Chicken,2018,,
+Domestic Chicken,2019,1,6
+Domestic Chicken,2020,1,3
+Domestic Chicken,2021,1,1
+Domestic Chicken,2022,,
+Domestic Chicken,2023,2,5
+Domestic Chicken,2024,1,1
+Domestic Dog,2010,31,27
+Domestic Dog,2011,27,106
+Domestic Dog,2012,31,71
+Domestic Dog,2013,20,50
+Domestic Dog,2014,17,24
+Domestic Dog,2015,23,39
+Domestic Dog,2016,33,69
+Domestic Dog,2017,51,247
+Domestic Dog,2018,30,78
+Domestic Dog,2019,36,82
+Domestic Dog,2020,40,46
+Domestic Dog,2021,34,59
+Domestic Dog,2022,25,76
+Domestic Dog,2023,41,492
+Domestic Dog,2024,34,66
+Domestic ferret,2010,,
+Domestic ferret,2011,,
+Domestic ferret,2012,,
+Domestic ferret,2013,,
+Domestic ferret,2014,,
+Domestic ferret,2015,1,1
+Domestic ferret,2016,,
+Domestic ferret,2017,,
+Domestic ferret,2018,,
+Domestic ferret,2019,,
+Domestic ferret,2020,,
+Domestic ferret,2021,,
+Domestic ferret,2022,,
+Domestic ferret,2023,,
+Domestic ferret,2024,,
+Domestic Goat,2010,,
+Domestic Goat,2011,,
+Domestic Goat,2012,,
+Domestic Goat,2013,,
+Domestic Goat,2014,,
+Domestic Goat,2015,,
+Domestic Goat,2016,,
+Domestic Goat,2017,,
+Domestic Goat,2018,,
+Domestic Goat,2019,,
+Domestic Goat,2020,1,6
+Domestic Goat,2021,,
+Domestic Goat,2022,,
+Domestic Goat,2023,,
+Domestic Goat,2024,,
+Domestic guinea pig,2010,,
+Domestic guinea pig,2011,,
+Domestic guinea pig,2012,,
+Domestic guinea pig,2013,,
+Domestic guinea pig,2014,,
+Domestic guinea pig,2015,,
+Domestic guinea pig,2016,,
+Domestic guinea pig,2017,,
+Domestic guinea pig,2018,,
+Domestic guinea pig,2019,,
+Domestic guinea pig,2020,,
+Domestic guinea pig,2021,,
+Domestic guinea pig,2022,,
+Domestic guinea pig,2023,1,11
+Domestic guinea pig,2024,,
+Domestic Horse,2010,3,6
+Domestic Horse,2011,5,5
+Domestic Horse,2012,5,8
+Domestic Horse,2013,7,31
+Domestic Horse,2014,3,4
+Domestic Horse,2015,1,8
+Domestic Horse,2016,2,2
+Domestic Horse,2017,4,2
+Domestic Horse,2018,4,31
+Domestic Horse,2019,3,54
+Domestic Horse,2020,4,6
+Domestic Horse,2021,5,15
+Domestic Horse,2022,3,7
+Domestic Horse,2023,8,20
+Domestic Horse,2024,,
+Domestic peafowl,2010,,
+Domestic peafowl,2011,,
+Domestic peafowl,2012,,
+Domestic peafowl,2013,,
+Domestic peafowl,2014,,
+Domestic peafowl,2015,,
+Domestic peafowl,2016,,
+Domestic peafowl,2017,,
+Domestic peafowl,2018,,
+Domestic peafowl,2019,,
+Domestic peafowl,2020,,
+Domestic peafowl,2021,,
+Domestic peafowl,2022,1,49
+Domestic peafowl,2023,,
+Domestic peafowl,2024,,
+Domestic pig,2010,,
+Domestic pig,2011,,
+Domestic pig,2012,,
+Domestic pig,2013,,
+Domestic pig,2014,,
+Domestic pig,2015,,
+Domestic pig,2016,,
+Domestic pig,2017,,
+Domestic pig,2018,,
+Domestic pig,2019,,
+Domestic pig,2020,1,27
+Domestic pig,2021,,
+Domestic pig,2022,,
+Domestic pig,2023,,
+Domestic pig,2024,1,1
+Domestic pigeon,2010,,
+Domestic pigeon,2011,,
+Domestic pigeon,2012,1,1
+Domestic pigeon,2013,,
+Domestic pigeon,2014,,
+Domestic pigeon,2015,,
+Domestic pigeon,2016,1,1
+Domestic pigeon,2017,,
+Domestic pigeon,2018,,
+Domestic pigeon,2019,,
+Domestic pigeon,2020,,
+Domestic pigeon,2021,,
+Domestic pigeon,2022,,
+Domestic pigeon,2023,,
+Domestic pigeon,2024,1,1
+Domestic rat,2010,,
+Domestic rat,2011,,
+Domestic rat,2012,,
+Domestic rat,2013,,
+Domestic rat,2014,,
+Domestic rat,2015,,
+Domestic rat,2016,,
+Domestic rat,2017,,
+Domestic rat,2018,,
+Domestic rat,2019,,
+Domestic rat,2020,,
+Domestic rat,2021,1,11
+Domestic rat,2022,,
+Domestic rat,2023,,
+Domestic rat,2024,,
+Domestic Sheep,2010,,
+Domestic Sheep,2011,,
+Domestic Sheep,2012,,
+Domestic Sheep,2013,,
+Domestic Sheep,2014,,
+Domestic Sheep,2015,1,4
+Domestic Sheep,2016,1,6
+Domestic Sheep,2017,,
+Domestic Sheep,2018,,
+Domestic Sheep,2019,,
+Domestic Sheep,2020,,
+Domestic Sheep,2021,,
+Domestic Sheep,2022,,
+Domestic Sheep,2023,1,16
+Domestic Sheep,2024,,
+Domestic turtle,2010,,
+Domestic turtle,2011,,
+Domestic turtle,2012,,
+Domestic turtle,2013,,
+Domestic turtle,2014,,
+Domestic turtle,2015,,
+Domestic turtle,2016,,
+Domestic turtle,2017,,
+Domestic turtle,2018,,
+Domestic turtle,2019,,
+Domestic turtle,2020,,
+Domestic turtle,2021,,
+Domestic turtle,2022,1,1
+Domestic turtle,2023,,
+Domestic turtle,2024,,
+Double-crested Cormorant,2010,5,4
+Double-crested Cormorant,2011,2,1
+Double-crested Cormorant,2012,,
+Double-crested Cormorant,2013,3,18
+Double-crested Cormorant,2014,2,1
+Double-crested Cormorant,2015,2,4
+Double-crested Cormorant,2016,3,4
+Double-crested Cormorant,2017,2,3
+Double-crested Cormorant,2018,3,4
+Double-crested Cormorant,2019,3,91
+Double-crested Cormorant,2020,5,19
+Double-crested Cormorant,2021,5,5
+Double-crested Cormorant,2022,4,54
+Double-crested Cormorant,2023,4,1
+Double-crested Cormorant,2024,2,1
+Downy Woodpecker,2010,1,1
+Downy Woodpecker,2011,,
+Downy Woodpecker,2012,1,1
+Downy Woodpecker,2013,,
+Downy Woodpecker,2014,,
+Downy Woodpecker,2015,,
+Downy Woodpecker,2016,1,1
+Downy Woodpecker,2017,,
+Downy Woodpecker,2018,,
+Downy Woodpecker,2019,,
+Downy Woodpecker,2020,,
+Downy Woodpecker,2021,1,1
+Downy Woodpecker,2022,,
+Downy Woodpecker,2023,,
+Downy Woodpecker,2024,,
+Dunlin,2010,,
+Dunlin,2011,,
+Dunlin,2012,,
+Dunlin,2013,,
+Dunlin,2014,,
+Dunlin,2015,,
+Dunlin,2016,,
+Dunlin,2017,,
+Dunlin,2018,,
+Dunlin,2019,,
+Dunlin,2020,,
+Dunlin,2021,,
+Dunlin,2022,,
+Dunlin,2023,,
+Dunlin,2024,2,5
+Earwigs,2010,,
+Earwigs,2011,,
+Earwigs,2012,,
+Earwigs,2013,,
+Earwigs,2014,,
+Earwigs,2015,,
+Earwigs,2016,,
+Earwigs,2017,,
+Earwigs,2018,,
+Earwigs,2019,,
+Earwigs,2020,,
+Earwigs,2021,1,2
+Earwigs,2022,,
+Earwigs,2023,,
+Earwigs,2024,,
+Eastern Chipmunk,2010,,
+Eastern Chipmunk,2011,,
+Eastern Chipmunk,2012,,
+Eastern Chipmunk,2013,,
+Eastern Chipmunk,2014,2,1
+Eastern Chipmunk,2015,,
+Eastern Chipmunk,2016,,
+Eastern Chipmunk,2017,1,0
+Eastern Chipmunk,2018,,
+Eastern Chipmunk,2019,,
+Eastern Chipmunk,2020,2,1
+Eastern Chipmunk,2021,,
+Eastern Chipmunk,2022,,
+Eastern Chipmunk,2023,1,0
+Eastern Chipmunk,2024,,
+Eastern Cottontail,2010,,
+Eastern Cottontail,2011,,
+Eastern Cottontail,2012,,
+Eastern Cottontail,2013,,
+Eastern Cottontail,2014,,
+Eastern Cottontail,2015,,
+Eastern Cottontail,2016,,
+Eastern Cottontail,2017,,
+Eastern Cottontail,2018,,
+Eastern Cottontail,2019,,
+Eastern Cottontail,2020,,
+Eastern Cottontail,2021,,
+Eastern Cottontail,2022,,
+Eastern Cottontail,2023,,
+Eastern Cottontail,2024,3,4
+Eastern Foxsnake,2010,1,8
+Eastern Foxsnake,2011,,
+Eastern Foxsnake,2012,,
+Eastern Foxsnake,2013,1,12
+Eastern Foxsnake,2014,1,12
+Eastern Foxsnake,2015,,
+Eastern Foxsnake,2016,,
+Eastern Foxsnake,2017,,
+Eastern Foxsnake,2018,,
+Eastern Foxsnake,2019,,
+Eastern Foxsnake,2020,1,1
+Eastern Foxsnake,2021,,
+Eastern Foxsnake,2022,,
+Eastern Foxsnake,2023,7,5
+Eastern Foxsnake,2024,2,1
+Eastern Grey Squirrel,2010,,
+Eastern Grey Squirrel,2011,,
+Eastern Grey Squirrel,2012,2,15
+Eastern Grey Squirrel,2013,,
+Eastern Grey Squirrel,2014,,
+Eastern Grey Squirrel,2015,,
+Eastern Grey Squirrel,2016,,
+Eastern Grey Squirrel,2017,,
+Eastern Grey Squirrel,2018,,
+Eastern Grey Squirrel,2019,,
+Eastern Grey Squirrel,2020,,
+Eastern Grey Squirrel,2021,,
+Eastern Grey Squirrel,2022,,
+Eastern Grey Squirrel,2023,6,1
+Eastern Grey Squirrel,2024,2,2
+Eastern Hog-nosed Snake,2010,,
+Eastern Hog-nosed Snake,2011,,
+Eastern Hog-nosed Snake,2012,,
+Eastern Hog-nosed Snake,2013,,
+Eastern Hog-nosed Snake,2014,1,1
+Eastern Hog-nosed Snake,2015,,
+Eastern Hog-nosed Snake,2016,,
+Eastern Hog-nosed Snake,2017,,
+Eastern Hog-nosed Snake,2018,,
+Eastern Hog-nosed Snake,2019,,
+Eastern Hog-nosed Snake,2020,,
+Eastern Hog-nosed Snake,2021,,
+Eastern Hog-nosed Snake,2022,,
+Eastern Hog-nosed Snake,2023,,
+Eastern Hog-nosed Snake,2024,3,2
+Eastern Kingbird,2010,,
+Eastern Kingbird,2011,,
+Eastern Kingbird,2012,,
+Eastern Kingbird,2013,,
+Eastern Kingbird,2014,,
+Eastern Kingbird,2015,,
+Eastern Kingbird,2016,,
+Eastern Kingbird,2017,,
+Eastern Kingbird,2018,,
+Eastern Kingbird,2019,,
+Eastern Kingbird,2020,,
+Eastern Kingbird,2021,,
+Eastern Kingbird,2022,,
+Eastern Kingbird,2023,,
+Eastern Kingbird,2024,1,0
+Eastern Painted Turtle,2010,,
+Eastern Painted Turtle,2011,,
+Eastern Painted Turtle,2012,,
+Eastern Painted Turtle,2013,,
+Eastern Painted Turtle,2014,,
+Eastern Painted Turtle,2015,,
+Eastern Painted Turtle,2016,,
+Eastern Painted Turtle,2017,,
+Eastern Painted Turtle,2018,,
+Eastern Painted Turtle,2019,,
+Eastern Painted Turtle,2020,,
+Eastern Painted Turtle,2021,,
+Eastern Painted Turtle,2022,1,2
+Eastern Painted Turtle,2023,,
+Eastern Painted Turtle,2024,5,9
+Eastern Phoebe,2010,,
+Eastern Phoebe,2011,,
+Eastern Phoebe,2012,,
+Eastern Phoebe,2013,,
+Eastern Phoebe,2014,,
+Eastern Phoebe,2015,,
+Eastern Phoebe,2016,,
+Eastern Phoebe,2017,,
+Eastern Phoebe,2018,,
+Eastern Phoebe,2019,,
+Eastern Phoebe,2020,,
+Eastern Phoebe,2021,,
+Eastern Phoebe,2022,,
+Eastern Phoebe,2023,,
+Eastern Phoebe,2024,1,0
+Eastern Red Bat,2010,,
+Eastern Red Bat,2011,,
+Eastern Red Bat,2012,,
+Eastern Red Bat,2013,,
+Eastern Red Bat,2014,,
+Eastern Red Bat,2015,,
+Eastern Red Bat,2016,,
+Eastern Red Bat,2017,,
+Eastern Red Bat,2018,,
+Eastern Red Bat,2019,,
+Eastern Red Bat,2020,,
+Eastern Red Bat,2021,,
+Eastern Red Bat,2022,,
+Eastern Red Bat,2023,,
+Eastern Red Bat,2024,1,2
+Elk,2010,633,1340
+Elk,2011,736,1250
+Elk,2012,624,865
+Elk,2013,695,1263
+Elk,2014,888,2561
+Elk,2015,1095,4834
+Elk,2016,1112,3104
+Elk,2017,1101,1934
+Elk,2018,1250,2120
+Elk,2019,2019,2746
+Elk,2020,2437,2934
+Elk,2021,2434,2660
+Elk,2022,2244,2871
+Elk,2023,2642,2930
+Elk,2024,2020,2099
+Ermine,2010,,
+Ermine,2011,,
+Ermine,2012,,
+Ermine,2013,,
+Ermine,2014,,
+Ermine,2015,,
+Ermine,2016,,
+Ermine,2017,,
+Ermine,2018,,
+Ermine,2019,1,8
+Ermine,2020,3,5
+Ermine,2021,2,2
+Ermine,2022,1,1
+Ermine,2023,1,6
+Ermine,2024,,
+Eurasian red squirrel,2010,,
+Eurasian red squirrel,2011,,
+Eurasian red squirrel,2012,,
+Eurasian red squirrel,2013,,
+Eurasian red squirrel,2014,,
+Eurasian red squirrel,2015,,
+Eurasian red squirrel,2016,,
+Eurasian red squirrel,2017,,
+Eurasian red squirrel,2018,,
+Eurasian red squirrel,2019,,
+Eurasian red squirrel,2020,,
+Eurasian red squirrel,2021,,
+Eurasian red squirrel,2022,,
+Eurasian red squirrel,2023,,
+Eurasian red squirrel,2024,1,2
+European rabbit,2010,1,1
+European rabbit,2011,4,4
+European rabbit,2012,17,16
+European rabbit,2013,5,16
+European rabbit,2014,9,19
+European rabbit,2015,1,12
+European rabbit,2016,6,9
+European rabbit,2017,5,4
+European rabbit,2018,2,3
+European rabbit,2019,11,8
+European rabbit,2020,7,18
+European rabbit,2021,3,1
+European rabbit,2022,13,15
+European rabbit,2023,1,1
+European rabbit,2024,1,0
+European Starling,2010,1,0
+European Starling,2011,,
+European Starling,2012,,
+European Starling,2013,1,3
+European Starling,2014,1,1
+European Starling,2015,,
+European Starling,2016,,
+European Starling,2017,,
+European Starling,2018,,
+European Starling,2019,,
+European Starling,2020,2,1
+European Starling,2021,1,0
+European Starling,2022,21,28
+European Starling,2023,4,5
+European Starling,2024,4,4
+Fallow Deer,2010,,
+Fallow Deer,2011,,
+Fallow Deer,2012,,
+Fallow Deer,2013,,
+Fallow Deer,2014,,
+Fallow Deer,2015,,
+Fallow Deer,2016,,
+Fallow Deer,2017,,
+Fallow Deer,2018,,
+Fallow Deer,2019,,
+Fallow Deer,2020,,
+Fallow Deer,2021,,
+Fallow Deer,2022,,
+Fallow Deer,2023,,
+Fallow Deer,2024,1,6
+Ferruginous Hawk,2010,,
+Ferruginous Hawk,2011,,
+Ferruginous Hawk,2012,,
+Ferruginous Hawk,2013,,
+Ferruginous Hawk,2014,,
+Ferruginous Hawk,2015,,
+Ferruginous Hawk,2016,,
+Ferruginous Hawk,2017,,
+Ferruginous Hawk,2018,,
+Ferruginous Hawk,2019,,
+Ferruginous Hawk,2020,,
+Ferruginous Hawk,2021,,
+Ferruginous Hawk,2022,,
+Ferruginous Hawk,2023,1,10
+Ferruginous Hawk,2024,,
+Field Sparrow,2010,,
+Field Sparrow,2011,,
+Field Sparrow,2012,1,1
+Field Sparrow,2013,2,2
+Field Sparrow,2014,2,1
+Field Sparrow,2015,1,1
+Field Sparrow,2016,,
+Field Sparrow,2017,,
+Field Sparrow,2018,,
+Field Sparrow,2019,,
+Field Sparrow,2020,,
+Field Sparrow,2021,,
+Field Sparrow,2022,,
+Field Sparrow,2023,,
+Field Sparrow,2024,,
+Fin Whale,2010,,
+Fin Whale,2011,1,3
+Fin Whale,2012,,
+Fin Whale,2013,2,5
+Fin Whale,2014,,
+Fin Whale,2015,,
+Fin Whale,2016,,
+Fin Whale,2017,,
+Fin Whale,2018,2,2
+Fin Whale,2019,1,3
+Fin Whale,2020,,
+Fin Whale,2021,2,36
+Fin Whale,2022,,
+Fin Whale,2023,,
+Fin Whale,2024,,
+Fisher,2010,1,1
+Fisher,2011,,
+Fisher,2012,,
+Fisher,2013,,
+Fisher,2014,,
+Fisher,2015,,
+Fisher,2016,,
+Fisher,2017,,
+Fisher,2018,,
+Fisher,2019,,
+Fisher,2020,,
+Fisher,2021,1,0
+Fisher,2022,1,5
+Fisher,2023,1,1
+Fisher,2024,2,6
+Five-lined Skink Carolinian,2010,,
+Five-lined Skink Carolinian,2011,,
+Five-lined Skink Carolinian,2012,,
+Five-lined Skink Carolinian,2013,,
+Five-lined Skink Carolinian,2014,,
+Five-lined Skink Carolinian,2015,1,2
+Five-lined Skink Carolinian,2016,,
+Five-lined Skink Carolinian,2017,,
+Five-lined Skink Carolinian,2018,,
+Five-lined Skink Carolinian,2019,,
+Five-lined Skink Carolinian,2020,,
+Five-lined Skink Carolinian,2021,,
+Five-lined Skink Carolinian,2022,,
+Five-lined Skink Carolinian,2023,,
+Five-lined Skink Carolinian,2024,1,0
+Franklin's Gull,2010,,
+Franklin's Gull,2011,,
+Franklin's Gull,2012,,
+Franklin's Gull,2013,,
+Franklin's Gull,2014,,
+Franklin's Gull,2015,,
+Franklin's Gull,2016,,
+Franklin's Gull,2017,,
+Franklin's Gull,2018,,
+Franklin's Gull,2019,2,3
+Franklin's Gull,2020,1,1
+Franklin's Gull,2021,1,2
+Franklin's Gull,2022,4,6
+Franklin's Gull,2023,2,1
+Franklin's Gull,2024,2,1
+Gecko,2010,,
+Gecko,2011,,
+Gecko,2012,,
+Gecko,2013,,
+Gecko,2014,,
+Gecko,2015,,
+Gecko,2016,,
+Gecko,2017,,
+Gecko,2018,,
+Gecko,2019,,
+Gecko,2020,,
+Gecko,2021,,
+Gecko,2022,,
+Gecko,2023,,
+Gecko,2024,1,16
+Glaucous Gull,2010,,
+Glaucous Gull,2011,,
+Glaucous Gull,2012,,
+Glaucous Gull,2013,,
+Glaucous Gull,2014,,
+Glaucous Gull,2015,,
+Glaucous Gull,2016,,
+Glaucous Gull,2017,,
+Glaucous Gull,2018,,
+Glaucous Gull,2019,1,1
+Glaucous Gull,2020,,
+Glaucous Gull,2021,2,3
+Glaucous Gull,2022,,
+Glaucous Gull,2023,2,2
+Glaucous Gull,2024,,
+Golden Eagle,2010,3,8
+Golden Eagle,2011,4,9
+Golden Eagle,2012,3,4
+Golden Eagle,2013,1,10
+Golden Eagle,2014,3,6
+Golden Eagle,2015,,
+Golden Eagle,2016,1,1
+Golden Eagle,2017,1,3
+Golden Eagle,2018,1,2
+Golden Eagle,2019,2,13
+Golden Eagle,2020,1,4
+Golden Eagle,2021,,
+Golden Eagle,2022,,
+Golden Eagle,2023,,
+Golden Eagle,2024,,
+Golden-crowned Kinglet,2010,,
+Golden-crowned Kinglet,2011,,
+Golden-crowned Kinglet,2012,,
+Golden-crowned Kinglet,2013,1,2
+Golden-crowned Kinglet,2014,,
+Golden-crowned Kinglet,2015,,
+Golden-crowned Kinglet,2016,1,1
+Golden-crowned Kinglet,2017,,
+Golden-crowned Kinglet,2018,,
+Golden-crowned Kinglet,2019,3,1
+Golden-crowned Kinglet,2020,,
+Golden-crowned Kinglet,2021,1,1
+Golden-crowned Kinglet,2022,,
+Golden-crowned Kinglet,2023,,
+Golden-crowned Kinglet,2024,,
+Golden-mantled Ground Squirrel,2010,1,1
+Golden-mantled Ground Squirrel,2011,2,1
+Golden-mantled Ground Squirrel,2012,3,5
+Golden-mantled Ground Squirrel,2013,,
+Golden-mantled Ground Squirrel,2014,,
+Golden-mantled Ground Squirrel,2015,,
+Golden-mantled Ground Squirrel,2016,,
+Golden-mantled Ground Squirrel,2017,1,3
+Golden-mantled Ground Squirrel,2018,1,4
+Golden-mantled Ground Squirrel,2019,5,12
+Golden-mantled Ground Squirrel,2020,2,2
+Golden-mantled Ground Squirrel,2021,1,1
+Golden-mantled Ground Squirrel,2022,2,2
+Golden-mantled Ground Squirrel,2023,2,2
+Golden-mantled Ground Squirrel,2024,2,7
+Goldfish,2010,,
+Goldfish,2011,,
+Goldfish,2012,,
+Goldfish,2013,,
+Goldfish,2014,,
+Goldfish,2015,,
+Goldfish,2016,,
+Goldfish,2017,,
+Goldfish,2018,,
+Goldfish,2019,,
+Goldfish,2020,,
+Goldfish,2021,,
+Goldfish,2022,,
+Goldfish,2023,,
+Goldfish,2024,1,16
+Gopher snake,2010,,
+Gopher snake,2011,,
+Gopher snake,2012,,
+Gopher snake,2013,,
+Gopher snake,2014,,
+Gopher snake,2015,,
+Gopher snake,2016,,
+Gopher snake,2017,1,3
+Gopher snake,2018,,
+Gopher snake,2019,,
+Gopher snake,2020,,
+Gopher snake,2021,,
+Gopher snake,2022,,
+Gopher snake,2023,,
+Gopher snake,2024,,
+Gray Jay,2010,,
+Gray Jay,2011,1,1
+Gray Jay,2012,1,0
+Gray Jay,2013,2,1
+Gray Jay,2014,,
+Gray Jay,2015,,
+Gray Jay,2016,,
+Gray Jay,2017,2,1
+Gray Jay,2018,,
+Gray Jay,2019,2,2
+Gray Jay,2020,2,2
+Gray Jay,2021,1,1
+Gray Jay,2022,2,2
+Gray Jay,2023,,
+Gray Jay,2024,1,0
+Great Black-backed Gull,2010,,
+Great Black-backed Gull,2011,,
+Great Black-backed Gull,2012,,
+Great Black-backed Gull,2013,,
+Great Black-backed Gull,2014,,
+Great Black-backed Gull,2015,,
+Great Black-backed Gull,2016,1,1
+Great Black-backed Gull,2017,1,2
+Great Black-backed Gull,2018,,
+Great Black-backed Gull,2019,,
+Great Black-backed Gull,2020,,
+Great Black-backed Gull,2021,3,3
+Great Black-backed Gull,2022,3,56
+Great Black-backed Gull,2023,2,3
+Great Black-backed Gull,2024,1,1
+Great Blue Heron,2010,,
+Great Blue Heron,2011,2,4
+Great Blue Heron,2012,1,4
+Great Blue Heron,2013,,
+Great Blue Heron,2014,,
+Great Blue Heron,2015,3,4
+Great Blue Heron,2016,,
+Great Blue Heron,2017,1,1
+Great Blue Heron,2018,2,0
+Great Blue Heron,2019,1,3
+Great Blue Heron,2020,2,5
+Great Blue Heron,2021,1,2
+Great Blue Heron,2022,1,2
+Great Blue Heron,2023,1,1
+Great Blue Heron,2024,,
+Great Grey Owl,2010,,
+Great Grey Owl,2011,3,2
+Great Grey Owl,2012,1,1
+Great Grey Owl,2013,3,2
+Great Grey Owl,2014,3,8
+Great Grey Owl,2015,3,5
+Great Grey Owl,2016,2,3
+Great Grey Owl,2017,3,2
+Great Grey Owl,2018,1,2
+Great Grey Owl,2019,2,3
+Great Grey Owl,2020,6,10
+Great Grey Owl,2021,1,1
+Great Grey Owl,2022,,
+Great Grey Owl,2023,1,0
+Great Grey Owl,2024,3,3
+Great Horned Owl,2010,2,3
+Great Horned Owl,2011,1,1
+Great Horned Owl,2012,2,2
+Great Horned Owl,2013,8,18
+Great Horned Owl,2014,5,9
+Great Horned Owl,2015,2,6
+Great Horned Owl,2016,9,16
+Great Horned Owl,2017,4,6
+Great Horned Owl,2018,5,9
+Great Horned Owl,2019,5,6
+Great Horned Owl,2020,4,6
+Great Horned Owl,2021,8,8
+Great Horned Owl,2022,9,13
+Great Horned Owl,2023,9,24
+Great Horned Owl,2024,2,5
+Greater Sage-grouse,2010,,
+Greater Sage-grouse,2011,2,1
+Greater Sage-grouse,2012,,
+Greater Sage-grouse,2013,2,17
+Greater Sage-grouse,2014,4,4
+Greater Sage-grouse,2015,1,1
+Greater Sage-grouse,2016,1,0
+Greater Sage-grouse,2017,,
+Greater Sage-grouse,2018,,
+Greater Sage-grouse,2019,,
+Greater Sage-grouse,2020,,
+Greater Sage-grouse,2021,3,3
+Greater Sage-grouse,2022,1,3
+Greater Sage-grouse,2023,1,0
+Greater Sage-grouse,2024,,
+Greater Short-horned Lizard,2010,,
+Greater Short-horned Lizard,2011,,
+Greater Short-horned Lizard,2012,,
+Greater Short-horned Lizard,2013,,
+Greater Short-horned Lizard,2014,,
+Greater Short-horned Lizard,2015,,
+Greater Short-horned Lizard,2016,,
+Greater Short-horned Lizard,2017,,
+Greater Short-horned Lizard,2018,,
+Greater Short-horned Lizard,2019,,
+Greater Short-horned Lizard,2020,,
+Greater Short-horned Lizard,2021,,
+Greater Short-horned Lizard,2022,2,0
+Greater Short-horned Lizard,2023,,
+Greater Short-horned Lizard,2024,,
+Greater White-fronted Goose,2010,2,3
+Greater White-fronted Goose,2011,,
+Greater White-fronted Goose,2012,,
+Greater White-fronted Goose,2013,,
+Greater White-fronted Goose,2014,,
+Greater White-fronted Goose,2015,,
+Greater White-fronted Goose,2016,1,2
+Greater White-fronted Goose,2017,,
+Greater White-fronted Goose,2018,,
+Greater White-fronted Goose,2019,,
+Greater White-fronted Goose,2020,,
+Greater White-fronted Goose,2021,,
+Greater White-fronted Goose,2022,,
+Greater White-fronted Goose,2023,,
+Greater White-fronted Goose,2024,,
+Green Sea Turtle,2010,,
+Green Sea Turtle,2011,2,11
+Green Sea Turtle,2012,,
+Green Sea Turtle,2013,,
+Green Sea Turtle,2014,,
+Green Sea Turtle,2015,,
+Green Sea Turtle,2016,1,10
+Green Sea Turtle,2017,,
+Green Sea Turtle,2018,,
+Green Sea Turtle,2019,,
+Green Sea Turtle,2020,,
+Green Sea Turtle,2021,,
+Green Sea Turtle,2022,,
+Green Sea Turtle,2023,,
+Green Sea Turtle,2024,,
+Green-winged Teal,2010,,
+Green-winged Teal,2011,,
+Green-winged Teal,2012,,
+Green-winged Teal,2013,,
+Green-winged Teal,2014,,
+Green-winged Teal,2015,,
+Green-winged Teal,2016,,
+Green-winged Teal,2017,,
+Green-winged Teal,2018,,
+Green-winged Teal,2019,,
+Green-winged Teal,2020,,
+Green-winged Teal,2021,,
+Green-winged Teal,2022,2,3
+Green-winged Teal,2023,,
+Green-winged Teal,2024,,
+Grey Seal,2010,4,4
+Grey Seal,2011,8,11
+Grey Seal,2012,,
+Grey Seal,2013,1,3
+Grey Seal,2014,,
+Grey Seal,2015,,
+Grey Seal,2016,1,2
+Grey Seal,2017,4,8
+Grey Seal,2018,1,2
+Grey Seal,2019,3,9
+Grey Seal,2020,1,3
+Grey Seal,2021,,
+Grey Seal,2022,8,11
+Grey Seal,2023,3,2
+Grey Seal,2024,3,19
+Grey Whale,2010,1,6
+Grey Whale,2011,,
+Grey Whale,2012,2,2
+Grey Whale,2013,1,20
+Grey Whale,2014,,
+Grey Whale,2015,1,60
+Grey Whale,2016,4,11
+Grey Whale,2017,,
+Grey Whale,2018,1,0
+Grey Whale,2019,3,15
+Grey Whale,2020,1,17
+Grey Whale,2021,,
+Grey Whale,2022,,
+Grey Whale,2023,,
+Grey Whale,2024,,
+Grizzly Bear,2010,393,2023
+Grizzly Bear,2011,510,1718
+Grizzly Bear,2012,519,1751
+Grizzly Bear,2013,621,2231
+Grizzly Bear,2014,771,2905
+Grizzly Bear,2015,579,2475
+Grizzly Bear,2016,991,3595
+Grizzly Bear,2017,859,2950
+Grizzly Bear,2018,737,3339
+Grizzly Bear,2019,1010,3560
+Grizzly Bear,2020,1016,3143
+Grizzly Bear,2021,1123,3073
+Grizzly Bear,2022,1728,3562
+Grizzly Bear,2023,879,2781
+Grizzly Bear,2024,976,2654
+Guadalupe fur seal,2010,,
+Guadalupe fur seal,2011,,
+Guadalupe fur seal,2012,,
+Guadalupe fur seal,2013,,
+Guadalupe fur seal,2014,,
+Guadalupe fur seal,2015,,
+Guadalupe fur seal,2016,1,25
+Guadalupe fur seal,2017,,
+Guadalupe fur seal,2018,,
+Guadalupe fur seal,2019,1,1
+Guadalupe fur seal,2020,,
+Guadalupe fur seal,2021,,
+Guadalupe fur seal,2022,,
+Guadalupe fur seal,2023,,
+Guadalupe fur seal,2024,,
+Guppy,2010,,
+Guppy,2011,,
+Guppy,2012,,
+Guppy,2013,,
+Guppy,2014,,
+Guppy,2015,,
+Guppy,2016,,
+Guppy,2017,,
+Guppy,2018,,
+Guppy,2019,,
+Guppy,2020,,
+Guppy,2021,,
+Guppy,2022,,
+Guppy,2023,,
+Guppy,2024,1,16
+Hairy Woodpecker,2010,,
+Hairy Woodpecker,2011,,
+Hairy Woodpecker,2012,,
+Hairy Woodpecker,2013,1,1
+Hairy Woodpecker,2014,1,1
+Hairy Woodpecker,2015,,
+Hairy Woodpecker,2016,,
+Hairy Woodpecker,2017,,
+Hairy Woodpecker,2018,,
+Hairy Woodpecker,2019,,
+Hairy Woodpecker,2020,,
+Hairy Woodpecker,2021,,
+Hairy Woodpecker,2022,,
+Hairy Woodpecker,2023,,
+Hairy Woodpecker,2024,1,1
+Harbour Porpoise,2010,6,14
+Harbour Porpoise,2011,11,21
+Harbour Porpoise,2012,2,5
+Harbour Porpoise,2013,6,16
+Harbour Porpoise,2014,3,11
+Harbour Porpoise,2015,4,20
+Harbour Porpoise,2016,,
+Harbour Porpoise,2017,11,37
+Harbour Porpoise,2018,4,4
+Harbour Porpoise,2019,8,18
+Harbour Porpoise,2020,11,26
+Harbour Porpoise,2021,4,7
+Harbour Porpoise,2022,1,2
+Harbour Porpoise,2023,4,4
+Harbour Porpoise,2024,,
+Harbour seal,2010,11,16
+Harbour seal,2011,7,12
+Harbour seal,2012,5,7
+Harbour seal,2013,1,1
+Harbour seal,2014,12,25
+Harbour seal,2015,7,17
+Harbour seal,2016,8,11
+Harbour seal,2017,11,36
+Harbour seal,2018,22,66
+Harbour seal,2019,9,8
+Harbour seal,2020,14,35
+Harbour seal,2021,14,22
+Harbour seal,2022,11,22
+Harbour seal,2023,9,10
+Harbour seal,2024,11,17
+Harlequin duck,2010,,
+Harlequin duck,2011,,
+Harlequin duck,2012,,
+Harlequin duck,2013,,
+Harlequin duck,2014,,
+Harlequin duck,2015,,
+Harlequin duck,2016,,
+Harlequin duck,2017,,
+Harlequin duck,2018,,
+Harlequin duck,2019,,
+Harlequin duck,2020,,
+Harlequin duck,2021,,
+Harlequin duck,2022,1,53
+Harlequin duck,2023,,
+Harlequin duck,2024,,
+Harp Seal,2010,,
+Harp Seal,2011,4,11
+Harp Seal,2012,,
+Harp Seal,2013,1,1
+Harp Seal,2014,,
+Harp Seal,2015,,
+Harp Seal,2016,,
+Harp Seal,2017,1,2
+Harp Seal,2018,,
+Harp Seal,2019,1,0
+Harp Seal,2020,,
+Harp Seal,2021,,
+Harp Seal,2022,1,0
+Harp Seal,2023,3,6
+Harp Seal,2024,5,10
+Herring Gull,2010,1,0
+Herring Gull,2011,2,1
+Herring Gull,2012,,
+Herring Gull,2013,2,2
+Herring Gull,2014,2,11
+Herring Gull,2015,1,2
+Herring Gull,2016,,
+Herring Gull,2017,2,2
+Herring Gull,2018,1,5
+Herring Gull,2019,2,1
+Herring Gull,2020,4,7
+Herring Gull,2021,6,7
+Herring Gull,2022,14,107
+Herring Gull,2023,2,3
+Herring Gull,2024,3,2
+Hoary Bat,2010,,
+Hoary Bat,2011,,
+Hoary Bat,2012,1,1
+Hoary Bat,2013,,
+Hoary Bat,2014,,
+Hoary Bat,2015,,
+Hoary Bat,2016,,
+Hoary Bat,2017,2,2
+Hoary Bat,2018,,
+Hoary Bat,2019,1,2
+Hoary Bat,2020,,
+Hoary Bat,2021,1,3
+Hoary Bat,2022,2,4
+Hoary Bat,2023,,
+Hoary Bat,2024,,
+Hoary Marmot,2010,2,4
+Hoary Marmot,2011,5,4
+Hoary Marmot,2012,2,1
+Hoary Marmot,2013,4,21
+Hoary Marmot,2014,4,4
+Hoary Marmot,2015,2,2
+Hoary Marmot,2016,5,6
+Hoary Marmot,2017,5,6
+Hoary Marmot,2018,3,6
+Hoary Marmot,2019,15,19
+Hoary Marmot,2020,4,7
+Hoary Marmot,2021,12,53
+Hoary Marmot,2022,5,7
+Hoary Marmot,2023,7,11
+Hoary Marmot,2024,6,7
+Honey bee,2010,,
+Honey bee,2011,,
+Honey bee,2012,,
+Honey bee,2013,,
+Honey bee,2014,1,2
+Honey bee,2015,,
+Honey bee,2016,,
+Honey bee,2017,4,10
+Honey bee,2018,1,0
+Honey bee,2019,1,3
+Honey bee,2020,1,2
+Honey bee,2021,,
+Honey bee,2022,1,6
+Honey bee,2023,2,2
+Honey bee,2024,1,2
+Hooded Merganser,2010,,
+Hooded Merganser,2011,,
+Hooded Merganser,2012,,
+Hooded Merganser,2013,,
+Hooded Merganser,2014,,
+Hooded Merganser,2015,,
+Hooded Merganser,2016,,
+Hooded Merganser,2017,,
+Hooded Merganser,2018,1,19
+Hooded Merganser,2019,,
+Hooded Merganser,2020,,
+Hooded Merganser,2021,,
+Hooded Merganser,2022,,
+Hooded Merganser,2023,,
+Hooded Merganser,2024,,
+Hooded Seal,2010,,
+Hooded Seal,2011,,
+Hooded Seal,2012,,
+Hooded Seal,2013,,
+Hooded Seal,2014,,
+Hooded Seal,2015,,
+Hooded Seal,2016,,
+Hooded Seal,2017,,
+Hooded Seal,2018,,
+Hooded Seal,2019,,
+Hooded Seal,2020,1,1
+Hooded Seal,2021,,
+Hooded Seal,2022,,
+Hooded Seal,2023,1,0
+Hooded Seal,2024,,
+Horned Grebe,2010,,
+Horned Grebe,2011,,
+Horned Grebe,2012,1,1
+Horned Grebe,2013,2,11
+Horned Grebe,2014,,
+Horned Grebe,2015,,
+Horned Grebe,2016,1,1
+Horned Grebe,2017,,
+Horned Grebe,2018,,
+Horned Grebe,2019,1,5
+Horned Grebe,2020,,
+Horned Grebe,2021,,
+Horned Grebe,2022,1,1
+Horned Grebe,2023,,
+Horned Grebe,2024,1,1
+House Sparrow,2010,1,1
+House Sparrow,2011,2,3
+House Sparrow,2012,2,1
+House Sparrow,2013,5,3
+House Sparrow,2014,4,4
+House Sparrow,2015,5,7
+House Sparrow,2016,6,5
+House Sparrow,2017,6,8
+House Sparrow,2018,5,4
+House Sparrow,2019,9,7
+House Sparrow,2020,6,8
+House Sparrow,2021,23,18
+House Sparrow,2022,16,19
+House Sparrow,2023,17,19
+House Sparrow,2024,9,11
+Humpback Whale,2010,2,10
+Humpback Whale,2011,1,2
+Humpback Whale,2012,2,5
+Humpback Whale,2013,,
+Humpback Whale,2014,2,25
+Humpback Whale,2015,2,4
+Humpback Whale,2016,3,23
+Humpback Whale,2017,,
+Humpback Whale,2018,1,6
+Humpback Whale,2019,1,3
+Humpback Whale,2020,2,56
+Humpback Whale,2021,2,12
+Humpback Whale,2022,,
+Humpback Whale,2023,,
+Humpback Whale,2024,1,0
+Jackrabbit,2010,,
+Jackrabbit,2011,,
+Jackrabbit,2012,,
+Jackrabbit,2013,1,2
+Jackrabbit,2014,1,0
+Jackrabbit,2015,,
+Jackrabbit,2016,,
+Jackrabbit,2017,1,0
+Jackrabbit,2018,,
+Jackrabbit,2019,,
+Jackrabbit,2020,1,0
+Jackrabbit,2021,,
+Jackrabbit,2022,3,1
+Jackrabbit,2023,,
+Jackrabbit,2024,,
+Killdeer,2010,,
+Killdeer,2011,,
+Killdeer,2012,,
+Killdeer,2013,1,2
+Killdeer,2014,,
+Killdeer,2015,,
+Killdeer,2016,,
+Killdeer,2017,,
+Killdeer,2018,,
+Killdeer,2019,,
+Killdeer,2020,1,7
+Killdeer,2021,,
+Killdeer,2022,1,3
+Killdeer,2023,,
+Killdeer,2024,,
+Killer Whale,2010,,
+Killer Whale,2011,,
+Killer Whale,2012,,
+Killer Whale,2013,1,15
+Killer Whale,2014,1,1
+Killer Whale,2015,1,10
+Killer Whale,2016,1,1
+Killer Whale,2017,,
+Killer Whale,2018,,
+Killer Whale,2019,,
+Killer Whale,2020,1,1
+Killer Whale,2021,,
+Killer Whale,2022,,
+Killer Whale,2023,,
+Killer Whale,2024,,
+Lake Whitefish,2010,,
+Lake Whitefish,2011,,
+Lake Whitefish,2012,,
+Lake Whitefish,2013,,
+Lake Whitefish,2014,,
+Lake Whitefish,2015,,
+Lake Whitefish,2016,1,1
+Lake Whitefish,2017,,
+Lake Whitefish,2018,,
+Lake Whitefish,2019,,
+Lake Whitefish,2020,,
+Lake Whitefish,2021,1,0
+Lake Whitefish,2022,,
+Lake Whitefish,2023,,
+Lake Whitefish,2024,,
+Least Bittern,2010,,
+Least Bittern,2011,,
+Least Bittern,2012,,
+Least Bittern,2013,,
+Least Bittern,2014,,
+Least Bittern,2015,,
+Least Bittern,2016,,
+Least Bittern,2017,,
+Least Bittern,2018,,
+Least Bittern,2019,,
+Least Bittern,2020,,
+Least Bittern,2021,,
+Least Bittern,2022,1,0
+Least Bittern,2023,,
+Least Bittern,2024,,
+Least Chipmunk,2010,3,2
+Least Chipmunk,2011,,
+Least Chipmunk,2012,,
+Least Chipmunk,2013,,
+Least Chipmunk,2014,4,6
+Least Chipmunk,2015,3,3
+Least Chipmunk,2016,1,1
+Least Chipmunk,2017,2,1
+Least Chipmunk,2018,1,0
+Least Chipmunk,2019,4,10
+Least Chipmunk,2020,2,3
+Least Chipmunk,2021,5,5
+Least Chipmunk,2022,1,2
+Least Chipmunk,2023,3,3
+Least Chipmunk,2024,5,6
+Least Weasel,2010,,
+Least Weasel,2011,,
+Least Weasel,2012,1,1
+Least Weasel,2013,,
+Least Weasel,2014,1,2
+Least Weasel,2015,,
+Least Weasel,2016,1,3
+Least Weasel,2017,,
+Least Weasel,2018,,
+Least Weasel,2019,1,0
+Least Weasel,2020,1,5
+Least Weasel,2021,1,1
+Least Weasel,2022,,
+Least Weasel,2023,,
+Least Weasel,2024,1,1
+Leatherback Sea Turtle,2010,,
+Leatherback Sea Turtle,2011,,
+Leatherback Sea Turtle,2012,,
+Leatherback Sea Turtle,2013,,
+Leatherback Sea Turtle,2014,,
+Leatherback Sea Turtle,2015,,
+Leatherback Sea Turtle,2016,,
+Leatherback Sea Turtle,2017,,
+Leatherback Sea Turtle,2018,1,1
+Leatherback Sea Turtle,2019,,
+Leatherback Sea Turtle,2020,,
+Leatherback Sea Turtle,2021,,
+Leatherback Sea Turtle,2022,,
+Leatherback Sea Turtle,2023,,
+Leatherback Sea Turtle,2024,1,2
+Lewis's Woodpecker,2010,,
+Lewis's Woodpecker,2011,,
+Lewis's Woodpecker,2012,,
+Lewis's Woodpecker,2013,,
+Lewis's Woodpecker,2014,,
+Lewis's Woodpecker,2015,,
+Lewis's Woodpecker,2016,1,1
+Lewis's Woodpecker,2017,,
+Lewis's Woodpecker,2018,,
+Lewis's Woodpecker,2019,,
+Lewis's Woodpecker,2020,,
+Lewis's Woodpecker,2021,,
+Lewis's Woodpecker,2022,,
+Lewis's Woodpecker,2023,,
+Lewis's Woodpecker,2024,,
+Lincoln's Sparrow,2010,,
+Lincoln's Sparrow,2011,,
+Lincoln's Sparrow,2012,,
+Lincoln's Sparrow,2013,,
+Lincoln's Sparrow,2014,,
+Lincoln's Sparrow,2015,,
+Lincoln's Sparrow,2016,,
+Lincoln's Sparrow,2017,,
+Lincoln's Sparrow,2018,,
+Lincoln's Sparrow,2019,,
+Lincoln's Sparrow,2020,,
+Lincoln's Sparrow,2021,,
+Lincoln's Sparrow,2022,1,1
+Lincoln's Sparrow,2023,,
+Lincoln's Sparrow,2024,,
+Little Brown Myotis,2010,1,1
+Little Brown Myotis,2011,2,56
+Little Brown Myotis,2012,1,2
+Little Brown Myotis,2013,1,1
+Little Brown Myotis,2014,5,8
+Little Brown Myotis,2015,3,9
+Little Brown Myotis,2016,2,3
+Little Brown Myotis,2017,5,6
+Little Brown Myotis,2018,11,16
+Little Brown Myotis,2019,14,18
+Little Brown Myotis,2020,17,24
+Little Brown Myotis,2021,35,155
+Little Brown Myotis,2022,19,20
+Little Brown Myotis,2023,32,49
+Little Brown Myotis,2024,26,54
+Loggerhead Shrike Prairie,2010,,
+Loggerhead Shrike Prairie,2011,,
+Loggerhead Shrike Prairie,2012,,
+Loggerhead Shrike Prairie,2013,,
+Loggerhead Shrike Prairie,2014,,
+Loggerhead Shrike Prairie,2015,,
+Loggerhead Shrike Prairie,2016,,
+Loggerhead Shrike Prairie,2017,,
+Loggerhead Shrike Prairie,2018,,
+Loggerhead Shrike Prairie,2019,,
+Loggerhead Shrike Prairie,2020,,
+Loggerhead Shrike Prairie,2021,,
+Loggerhead Shrike Prairie,2022,7,3
+Loggerhead Shrike Prairie,2023,,
+Loggerhead Shrike Prairie,2024,,
+Long-beaked Common Dolphin,2010,,
+Long-beaked Common Dolphin,2011,,
+Long-beaked Common Dolphin,2012,,
+Long-beaked Common Dolphin,2013,,
+Long-beaked Common Dolphin,2014,1,10
+Long-beaked Common Dolphin,2015,,
+Long-beaked Common Dolphin,2016,,
+Long-beaked Common Dolphin,2017,,
+Long-beaked Common Dolphin,2018,1,87
+Long-beaked Common Dolphin,2019,,
+Long-beaked Common Dolphin,2020,,
+Long-beaked Common Dolphin,2021,1,1
+Long-beaked Common Dolphin,2022,,
+Long-beaked Common Dolphin,2023,,
+Long-beaked Common Dolphin,2024,,
+Long-eared Myotis,2010,,
+Long-eared Myotis,2011,,
+Long-eared Myotis,2012,,
+Long-eared Myotis,2013,,
+Long-eared Myotis,2014,,
+Long-eared Myotis,2015,,
+Long-eared Myotis,2016,,
+Long-eared Myotis,2017,,
+Long-eared Myotis,2018,,
+Long-eared Myotis,2019,1,1
+Long-eared Myotis,2020,,
+Long-eared Myotis,2021,2,3
+Long-eared Myotis,2022,,
+Long-eared Myotis,2023,,
+Long-eared Myotis,2024,1,1
+Long-eared Owl,2010,,
+Long-eared Owl,2011,,
+Long-eared Owl,2012,2,6
+Long-eared Owl,2013,2,5
+Long-eared Owl,2014,,
+Long-eared Owl,2015,,
+Long-eared Owl,2016,,
+Long-eared Owl,2017,1,1
+Long-eared Owl,2018,,
+Long-eared Owl,2019,,
+Long-eared Owl,2020,,
+Long-eared Owl,2021,,
+Long-eared Owl,2022,,
+Long-eared Owl,2023,,
+Long-eared Owl,2024,,
+Long-finned Pilot Whale,2010,,
+Long-finned Pilot Whale,2011,,
+Long-finned Pilot Whale,2012,1,1
+Long-finned Pilot Whale,2013,,
+Long-finned Pilot Whale,2014,,
+Long-finned Pilot Whale,2015,,
+Long-finned Pilot Whale,2016,,
+Long-finned Pilot Whale,2017,,
+Long-finned Pilot Whale,2018,,
+Long-finned Pilot Whale,2019,1,9
+Long-finned Pilot Whale,2020,,
+Long-finned Pilot Whale,2021,,
+Long-finned Pilot Whale,2022,,
+Long-finned Pilot Whale,2023,,
+Long-finned Pilot Whale,2024,1,30
+Long-legged Myotis,2010,,
+Long-legged Myotis,2011,,
+Long-legged Myotis,2012,,
+Long-legged Myotis,2013,,
+Long-legged Myotis,2014,,
+Long-legged Myotis,2015,,
+Long-legged Myotis,2016,,
+Long-legged Myotis,2017,,
+Long-legged Myotis,2018,,
+Long-legged Myotis,2019,,
+Long-legged Myotis,2020,,
+Long-legged Myotis,2021,,
+Long-legged Myotis,2022,,
+Long-legged Myotis,2023,1,2
+Long-legged Myotis,2024,,
+Long-tailed Duck,2010,,
+Long-tailed Duck,2011,,
+Long-tailed Duck,2012,,
+Long-tailed Duck,2013,,
+Long-tailed Duck,2014,,
+Long-tailed Duck,2015,,
+Long-tailed Duck,2016,,
+Long-tailed Duck,2017,,
+Long-tailed Duck,2018,,
+Long-tailed Duck,2019,,
+Long-tailed Duck,2020,,
+Long-tailed Duck,2021,,
+Long-tailed Duck,2022,1,6
+Long-tailed Duck,2023,,
+Long-tailed Duck,2024,,
+Long-tailed Weasel,2010,,
+Long-tailed Weasel,2011,,
+Long-tailed Weasel,2012,,
+Long-tailed Weasel,2013,,
+Long-tailed Weasel,2014,,
+Long-tailed Weasel,2015,,
+Long-tailed Weasel,2016,,
+Long-tailed Weasel,2017,,
+Long-tailed Weasel,2018,,
+Long-tailed Weasel,2019,,
+Long-tailed Weasel,2020,,
+Long-tailed Weasel,2021,,
+Long-tailed Weasel,2022,1,0
+Long-tailed Weasel,2023,1,0
+Long-tailed Weasel,2024,1,0
+Long-toed Salamander,2010,,
+Long-toed Salamander,2011,,
+Long-toed Salamander,2012,,
+Long-toed Salamander,2013,1,1
+Long-toed Salamander,2014,,
+Long-toed Salamander,2015,,
+Long-toed Salamander,2016,,
+Long-toed Salamander,2017,,
+Long-toed Salamander,2018,1,11
+Long-toed Salamander,2019,1,0
+Long-toed Salamander,2020,,
+Long-toed Salamander,2021,1,3
+Long-toed Salamander,2022,2,9
+Long-toed Salamander,2023,1,9
+Long-toed Salamander,2024,2,18
+Longnose lancetfish,2010,,
+Longnose lancetfish,2011,,
+Longnose lancetfish,2012,,
+Longnose lancetfish,2013,,
+Longnose lancetfish,2014,,
+Longnose lancetfish,2015,,
+Longnose lancetfish,2016,,
+Longnose lancetfish,2017,,
+Longnose lancetfish,2018,,
+Longnose lancetfish,2019,,
+Longnose lancetfish,2020,,
+Longnose lancetfish,2021,1,2
+Longnose lancetfish,2022,,
+Longnose lancetfish,2023,,
+Longnose lancetfish,2024,,
+Lynx,2010,3,7
+Lynx,2011,13,25
+Lynx,2012,12,21
+Lynx,2013,14,24
+Lynx,2014,2,4
+Lynx,2015,9,18
+Lynx,2016,2,2
+Lynx,2017,2,2
+Lynx,2018,14,29
+Lynx,2019,13,23
+Lynx,2020,6,14
+Lynx,2021,6,9
+Lynx,2022,1,3
+Lynx,2023,5,13
+Lynx,2024,8,11
+Magpie,2010,9,34
+Magpie,2011,5,3
+Magpie,2012,7,8
+Magpie,2013,7,5
+Magpie,2014,10,7
+Magpie,2015,18,23
+Magpie,2016,13,11
+Magpie,2017,18,19
+Magpie,2018,14,55
+Magpie,2019,16,13
+Magpie,2020,11,10
+Magpie,2021,23,27
+Magpie,2022,19,26
+Magpie,2023,25,30
+Magpie,2024,16,18
+Mallard,2010,2,2
+Mallard,2011,2,2
+Mallard,2012,2,2
+Mallard,2013,2,1
+Mallard,2014,3,6
+Mallard,2015,1,1
+Mallard,2016,4,5
+Mallard,2017,5,23
+Mallard,2018,7,13
+Mallard,2019,3,4
+Mallard,2020,6,4
+Mallard,2021,7,7
+Mallard,2022,7,13
+Mallard,2023,7,7
+Mallard,2024,5,6
+Marten,2010,13,31
+Marten,2011,21,28
+Marten,2012,40,75
+Marten,2013,32,30
+Marten,2014,42,42
+Marten,2015,37,47
+Marten,2016,38,52
+Marten,2017,53,84
+Marten,2018,59,174
+Marten,2019,53,99
+Marten,2020,65,123
+Marten,2021,55,80
+Marten,2022,36,68
+Marten,2023,48,85
+Marten,2024,67,75
+Massasauga,2010,14,10
+Massasauga,2011,48,36
+Massasauga,2012,5,13
+Massasauga,2013,46,25
+Massasauga,2014,94,61
+Massasauga,2015,137,73
+Massasauga,2016,89,49
+Massasauga,2017,45,23
+Massasauga,2018,72,40
+Massasauga,2019,58,30
+Massasauga,2020,12,6
+Massasauga,2021,20,13
+Massasauga,2022,37,22
+Massasauga,2023,24,10
+Massasauga,2024,60,18
+Merlin,2010,2,2
+Merlin,2011,3,2
+Merlin,2012,2,2
+Merlin,2013,,
+Merlin,2014,1,1
+Merlin,2015,3,10
+Merlin,2016,3,7
+Merlin,2017,4,6
+Merlin,2018,,
+Merlin,2019,4,6
+Merlin,2020,1,2
+Merlin,2021,4,4
+Merlin,2022,4,5
+Merlin,2023,1,1
+Merlin,2024,3,3
+Midland Painted Turtle,2010,,
+Midland Painted Turtle,2011,,
+Midland Painted Turtle,2012,,
+Midland Painted Turtle,2013,,
+Midland Painted Turtle,2014,,
+Midland Painted Turtle,2015,,
+Midland Painted Turtle,2016,,
+Midland Painted Turtle,2017,,
+Midland Painted Turtle,2018,,
+Midland Painted Turtle,2019,,
+Midland Painted Turtle,2020,,
+Midland Painted Turtle,2021,,
+Midland Painted Turtle,2022,,
+Midland Painted Turtle,2023,14,10
+Midland Painted Turtle,2024,6,9
+Mink,2010,1,1
+Mink,2011,,
+Mink,2012,,
+Mink,2013,,
+Mink,2014,,
+Mink,2015,5,7
+Mink,2016,1,1
+Mink,2017,2,1
+Mink,2018,3,5
+Mink,2019,1,1
+Mink,2020,2,1
+Mink,2021,3,1
+Mink,2022,4,7
+Mink,2023,2,4
+Mink,2024,3,2
+Minke Whale,2010,3,11
+Minke Whale,2011,2,2
+Minke Whale,2012,,
+Minke Whale,2013,1,1
+Minke Whale,2014,3,14
+Minke Whale,2015,1,1
+Minke Whale,2016,3,57
+Minke Whale,2017,3,31
+Minke Whale,2018,1,2
+Minke Whale,2019,3,139
+Minke Whale,2020,2,8
+Minke Whale,2021,,
+Minke Whale,2022,,
+Minke Whale,2023,,
+Minke Whale,2024,2,7
+Moose,2010,126,374
+Moose,2011,142,389
+Moose,2012,128,402
+Moose,2013,99,315
+Moose,2014,92,254
+Moose,2015,85,374
+Moose,2016,91,240
+Moose,2017,110,313
+Moose,2018,140,1327
+Moose,2019,174,462
+Moose,2020,171,429
+Moose,2021,114,361
+Moose,2022,146,438
+Moose,2023,169,465
+Moose,2024,124,551
+Mountain Goat,2010,12,52
+Mountain Goat,2011,28,45
+Mountain Goat,2012,11,24
+Mountain Goat,2013,17,41
+Mountain Goat,2014,24,74
+Mountain Goat,2015,35,68
+Mountain Goat,2016,26,75
+Mountain Goat,2017,29,40
+Mountain Goat,2018,28,80
+Mountain Goat,2019,40,90
+Mountain Goat,2020,26,122
+Mountain Goat,2021,38,79
+Mountain Goat,2022,53,129
+Mountain Goat,2023,44,124
+Mountain Goat,2024,53,113
+Mountain Whitefish,2010,,
+Mountain Whitefish,2011,,
+Mountain Whitefish,2012,,
+Mountain Whitefish,2013,,
+Mountain Whitefish,2014,,
+Mountain Whitefish,2015,1,2
+Mountain Whitefish,2016,,
+Mountain Whitefish,2017,,
+Mountain Whitefish,2018,,
+Mountain Whitefish,2019,,
+Mountain Whitefish,2020,,
+Mountain Whitefish,2021,,
+Mountain Whitefish,2022,,
+Mountain Whitefish,2023,1,2
+Mountain Whitefish,2024,,
+Mule Deer,2010,228,507
+Mule Deer,2011,177,303
+Mule Deer,2012,158,277
+Mule Deer,2013,127,285
+Mule Deer,2014,115,164
+Mule Deer,2015,156,407
+Mule Deer,2016,139,234
+Mule Deer,2017,140,244
+Mule Deer,2018,138,255
+Mule Deer,2019,175,334
+Mule Deer,2020,185,396
+Mule Deer,2021,181,480
+Mule Deer,2022,150,361
+Mule Deer,2023,183,468
+Mule Deer,2024,199,347
+Muskrat,2010,1,1
+Muskrat,2011,,
+Muskrat,2012,1,1
+Muskrat,2013,,
+Muskrat,2014,5,9
+Muskrat,2015,4,4
+Muskrat,2016,7,7
+Muskrat,2017,4,3
+Muskrat,2018,3,3
+Muskrat,2019,5,8
+Muskrat,2020,4,4
+Muskrat,2021,8,7
+Muskrat,2022,7,12
+Muskrat,2023,9,7
+Muskrat,2024,9,7
+Mute Swan,2010,,
+Mute Swan,2011,,
+Mute Swan,2012,,
+Mute Swan,2013,1,8
+Mute Swan,2014,,
+Mute Swan,2015,,
+Mute Swan,2016,,
+Mute Swan,2017,,
+Mute Swan,2018,,
+Mute Swan,2019,,
+Mute Swan,2020,,
+Mute Swan,2021,,
+Mute Swan,2022,2,3
+Mute Swan,2023,,
+Mute Swan,2024,,
+Nelson's Sparrow,2010,,
+Nelson's Sparrow,2011,,
+Nelson's Sparrow,2012,,
+Nelson's Sparrow,2013,,
+Nelson's Sparrow,2014,,
+Nelson's Sparrow,2015,,
+Nelson's Sparrow,2016,,
+Nelson's Sparrow,2017,,
+Nelson's Sparrow,2018,,
+Nelson's Sparrow,2019,,
+Nelson's Sparrow,2020,,
+Nelson's Sparrow,2021,,
+Nelson's Sparrow,2022,,
+Nelson's Sparrow,2023,,
+Nelson's Sparrow,2024,1,1
+Newfoundland Marten,2010,,
+Newfoundland Marten,2011,,
+Newfoundland Marten,2012,,
+Newfoundland Marten,2013,,
+Newfoundland Marten,2014,,
+Newfoundland Marten,2015,,
+Newfoundland Marten,2016,,
+Newfoundland Marten,2017,,
+Newfoundland Marten,2018,1,1
+Newfoundland Marten,2019,,
+Newfoundland Marten,2020,,
+Newfoundland Marten,2021,,
+Newfoundland Marten,2022,,
+Newfoundland Marten,2023,1,1
+Newfoundland Marten,2024,,
+None,2010,83,140
+None,2011,100,182
+None,2012,112,212
+None,2013,111,236
+None,2014,171,424
+None,2015,147,301
+None,2016,152,324
+None,2017,136,342
+None,2018,140,281
+None,2019,178,507
+None,2020,199,504
+None,2021,215,663
+None,2022,248,660
+None,2023,275,692
+None,2024,411,840
+Northern Alligator Lizard,2010,1,1
+Northern Alligator Lizard,2011,,
+Northern Alligator Lizard,2012,,
+Northern Alligator Lizard,2013,,
+Northern Alligator Lizard,2014,,
+Northern Alligator Lizard,2015,,
+Northern Alligator Lizard,2016,,
+Northern Alligator Lizard,2017,,
+Northern Alligator Lizard,2018,,
+Northern Alligator Lizard,2019,,
+Northern Alligator Lizard,2020,,
+Northern Alligator Lizard,2021,,
+Northern Alligator Lizard,2022,,
+Northern Alligator Lizard,2023,,
+Northern Alligator Lizard,2024,,
+Northern Elephant Seal,2010,,
+Northern Elephant Seal,2011,,
+Northern Elephant Seal,2012,1,5
+Northern Elephant Seal,2013,1,3
+Northern Elephant Seal,2014,1,4
+Northern Elephant Seal,2015,,
+Northern Elephant Seal,2016,,
+Northern Elephant Seal,2017,1,19
+Northern Elephant Seal,2018,3,7
+Northern Elephant Seal,2019,3,15
+Northern Elephant Seal,2020,1,2
+Northern Elephant Seal,2021,4,12
+Northern Elephant Seal,2022,1,0
+Northern Elephant Seal,2023,4,15
+Northern Elephant Seal,2024,,
+Northern Flicker,2010,,
+Northern Flicker,2011,,
+Northern Flicker,2012,3,2
+Northern Flicker,2013,,
+Northern Flicker,2014,1,0
+Northern Flicker,2015,1,1
+Northern Flicker,2016,2,4
+Northern Flicker,2017,2,1
+Northern Flicker,2018,3,10
+Northern Flicker,2019,3,6
+Northern Flicker,2020,2,3
+Northern Flicker,2021,3,6
+Northern Flicker,2022,8,11
+Northern Flicker,2023,2,1
+Northern Flicker,2024,5,4
+Northern Flying Squirrel,2010,,
+Northern Flying Squirrel,2011,,
+Northern Flying Squirrel,2012,,
+Northern Flying Squirrel,2013,,
+Northern Flying Squirrel,2014,,
+Northern Flying Squirrel,2015,,
+Northern Flying Squirrel,2016,,
+Northern Flying Squirrel,2017,,
+Northern Flying Squirrel,2018,,
+Northern Flying Squirrel,2019,2,2
+Northern Flying Squirrel,2020,,
+Northern Flying Squirrel,2021,2,2
+Northern Flying Squirrel,2022,2,6
+Northern Flying Squirrel,2023,,
+Northern Flying Squirrel,2024,,
+Northern Fur Seal,2010,,
+Northern Fur Seal,2011,,
+Northern Fur Seal,2012,,
+Northern Fur Seal,2013,,
+Northern Fur Seal,2014,,
+Northern Fur Seal,2015,,
+Northern Fur Seal,2016,,
+Northern Fur Seal,2017,,
+Northern Fur Seal,2018,,
+Northern Fur Seal,2019,1,1
+Northern Fur Seal,2020,,
+Northern Fur Seal,2021,,
+Northern Fur Seal,2022,,
+Northern Fur Seal,2023,1,1
+Northern Fur Seal,2024,,
+Northern Gannet,2010,8,13
+Northern Gannet,2011,9,14
+Northern Gannet,2012,6,9
+Northern Gannet,2013,3,6
+Northern Gannet,2014,1,2
+Northern Gannet,2015,10,5
+Northern Gannet,2016,5,3
+Northern Gannet,2017,7,15
+Northern Gannet,2018,3,2
+Northern Gannet,2019,2,3
+Northern Gannet,2020,3,2
+Northern Gannet,2021,2,2
+Northern Gannet,2022,81,121
+Northern Gannet,2023,13,10
+Northern Gannet,2024,2,1
+Northern Goshawk,2010,,
+Northern Goshawk,2011,,
+Northern Goshawk,2012,,
+Northern Goshawk,2013,,
+Northern Goshawk,2014,,
+Northern Goshawk,2015,,
+Northern Goshawk,2016,,
+Northern Goshawk,2017,,
+Northern Goshawk,2018,,
+Northern Goshawk,2019,,
+Northern Goshawk,2020,,
+Northern Goshawk,2021,,
+Northern Goshawk,2022,1,1
+Northern Goshawk,2023,,
+Northern Goshawk,2024,1,1
+Northern Harrier,2010,,
+Northern Harrier,2011,,
+Northern Harrier,2012,1,1
+Northern Harrier,2013,,
+Northern Harrier,2014,,
+Northern Harrier,2015,,
+Northern Harrier,2016,,
+Northern Harrier,2017,,
+Northern Harrier,2018,,
+Northern Harrier,2019,,
+Northern Harrier,2020,,
+Northern Harrier,2021,,
+Northern Harrier,2022,,
+Northern Harrier,2023,,
+Northern Harrier,2024,,
+Northern Hawk Owl,2010,2,1
+Northern Hawk Owl,2011,2,1
+Northern Hawk Owl,2012,2,1
+Northern Hawk Owl,2013,2,1
+Northern Hawk Owl,2014,,
+Northern Hawk Owl,2015,,
+Northern Hawk Owl,2016,,
+Northern Hawk Owl,2017,,
+Northern Hawk Owl,2018,,
+Northern Hawk Owl,2019,,
+Northern Hawk Owl,2020,,
+Northern Hawk Owl,2021,,
+Northern Hawk Owl,2022,,
+Northern Hawk Owl,2023,,
+Northern Hawk Owl,2024,,
+Northern Leopard Frog,2010,,
+Northern Leopard Frog,2011,,
+Northern Leopard Frog,2012,,
+Northern Leopard Frog,2013,,
+Northern Leopard Frog,2014,,
+Northern Leopard Frog,2015,,
+Northern Leopard Frog,2016,,
+Northern Leopard Frog,2017,,
+Northern Leopard Frog,2018,,
+Northern Leopard Frog,2019,,
+Northern Leopard Frog,2020,,
+Northern Leopard Frog,2021,1,3
+Northern Leopard Frog,2022,,
+Northern Leopard Frog,2023,,
+Northern Leopard Frog,2024,,
+Northern Map Turtle,2010,,
+Northern Map Turtle,2011,,
+Northern Map Turtle,2012,,
+Northern Map Turtle,2013,,
+Northern Map Turtle,2014,,
+Northern Map Turtle,2015,,
+Northern Map Turtle,2016,,
+Northern Map Turtle,2017,,
+Northern Map Turtle,2018,,
+Northern Map Turtle,2019,,
+Northern Map Turtle,2020,,
+Northern Map Turtle,2021,,
+Northern Map Turtle,2022,,
+Northern Map Turtle,2023,2,1
+Northern Map Turtle,2024,,
+Northern Myotis,2010,,
+Northern Myotis,2011,,
+Northern Myotis,2012,,
+Northern Myotis,2013,,
+Northern Myotis,2014,1,2
+Northern Myotis,2015,,
+Northern Myotis,2016,,
+Northern Myotis,2017,,
+Northern Myotis,2018,,
+Northern Myotis,2019,,
+Northern Myotis,2020,,
+Northern Myotis,2021,,
+Northern Myotis,2022,,
+Northern Myotis,2023,,
+Northern Myotis,2024,,
+Northern Pygmy-Owl,2010,,
+Northern Pygmy-Owl,2011,,
+Northern Pygmy-Owl,2012,,
+Northern Pygmy-Owl,2013,2,5
+Northern Pygmy-Owl,2014,,
+Northern Pygmy-Owl,2015,1,1
+Northern Pygmy-Owl,2016,,
+Northern Pygmy-Owl,2017,,
+Northern Pygmy-Owl,2018,5,8
+Northern Pygmy-Owl,2019,1,0
+Northern Pygmy-Owl,2020,3,5
+Northern Pygmy-Owl,2021,,
+Northern Pygmy-Owl,2022,,
+Northern Pygmy-Owl,2023,,
+Northern Pygmy-Owl,2024,2,2
+Northern Right-whale Dolphin,2010,,
+Northern Right-whale Dolphin,2011,,
+Northern Right-whale Dolphin,2012,,
+Northern Right-whale Dolphin,2013,,
+Northern Right-whale Dolphin,2014,1,4
+Northern Right-whale Dolphin,2015,,
+Northern Right-whale Dolphin,2016,,
+Northern Right-whale Dolphin,2017,,
+Northern Right-whale Dolphin,2018,,
+Northern Right-whale Dolphin,2019,,
+Northern Right-whale Dolphin,2020,1,2
+Northern Right-whale Dolphin,2021,,
+Northern Right-whale Dolphin,2022,,
+Northern Right-whale Dolphin,2023,,
+Northern Right-whale Dolphin,2024,,
+Northern Rough-winged Swallow,2010,1,0
+Northern Rough-winged Swallow,2011,,
+Northern Rough-winged Swallow,2012,,
+Northern Rough-winged Swallow,2013,,
+Northern Rough-winged Swallow,2014,,
+Northern Rough-winged Swallow,2015,,
+Northern Rough-winged Swallow,2016,,
+Northern Rough-winged Swallow,2017,,
+Northern Rough-winged Swallow,2018,,
+Northern Rough-winged Swallow,2019,,
+Northern Rough-winged Swallow,2020,,
+Northern Rough-winged Swallow,2021,,
+Northern Rough-winged Swallow,2022,,
+Northern Rough-winged Swallow,2023,,
+Northern Rough-winged Swallow,2024,,
+Northern Saw-whet Owl,2010,1,1
+Northern Saw-whet Owl,2011,2,1
+Northern Saw-whet Owl,2012,2,2
+Northern Saw-whet Owl,2013,,
+Northern Saw-whet Owl,2014,2,2
+Northern Saw-whet Owl,2015,1,1
+Northern Saw-whet Owl,2016,,
+Northern Saw-whet Owl,2017,2,3
+Northern Saw-whet Owl,2018,7,12
+Northern Saw-whet Owl,2019,3,4
+Northern Saw-whet Owl,2020,2,0
+Northern Saw-whet Owl,2021,2,3
+Northern Saw-whet Owl,2022,,
+Northern Saw-whet Owl,2023,5,5
+Northern Saw-whet Owl,2024,6,7
+Northern Shoveler,2010,,
+Northern Shoveler,2011,,
+Northern Shoveler,2012,,
+Northern Shoveler,2013,,
+Northern Shoveler,2014,,
+Northern Shoveler,2015,,
+Northern Shoveler,2016,,
+Northern Shoveler,2017,,
+Northern Shoveler,2018,,
+Northern Shoveler,2019,1,1
+Northern Shoveler,2020,1,1
+Northern Shoveler,2021,,
+Northern Shoveler,2022,,
+Northern Shoveler,2023,,
+Northern Shoveler,2024,,
+Northern Spring Peeper,2010,,
+Northern Spring Peeper,2011,,
+Northern Spring Peeper,2012,,
+Northern Spring Peeper,2013,,
+Northern Spring Peeper,2014,,
+Northern Spring Peeper,2015,,
+Northern Spring Peeper,2016,,
+Northern Spring Peeper,2017,,
+Northern Spring Peeper,2018,,
+Northern Spring Peeper,2019,,
+Northern Spring Peeper,2020,,
+Northern Spring Peeper,2021,1,3
+Northern Spring Peeper,2022,,
+Northern Spring Peeper,2023,,
+Northern Spring Peeper,2024,,
+Northern Waterthrush,2010,,
+Northern Waterthrush,2011,,
+Northern Waterthrush,2012,,
+Northern Waterthrush,2013,,
+Northern Waterthrush,2014,,
+Northern Waterthrush,2015,,
+Northern Waterthrush,2016,,
+Northern Waterthrush,2017,,
+Northern Waterthrush,2018,,
+Northern Waterthrush,2019,,
+Northern Waterthrush,2020,1,1
+Northern Waterthrush,2021,,
+Northern Waterthrush,2022,1,1
+Northern Waterthrush,2023,,
+Northern Waterthrush,2024,,
+Ocean Sunfish,2010,,
+Ocean Sunfish,2011,,
+Ocean Sunfish,2012,,
+Ocean Sunfish,2013,,
+Ocean Sunfish,2014,,
+Ocean Sunfish,2015,,
+Ocean Sunfish,2016,,
+Ocean Sunfish,2017,,
+Ocean Sunfish,2018,,
+Ocean Sunfish,2019,,
+Ocean Sunfish,2020,,
+Ocean Sunfish,2021,,
+Ocean Sunfish,2022,,
+Ocean Sunfish,2023,1,3
+Ocean Sunfish,2024,,
+Olive Ridley Sea Turtle,2010,,
+Olive Ridley Sea Turtle,2011,1,3
+Olive Ridley Sea Turtle,2012,,
+Olive Ridley Sea Turtle,2013,,
+Olive Ridley Sea Turtle,2014,,
+Olive Ridley Sea Turtle,2015,,
+Olive Ridley Sea Turtle,2016,,
+Olive Ridley Sea Turtle,2017,,
+Olive Ridley Sea Turtle,2018,,
+Olive Ridley Sea Turtle,2019,,
+Olive Ridley Sea Turtle,2020,,
+Olive Ridley Sea Turtle,2021,,
+Olive Ridley Sea Turtle,2022,,
+Olive Ridley Sea Turtle,2023,,
+Olive Ridley Sea Turtle,2024,,
+Opossum,2010,,
+Opossum,2011,,
+Opossum,2012,,
+Opossum,2013,,
+Opossum,2014,,
+Opossum,2015,,
+Opossum,2016,,
+Opossum,2017,,
+Opossum,2018,,
+Opossum,2019,,
+Opossum,2020,,
+Opossum,2021,1,1
+Opossum,2022,,
+Opossum,2023,,
+Opossum,2024,,
+Orange-crowned Warbler,2010,,
+Orange-crowned Warbler,2011,,
+Orange-crowned Warbler,2012,,
+Orange-crowned Warbler,2013,,
+Orange-crowned Warbler,2014,,
+Orange-crowned Warbler,2015,,
+Orange-crowned Warbler,2016,1,1
+Orange-crowned Warbler,2017,,
+Orange-crowned Warbler,2018,,
+Orange-crowned Warbler,2019,1,1
+Orange-crowned Warbler,2020,,
+Orange-crowned Warbler,2021,,
+Orange-crowned Warbler,2022,,
+Orange-crowned Warbler,2023,,
+Orange-crowned Warbler,2024,,
+Osprey,2010,,
+Osprey,2011,2,14
+Osprey,2012,3,8
+Osprey,2013,5,8
+Osprey,2014,1,0
+Osprey,2015,1,0
+Osprey,2016,1,3
+Osprey,2017,,
+Osprey,2018,1,0
+Osprey,2019,5,14
+Osprey,2020,2,1
+Osprey,2021,2,3
+Osprey,2022,5,6
+Osprey,2023,1,1
+Osprey,2024,2,1
+Pacific Salmon,2010,,
+Pacific Salmon,2011,,
+Pacific Salmon,2012,,
+Pacific Salmon,2013,,
+Pacific Salmon,2014,,
+Pacific Salmon,2015,,
+Pacific Salmon,2016,,
+Pacific Salmon,2017,,
+Pacific Salmon,2018,,
+Pacific Salmon,2019,,
+Pacific Salmon,2020,3,3
+Pacific Salmon,2021,,
+Pacific Salmon,2022,1,1
+Pacific Salmon,2023,2,2
+Pacific Salmon,2024,3,3
+Pacific White-sided Dolphin,2010,,
+Pacific White-sided Dolphin,2011,,
+Pacific White-sided Dolphin,2012,,
+Pacific White-sided Dolphin,2013,,
+Pacific White-sided Dolphin,2014,,
+Pacific White-sided Dolphin,2015,,
+Pacific White-sided Dolphin,2016,,
+Pacific White-sided Dolphin,2017,,
+Pacific White-sided Dolphin,2018,,
+Pacific White-sided Dolphin,2019,,
+Pacific White-sided Dolphin,2020,,
+Pacific White-sided Dolphin,2021,,
+Pacific White-sided Dolphin,2022,1,13
+Pacific White-sided Dolphin,2023,,
+Pacific White-sided Dolphin,2024,,
+Peregrine Falcon,2010,,
+Peregrine Falcon,2011,,
+Peregrine Falcon,2012,,
+Peregrine Falcon,2013,,
+Peregrine Falcon,2014,,
+Peregrine Falcon,2015,1,4
+Peregrine Falcon,2016,1,1
+Peregrine Falcon,2017,,
+Peregrine Falcon,2018,,
+Peregrine Falcon,2019,1,0
+Peregrine Falcon,2020,,
+Peregrine Falcon,2021,,
+Peregrine Falcon,2022,,
+Peregrine Falcon,2023,,
+Peregrine Falcon,2024,,
+Pika,2010,,
+Pika,2011,,
+Pika,2012,,
+Pika,2013,,
+Pika,2014,,
+Pika,2015,,
+Pika,2016,,
+Pika,2017,1,1
+Pika,2018,,
+Pika,2019,,
+Pika,2020,,
+Pika,2021,,
+Pika,2022,,
+Pika,2023,,
+Pika,2024,,
+Pileated Woodpecker,2010,1,2
+Pileated Woodpecker,2011,,
+Pileated Woodpecker,2012,,
+Pileated Woodpecker,2013,1,1
+Pileated Woodpecker,2014,1,1
+Pileated Woodpecker,2015,,
+Pileated Woodpecker,2016,,
+Pileated Woodpecker,2017,,
+Pileated Woodpecker,2018,1,1
+Pileated Woodpecker,2019,,
+Pileated Woodpecker,2020,,
+Pileated Woodpecker,2021,2,2
+Pileated Woodpecker,2022,1,3
+Pileated Woodpecker,2023,,
+Pileated Woodpecker,2024,2,1
+Pine Grosbeak,2010,,
+Pine Grosbeak,2011,,
+Pine Grosbeak,2012,,
+Pine Grosbeak,2013,,
+Pine Grosbeak,2014,,
+Pine Grosbeak,2015,1,1
+Pine Grosbeak,2016,,
+Pine Grosbeak,2017,,
+Pine Grosbeak,2018,,
+Pine Grosbeak,2019,,
+Pine Grosbeak,2020,,
+Pine Grosbeak,2021,,
+Pine Grosbeak,2022,1,2
+Pine Grosbeak,2023,1,1
+Pine Grosbeak,2024,1,2
+Pine Siskin,2010,,
+Pine Siskin,2011,,
+Pine Siskin,2012,1,2
+Pine Siskin,2013,,
+Pine Siskin,2014,,
+Pine Siskin,2015,2,2
+Pine Siskin,2016,1,1
+Pine Siskin,2017,,
+Pine Siskin,2018,,
+Pine Siskin,2019,2,1
+Pine Siskin,2020,,
+Pine Siskin,2021,3,2
+Pine Siskin,2022,2,3
+Pine Siskin,2023,4,5
+Pine Siskin,2024,3,4
+Piping Plover,2010,,
+Piping Plover,2011,,
+Piping Plover,2012,,
+Piping Plover,2013,2,2
+Piping Plover,2014,,
+Piping Plover,2015,1,4
+Piping Plover,2016,,
+Piping Plover,2017,,
+Piping Plover,2018,,
+Piping Plover,2019,,
+Piping Plover,2020,,
+Piping Plover,2021,,
+Piping Plover,2022,,
+Piping Plover,2023,,
+Piping Plover,2024,,
+Plains Bison,2010,19,48
+Plains Bison,2011,48,205
+Plains Bison,2012,33,53
+Plains Bison,2013,41,205
+Plains Bison,2014,22,100
+Plains Bison,2015,47,113
+Plains Bison,2016,55,47
+Plains Bison,2017,38,52
+Plains Bison,2018,54,724
+Plains Bison,2019,95,561
+Plains Bison,2020,63,189
+Plains Bison,2021,43,140
+Plains Bison,2022,66,150
+Plains Bison,2023,46,647
+Plains Bison,2024,29,211
+Plains Gartersnake,2010,,
+Plains Gartersnake,2011,6,5
+Plains Gartersnake,2012,,
+Plains Gartersnake,2013,5,2
+Plains Gartersnake,2014,6,2
+Plains Gartersnake,2015,1,0
+Plains Gartersnake,2016,3,1
+Plains Gartersnake,2017,2,1
+Plains Gartersnake,2018,2,1
+Plains Gartersnake,2019,3,5
+Plains Gartersnake,2020,,
+Plains Gartersnake,2021,66,13
+Plains Gartersnake,2022,9,2
+Plains Gartersnake,2023,8,5
+Plains Gartersnake,2024,,
+Polar Bear,2010,40,25
+Polar Bear,2011,6,5
+Polar Bear,2012,8,7
+Polar Bear,2013,4,7
+Polar Bear,2014,5,6
+Polar Bear,2015,1,1
+Polar Bear,2016,4,5
+Polar Bear,2017,11,20
+Polar Bear,2018,19,12
+Polar Bear,2019,18,20
+Polar Bear,2020,13,81
+Polar Bear,2021,,
+Polar Bear,2022,2,25
+Polar Bear,2023,57,184
+Polar Bear,2024,2,4
+Pond Slider,2010,,
+Pond Slider,2011,,
+Pond Slider,2012,,
+Pond Slider,2013,,
+Pond Slider,2014,,
+Pond Slider,2015,,
+Pond Slider,2016,,
+Pond Slider,2017,,
+Pond Slider,2018,,
+Pond Slider,2019,,
+Pond Slider,2020,,
+Pond Slider,2021,,
+Pond Slider,2022,,
+Pond Slider,2023,,
+Pond Slider,2024,1,4
+Porbeagle shark,2010,,
+Porbeagle shark,2011,,
+Porbeagle shark,2012,,
+Porbeagle shark,2013,,
+Porbeagle shark,2014,,
+Porbeagle shark,2015,,
+Porbeagle shark,2016,,
+Porbeagle shark,2017,,
+Porbeagle shark,2018,,
+Porbeagle shark,2019,,
+Porbeagle shark,2020,,
+Porbeagle shark,2021,1,8
+Porbeagle shark,2022,,
+Porbeagle shark,2023,,
+Porbeagle shark,2024,,
+Porcupine,2010,10,11
+Porcupine,2011,6,5
+Porcupine,2012,13,24
+Porcupine,2013,17,55
+Porcupine,2014,17,20
+Porcupine,2015,15,13
+Porcupine,2016,15,17
+Porcupine,2017,24,66
+Porcupine,2018,15,16
+Porcupine,2019,11,16
+Porcupine,2020,22,17
+Porcupine,2021,22,23
+Porcupine,2022,33,45
+Porcupine,2023,15,15
+Porcupine,2024,23,22
+Prairie Rattlesnake,2010,,
+Prairie Rattlesnake,2011,3,3
+Prairie Rattlesnake,2012,5,4
+Prairie Rattlesnake,2013,2,1
+Prairie Rattlesnake,2014,,
+Prairie Rattlesnake,2015,5,6
+Prairie Rattlesnake,2016,6,2
+Prairie Rattlesnake,2017,7,6
+Prairie Rattlesnake,2018,11,43
+Prairie Rattlesnake,2019,7,14
+Prairie Rattlesnake,2020,4,12
+Prairie Rattlesnake,2021,5,1
+Prairie Rattlesnake,2022,14,6
+Prairie Rattlesnake,2023,15,12
+Prairie Rattlesnake,2024,,
+Pronghorn,2010,,
+Pronghorn,2011,,
+Pronghorn,2012,,
+Pronghorn,2013,,
+Pronghorn,2014,,
+Pronghorn,2015,,
+Pronghorn,2016,,
+Pronghorn,2017,,
+Pronghorn,2018,1,0
+Pronghorn,2019,,
+Pronghorn,2020,,
+Pronghorn,2021,,
+Pronghorn,2022,,
+Pronghorn,2023,,
+Pronghorn,2024,,
+Raccoon,2010,16,51
+Raccoon,2011,18,26
+Raccoon,2012,16,55
+Raccoon,2013,26,69
+Raccoon,2014,17,49
+Raccoon,2015,12,30
+Raccoon,2016,10,16
+Raccoon,2017,18,75
+Raccoon,2018,19,46
+Raccoon,2019,10,40
+Raccoon,2020,15,43
+Raccoon,2021,22,54
+Raccoon,2022,38,173
+Raccoon,2023,46,68
+Raccoon,2024,50,91
+Raven,2010,16,19
+Raven,2011,8,5
+Raven,2012,10,8
+Raven,2013,13,16
+Raven,2014,10,17
+Raven,2015,22,44
+Raven,2016,23,23
+Raven,2017,27,42
+Raven,2018,29,66
+Raven,2019,31,23
+Raven,2020,39,19
+Raven,2021,35,26
+Raven,2022,48,68
+Raven,2023,69,66
+Raven,2024,82,72
+Razorbill,2010,,
+Razorbill,2011,,
+Razorbill,2012,,
+Razorbill,2013,,
+Razorbill,2014,,
+Razorbill,2015,,
+Razorbill,2016,,
+Razorbill,2017,,
+Razorbill,2018,,
+Razorbill,2019,,
+Razorbill,2020,,
+Razorbill,2021,,
+Razorbill,2022,1,53
+Razorbill,2023,,
+Razorbill,2024,1,2
+Red Crossbill,2010,,
+Red Crossbill,2011,,
+Red Crossbill,2012,,
+Red Crossbill,2013,,
+Red Crossbill,2014,,
+Red Crossbill,2015,4,6
+Red Crossbill,2016,,
+Red Crossbill,2017,,
+Red Crossbill,2018,,
+Red Crossbill,2019,,
+Red Crossbill,2020,,
+Red Crossbill,2021,,
+Red Crossbill,2022,1,1
+Red Crossbill,2023,3,3
+Red Crossbill,2024,,
+Red Fox,2010,31,37
+Red Fox,2011,29,35
+Red Fox,2012,49,169
+Red Fox,2013,31,34
+Red Fox,2014,28,34
+Red Fox,2015,27,38
+Red Fox,2016,20,34
+Red Fox,2017,36,35
+Red Fox,2018,44,111
+Red Fox,2019,77,96
+Red Fox,2020,130,177
+Red Fox,2021,83,117
+Red Fox,2022,44,223
+Red Fox,2023,76,105
+Red Fox,2024,81,121
+Red Squirrel,2010,20,44
+Red Squirrel,2011,19,21
+Red Squirrel,2012,28,48
+Red Squirrel,2013,20,29
+Red Squirrel,2014,28,24
+Red Squirrel,2015,15,23
+Red Squirrel,2016,18,57
+Red Squirrel,2017,41,56
+Red Squirrel,2018,28,60
+Red Squirrel,2019,36,58
+Red Squirrel,2020,30,37
+Red Squirrel,2021,29,40
+Red Squirrel,2022,58,62
+Red Squirrel,2023,70,78
+Red Squirrel,2024,45,49
+Red-breasted Merganser,2010,,
+Red-breasted Merganser,2011,1,1
+Red-breasted Merganser,2012,,
+Red-breasted Merganser,2013,1,8
+Red-breasted Merganser,2014,1,2
+Red-breasted Merganser,2015,,
+Red-breasted Merganser,2016,,
+Red-breasted Merganser,2017,1,0
+Red-breasted Merganser,2018,,
+Red-breasted Merganser,2019,,
+Red-breasted Merganser,2020,,
+Red-breasted Merganser,2021,,
+Red-breasted Merganser,2022,2,8
+Red-breasted Merganser,2023,,
+Red-breasted Merganser,2024,,
+Red-breasted Nuthatch,2010,3,2
+Red-breasted Nuthatch,2011,,
+Red-breasted Nuthatch,2012,,
+Red-breasted Nuthatch,2013,,
+Red-breasted Nuthatch,2014,,
+Red-breasted Nuthatch,2015,,
+Red-breasted Nuthatch,2016,,
+Red-breasted Nuthatch,2017,,
+Red-breasted Nuthatch,2018,,
+Red-breasted Nuthatch,2019,,
+Red-breasted Nuthatch,2020,,
+Red-breasted Nuthatch,2021,,
+Red-breasted Nuthatch,2022,,
+Red-breasted Nuthatch,2023,,
+Red-breasted Nuthatch,2024,1,1
+Red-eyed tree frog,2010,,
+Red-eyed tree frog,2011,,
+Red-eyed tree frog,2012,,
+Red-eyed tree frog,2013,,
+Red-eyed tree frog,2014,,
+Red-eyed tree frog,2015,,
+Red-eyed tree frog,2016,,
+Red-eyed tree frog,2017,,
+Red-eyed tree frog,2018,,
+Red-eyed tree frog,2019,,
+Red-eyed tree frog,2020,,
+Red-eyed tree frog,2021,,
+Red-eyed tree frog,2022,,
+Red-eyed tree frog,2023,,
+Red-eyed tree frog,2024,1,16
+Red-eyed Vireo,2010,,
+Red-eyed Vireo,2011,,
+Red-eyed Vireo,2012,,
+Red-eyed Vireo,2013,,
+Red-eyed Vireo,2014,,
+Red-eyed Vireo,2015,,
+Red-eyed Vireo,2016,,
+Red-eyed Vireo,2017,,
+Red-eyed Vireo,2018,,
+Red-eyed Vireo,2019,,
+Red-eyed Vireo,2020,,
+Red-eyed Vireo,2021,,
+Red-eyed Vireo,2022,,
+Red-eyed Vireo,2023,,
+Red-eyed Vireo,2024,1,0
+Red-necked Grebe,2010,,
+Red-necked Grebe,2011,1,1
+Red-necked Grebe,2012,2,3
+Red-necked Grebe,2013,1,1
+Red-necked Grebe,2014,2,1
+Red-necked Grebe,2015,,
+Red-necked Grebe,2016,,
+Red-necked Grebe,2017,,
+Red-necked Grebe,2018,1,1
+Red-necked Grebe,2019,2,3
+Red-necked Grebe,2020,3,4
+Red-necked Grebe,2021,1,1
+Red-necked Grebe,2022,3,6
+Red-necked Grebe,2023,,
+Red-necked Grebe,2024,1,2
+Red-tailed Chipmunk,2010,,
+Red-tailed Chipmunk,2011,1,1
+Red-tailed Chipmunk,2012,,
+Red-tailed Chipmunk,2013,,
+Red-tailed Chipmunk,2014,,
+Red-tailed Chipmunk,2015,,
+Red-tailed Chipmunk,2016,,
+Red-tailed Chipmunk,2017,,
+Red-tailed Chipmunk,2018,,
+Red-tailed Chipmunk,2019,,
+Red-tailed Chipmunk,2020,,
+Red-tailed Chipmunk,2021,,
+Red-tailed Chipmunk,2022,,
+Red-tailed Chipmunk,2023,,
+Red-tailed Chipmunk,2024,,
+Red-tailed Hawk,2010,,
+Red-tailed Hawk,2011,2,18
+Red-tailed Hawk,2012,,
+Red-tailed Hawk,2013,3,3
+Red-tailed Hawk,2014,2,3
+Red-tailed Hawk,2015,4,7
+Red-tailed Hawk,2016,1,1
+Red-tailed Hawk,2017,3,8
+Red-tailed Hawk,2018,2,3
+Red-tailed Hawk,2019,1,1
+Red-tailed Hawk,2020,1,2
+Red-tailed Hawk,2021,4,5
+Red-tailed Hawk,2022,3,1
+Red-tailed Hawk,2023,1,1
+Red-tailed Hawk,2024,3,6
+Red-throated Loon,2010,,
+Red-throated Loon,2011,,
+Red-throated Loon,2012,,
+Red-throated Loon,2013,,
+Red-throated Loon,2014,,
+Red-throated Loon,2015,,
+Red-throated Loon,2016,,
+Red-throated Loon,2017,,
+Red-throated Loon,2018,,
+Red-throated Loon,2019,,
+Red-throated Loon,2020,,
+Red-throated Loon,2021,,
+Red-throated Loon,2022,,
+Red-throated Loon,2023,,
+Red-throated Loon,2024,1,2
+Red-winged Blackbird,2010,,
+Red-winged Blackbird,2011,,
+Red-winged Blackbird,2012,,
+Red-winged Blackbird,2013,,
+Red-winged Blackbird,2014,,
+Red-winged Blackbird,2015,,
+Red-winged Blackbird,2016,,
+Red-winged Blackbird,2017,,
+Red-winged Blackbird,2018,1,0
+Red-winged Blackbird,2019,,
+Red-winged Blackbird,2020,1,1
+Red-winged Blackbird,2021,2,0
+Red-winged Blackbird,2022,2,2
+Red-winged Blackbird,2023,2,1
+Red-winged Blackbird,2024,4,21
+Redhead Duck,2010,,
+Redhead Duck,2011,,
+Redhead Duck,2012,,
+Redhead Duck,2013,,
+Redhead Duck,2014,,
+Redhead Duck,2015,,
+Redhead Duck,2016,,
+Redhead Duck,2017,,
+Redhead Duck,2018,1,2
+Redhead Duck,2019,,
+Redhead Duck,2020,,
+Redhead Duck,2021,,
+Redhead Duck,2022,,
+Redhead Duck,2023,,
+Redhead Duck,2024,,
+Richardson's Ground Squirrel,2010,3,4
+Richardson's Ground Squirrel,2011,,
+Richardson's Ground Squirrel,2012,2,8
+Richardson's Ground Squirrel,2013,1,1
+Richardson's Ground Squirrel,2014,2,2
+Richardson's Ground Squirrel,2015,5,3
+Richardson's Ground Squirrel,2016,8,6
+Richardson's Ground Squirrel,2017,20,34
+Richardson's Ground Squirrel,2018,27,10
+Richardson's Ground Squirrel,2019,9,3
+Richardson's Ground Squirrel,2020,8,3
+Richardson's Ground Squirrel,2021,11,2
+Richardson's Ground Squirrel,2022,80,14
+Richardson's Ground Squirrel,2023,1,45
+Richardson's Ground Squirrel,2024,1,1
+Ring-billed Gull,2010,,
+Ring-billed Gull,2011,,
+Ring-billed Gull,2012,,
+Ring-billed Gull,2013,1,1
+Ring-billed Gull,2014,3,12
+Ring-billed Gull,2015,1,2
+Ring-billed Gull,2016,,
+Ring-billed Gull,2017,4,5
+Ring-billed Gull,2018,1,1
+Ring-billed Gull,2019,2,1
+Ring-billed Gull,2020,3,4
+Ring-billed Gull,2021,4,3
+Ring-billed Gull,2022,6,9
+Ring-billed Gull,2023,4,6
+Ring-billed Gull,2024,8,10
+Ring-necked Pheasant,2010,,
+Ring-necked Pheasant,2011,,
+Ring-necked Pheasant,2012,,
+Ring-necked Pheasant,2013,,
+Ring-necked Pheasant,2014,,
+Ring-necked Pheasant,2015,,
+Ring-necked Pheasant,2016,,
+Ring-necked Pheasant,2017,2,1
+Ring-necked Pheasant,2018,,
+Ring-necked Pheasant,2019,,
+Ring-necked Pheasant,2020,1,0
+Ring-necked Pheasant,2021,,
+Ring-necked Pheasant,2022,,
+Ring-necked Pheasant,2023,,
+Ring-necked Pheasant,2024,,
+Ring-necked Snake,2010,,
+Ring-necked Snake,2011,,
+Ring-necked Snake,2012,,
+Ring-necked Snake,2013,,
+Ring-necked Snake,2014,,
+Ring-necked Snake,2015,,
+Ring-necked Snake,2016,,
+Ring-necked Snake,2017,,
+Ring-necked Snake,2018,,
+Ring-necked Snake,2019,,
+Ring-necked Snake,2020,,
+Ring-necked Snake,2021,,
+Ring-necked Snake,2022,,
+Ring-necked Snake,2023,1,1
+Ring-necked Snake,2024,,
+Ringed Seal,2010,,
+Ringed Seal,2011,,
+Ringed Seal,2012,,
+Ringed Seal,2013,,
+Ringed Seal,2014,,
+Ringed Seal,2015,,
+Ringed Seal,2016,,
+Ringed Seal,2017,,
+Ringed Seal,2018,,
+Ringed Seal,2019,1,1
+Ringed Seal,2020,,
+Ringed Seal,2021,,
+Ringed Seal,2022,,
+Ringed Seal,2023,,
+Ringed Seal,2024,,
+River Otter,2010,,
+River Otter,2011,1,1
+River Otter,2012,1,1
+River Otter,2013,2,3
+River Otter,2014,,
+River Otter,2015,3,6
+River Otter,2016,1,1
+River Otter,2017,1,0
+River Otter,2018,2,3
+River Otter,2019,3,5
+River Otter,2020,4,8
+River Otter,2021,4,5
+River Otter,2022,2,6
+River Otter,2023,2,2
+River Otter,2024,3,3
+Rock Pigeon,2010,4,3
+Rock Pigeon,2011,5,6
+Rock Pigeon,2012,1,2
+Rock Pigeon,2013,3,2
+Rock Pigeon,2014,2,2
+Rock Pigeon,2015,4,3
+Rock Pigeon,2016,11,25
+Rock Pigeon,2017,5,5
+Rock Pigeon,2018,7,6
+Rock Pigeon,2019,7,5
+Rock Pigeon,2020,7,7
+Rock Pigeon,2021,17,48
+Rock Pigeon,2022,4,5
+Rock Pigeon,2023,10,13
+Rock Pigeon,2024,13,14
+Rocky Mountain Wood Tick,2010,,
+Rocky Mountain Wood Tick,2011,,
+Rocky Mountain Wood Tick,2012,,
+Rocky Mountain Wood Tick,2013,,
+Rocky Mountain Wood Tick,2014,,
+Rocky Mountain Wood Tick,2015,,
+Rocky Mountain Wood Tick,2016,,
+Rocky Mountain Wood Tick,2017,1,1
+Rocky Mountain Wood Tick,2018,,
+Rocky Mountain Wood Tick,2019,,
+Rocky Mountain Wood Tick,2020,,
+Rocky Mountain Wood Tick,2021,,
+Rocky Mountain Wood Tick,2022,,
+Rocky Mountain Wood Tick,2023,,
+Rocky Mountain Wood Tick,2024,,
+Rough-legged Hawk,2010,,
+Rough-legged Hawk,2011,,
+Rough-legged Hawk,2012,,
+Rough-legged Hawk,2013,2,3
+Rough-legged Hawk,2014,,
+Rough-legged Hawk,2015,,
+Rough-legged Hawk,2016,1,2
+Rough-legged Hawk,2017,2,9
+Rough-legged Hawk,2018,,
+Rough-legged Hawk,2019,,
+Rough-legged Hawk,2020,,
+Rough-legged Hawk,2021,,
+Rough-legged Hawk,2022,,
+Rough-legged Hawk,2023,,
+Rough-legged Hawk,2024,1,2
+Rubber Boa,2010,,
+Rubber Boa,2011,,
+Rubber Boa,2012,1,0
+Rubber Boa,2013,,
+Rubber Boa,2014,,
+Rubber Boa,2015,,
+Rubber Boa,2016,,
+Rubber Boa,2017,,
+Rubber Boa,2018,1,1
+Rubber Boa,2019,,
+Rubber Boa,2020,,
+Rubber Boa,2021,,
+Rubber Boa,2022,,
+Rubber Boa,2023,,
+Rubber Boa,2024,,
+Ruby-crowned Kinglet,2010,,
+Ruby-crowned Kinglet,2011,,
+Ruby-crowned Kinglet,2012,,
+Ruby-crowned Kinglet,2013,,
+Ruby-crowned Kinglet,2014,,
+Ruby-crowned Kinglet,2015,,
+Ruby-crowned Kinglet,2016,,
+Ruby-crowned Kinglet,2017,1,1
+Ruby-crowned Kinglet,2018,,
+Ruby-crowned Kinglet,2019,2,2
+Ruby-crowned Kinglet,2020,,
+Ruby-crowned Kinglet,2021,2,3
+Ruby-crowned Kinglet,2022,,
+Ruby-crowned Kinglet,2023,,
+Ruby-crowned Kinglet,2024,,
+Ruby-throated Hummingbird,2010,,
+Ruby-throated Hummingbird,2011,,
+Ruby-throated Hummingbird,2012,,
+Ruby-throated Hummingbird,2013,,
+Ruby-throated Hummingbird,2014,1,2
+Ruby-throated Hummingbird,2015,1,1
+Ruby-throated Hummingbird,2016,,
+Ruby-throated Hummingbird,2017,2,4
+Ruby-throated Hummingbird,2018,3,4
+Ruby-throated Hummingbird,2019,1,2
+Ruby-throated Hummingbird,2020,,
+Ruby-throated Hummingbird,2021,1,1
+Ruby-throated Hummingbird,2022,1,0
+Ruby-throated Hummingbird,2023,2,7
+Ruby-throated Hummingbird,2024,1,1
+Ruddy Duck,2010,1,3
+Ruddy Duck,2011,,
+Ruddy Duck,2012,,
+Ruddy Duck,2013,,
+Ruddy Duck,2014,,
+Ruddy Duck,2015,,
+Ruddy Duck,2016,,
+Ruddy Duck,2017,,
+Ruddy Duck,2018,,
+Ruddy Duck,2019,,
+Ruddy Duck,2020,,
+Ruddy Duck,2021,,
+Ruddy Duck,2022,1,2
+Ruddy Duck,2023,,
+Ruddy Duck,2024,,
+Ruffed Grouse,2010,,
+Ruffed Grouse,2011,5,4
+Ruffed Grouse,2012,4,2
+Ruffed Grouse,2013,1,0
+Ruffed Grouse,2014,,
+Ruffed Grouse,2015,3,1
+Ruffed Grouse,2016,1,1
+Ruffed Grouse,2017,3,5
+Ruffed Grouse,2018,5,2
+Ruffed Grouse,2019,7,2
+Ruffed Grouse,2020,2,1
+Ruffed Grouse,2021,8,7
+Ruffed Grouse,2022,9,7
+Ruffed Grouse,2023,12,8
+Ruffed Grouse,2024,11,6
+Rufous Hummingbird,2010,,
+Rufous Hummingbird,2011,,
+Rufous Hummingbird,2012,1,1
+Rufous Hummingbird,2013,1,1
+Rufous Hummingbird,2014,1,1
+Rufous Hummingbird,2015,1,1
+Rufous Hummingbird,2016,,
+Rufous Hummingbird,2017,1,0
+Rufous Hummingbird,2018,,
+Rufous Hummingbird,2019,2,5
+Rufous Hummingbird,2020,,
+Rufous Hummingbird,2021,1,3
+Rufous Hummingbird,2022,3,3
+Rufous Hummingbird,2023,1,1
+Rufous Hummingbird,2024,2,2
+Salmon Shark,2010,,
+Salmon Shark,2011,,
+Salmon Shark,2012,,
+Salmon Shark,2013,,
+Salmon Shark,2014,1,2
+Salmon Shark,2015,1,4
+Salmon Shark,2016,1,2
+Salmon Shark,2017,,
+Salmon Shark,2018,,
+Salmon Shark,2019,6,5
+Salmon Shark,2020,1,5
+Salmon Shark,2021,1,2
+Salmon Shark,2022,,
+Salmon Shark,2023,,
+Salmon Shark,2024,1,2
+Sanderling,2010,,
+Sanderling,2011,,
+Sanderling,2012,,
+Sanderling,2013,,
+Sanderling,2014,,
+Sanderling,2015,,
+Sanderling,2016,,
+Sanderling,2017,,
+Sanderling,2018,,
+Sanderling,2019,,
+Sanderling,2020,,
+Sanderling,2021,,
+Sanderling,2022,,
+Sanderling,2023,1,2
+Sanderling,2024,,
+Sandhill Crane,2010,,
+Sandhill Crane,2011,,
+Sandhill Crane,2012,1,2
+Sandhill Crane,2013,,
+Sandhill Crane,2014,,
+Sandhill Crane,2015,,
+Sandhill Crane,2016,,
+Sandhill Crane,2017,,
+Sandhill Crane,2018,,
+Sandhill Crane,2019,,
+Sandhill Crane,2020,,
+Sandhill Crane,2021,,
+Sandhill Crane,2022,,
+Sandhill Crane,2023,2,2
+Sandhill Crane,2024,,
+Sea Otter,2010,3,4
+Sea Otter,2011,1,1
+Sea Otter,2012,2,5
+Sea Otter,2013,2,3
+Sea Otter,2014,,
+Sea Otter,2015,2,4
+Sea Otter,2016,2,6
+Sea Otter,2017,1,1
+Sea Otter,2018,2,4
+Sea Otter,2019,,
+Sea Otter,2020,5,51
+Sea Otter,2021,4,9
+Sea Otter,2022,1,5
+Sea Otter,2023,3,14
+Sea Otter,2024,5,24
+Semipalmated Plover,2010,,
+Semipalmated Plover,2011,,
+Semipalmated Plover,2012,,
+Semipalmated Plover,2013,,
+Semipalmated Plover,2014,,
+Semipalmated Plover,2015,,
+Semipalmated Plover,2016,,
+Semipalmated Plover,2017,,
+Semipalmated Plover,2018,,
+Semipalmated Plover,2019,,
+Semipalmated Plover,2020,,
+Semipalmated Plover,2021,1,0
+Semipalmated Plover,2022,,
+Semipalmated Plover,2023,,
+Semipalmated Plover,2024,,
+Sharp-shinned Hawk,2010,,
+Sharp-shinned Hawk,2011,1,1
+Sharp-shinned Hawk,2012,,
+Sharp-shinned Hawk,2013,1,1
+Sharp-shinned Hawk,2014,,
+Sharp-shinned Hawk,2015,1,1
+Sharp-shinned Hawk,2016,3,5
+Sharp-shinned Hawk,2017,,
+Sharp-shinned Hawk,2018,2,23
+Sharp-shinned Hawk,2019,2,1
+Sharp-shinned Hawk,2020,1,1
+Sharp-shinned Hawk,2021,1,1
+Sharp-shinned Hawk,2022,1,1
+Sharp-shinned Hawk,2023,2,10
+Sharp-shinned Hawk,2024,2,5
+Sharp-tailed Grouse,2010,,
+Sharp-tailed Grouse,2011,,
+Sharp-tailed Grouse,2012,1,1
+Sharp-tailed Grouse,2013,,
+Sharp-tailed Grouse,2014,,
+Sharp-tailed Grouse,2015,,
+Sharp-tailed Grouse,2016,,
+Sharp-tailed Grouse,2017,,
+Sharp-tailed Grouse,2018,,
+Sharp-tailed Grouse,2019,,
+Sharp-tailed Grouse,2020,,
+Sharp-tailed Grouse,2021,,
+Sharp-tailed Grouse,2022,,
+Sharp-tailed Grouse,2023,,
+Sharp-tailed Grouse,2024,,
+Short-eared Owl,2010,,
+Short-eared Owl,2011,1,2
+Short-eared Owl,2012,,
+Short-eared Owl,2013,3,5
+Short-eared Owl,2014,,
+Short-eared Owl,2015,,
+Short-eared Owl,2016,,
+Short-eared Owl,2017,,
+Short-eared Owl,2018,,
+Short-eared Owl,2019,,
+Short-eared Owl,2020,,
+Short-eared Owl,2021,1,1
+Short-eared Owl,2022,1,1
+Short-eared Owl,2023,,
+Short-eared Owl,2024,,
+Shortfin Mako Shark,2010,,
+Shortfin Mako Shark,2011,,
+Shortfin Mako Shark,2012,,
+Shortfin Mako Shark,2013,,
+Shortfin Mako Shark,2014,,
+Shortfin Mako Shark,2015,,
+Shortfin Mako Shark,2016,1,5
+Shortfin Mako Shark,2017,,
+Shortfin Mako Shark,2018,,
+Shortfin Mako Shark,2019,,
+Shortfin Mako Shark,2020,,
+Shortfin Mako Shark,2021,,
+Shortfin Mako Shark,2022,,
+Shortfin Mako Shark,2023,,
+Shortfin Mako Shark,2024,,
+Shortnose Lancetfish,2010,,
+Shortnose Lancetfish,2011,,
+Shortnose Lancetfish,2012,,
+Shortnose Lancetfish,2013,,
+Shortnose Lancetfish,2014,,
+Shortnose Lancetfish,2015,,
+Shortnose Lancetfish,2016,,
+Shortnose Lancetfish,2017,,
+Shortnose Lancetfish,2018,,
+Shortnose Lancetfish,2019,1,1
+Shortnose Lancetfish,2020,,
+Shortnose Lancetfish,2021,,
+Shortnose Lancetfish,2022,,
+Shortnose Lancetfish,2023,,
+Shortnose Lancetfish,2024,,
+Silver-haired Bat,2010,,
+Silver-haired Bat,2011,,
+Silver-haired Bat,2012,,
+Silver-haired Bat,2013,1,1
+Silver-haired Bat,2014,,
+Silver-haired Bat,2015,2,2
+Silver-haired Bat,2016,1,1
+Silver-haired Bat,2017,5,22
+Silver-haired Bat,2018,4,9
+Silver-haired Bat,2019,1,1
+Silver-haired Bat,2020,,
+Silver-haired Bat,2021,,
+Silver-haired Bat,2022,,
+Silver-haired Bat,2023,1,1
+Silver-haired Bat,2024,1,1
+Skunk,2010,13,29
+Skunk,2011,12,18
+Skunk,2012,11,38
+Skunk,2013,6,17
+Skunk,2014,12,18
+Skunk,2015,8,8
+Skunk,2016,14,19
+Skunk,2017,14,23
+Skunk,2018,11,31
+Skunk,2019,7,16
+Skunk,2020,8,19
+Skunk,2021,16,17
+Skunk,2022,9,18
+Skunk,2023,13,10
+Skunk,2024,13,40
+Smooth Greensnake,2010,,
+Smooth Greensnake,2011,,
+Smooth Greensnake,2012,,
+Smooth Greensnake,2013,1,0
+Smooth Greensnake,2014,,
+Smooth Greensnake,2015,,
+Smooth Greensnake,2016,,
+Smooth Greensnake,2017,,
+Smooth Greensnake,2018,,
+Smooth Greensnake,2019,,
+Smooth Greensnake,2020,,
+Smooth Greensnake,2021,,
+Smooth Greensnake,2022,,
+Smooth Greensnake,2023,,
+Smooth Greensnake,2024,,
+Snapping Turtle,2010,,
+Snapping Turtle,2011,1,0
+Snapping Turtle,2012,2,12
+Snapping Turtle,2013,1,8
+Snapping Turtle,2014,1,2
+Snapping Turtle,2015,,
+Snapping Turtle,2016,1,3
+Snapping Turtle,2017,2,1
+Snapping Turtle,2018,,
+Snapping Turtle,2019,,
+Snapping Turtle,2020,,
+Snapping Turtle,2021,,
+Snapping Turtle,2022,2,1
+Snapping Turtle,2023,20,11
+Snapping Turtle,2024,11,13
+Snow Goose,2010,,
+Snow Goose,2011,1,6
+Snow Goose,2012,,
+Snow Goose,2013,,
+Snow Goose,2014,,
+Snow Goose,2015,1,1
+Snow Goose,2016,2,2
+Snow Goose,2017,1,1
+Snow Goose,2018,1,1
+Snow Goose,2019,,
+Snow Goose,2020,,
+Snow Goose,2021,1,1
+Snow Goose,2022,2,2
+Snow Goose,2023,,
+Snow Goose,2024,1,1
+Snowshoe Hare,2010,4,3
+Snowshoe Hare,2011,8,3
+Snowshoe Hare,2012,4,2
+Snowshoe Hare,2013,10,7
+Snowshoe Hare,2014,10,6
+Snowshoe Hare,2015,11,4
+Snowshoe Hare,2016,11,7
+Snowshoe Hare,2017,10,7
+Snowshoe Hare,2018,8,4
+Snowshoe Hare,2019,5,8
+Snowshoe Hare,2020,7,3
+Snowshoe Hare,2021,12,9
+Snowshoe Hare,2022,10,5
+Snowshoe Hare,2023,17,17
+Snowshoe Hare,2024,31,15
+Snowy Owl,2010,1,3
+Snowy Owl,2011,,
+Snowy Owl,2012,,
+Snowy Owl,2013,1,4
+Snowy Owl,2014,,
+Snowy Owl,2015,,
+Snowy Owl,2016,,
+Snowy Owl,2017,,
+Snowy Owl,2018,,
+Snowy Owl,2019,,
+Snowy Owl,2020,1,0
+Snowy Owl,2021,,
+Snowy Owl,2022,,
+Snowy Owl,2023,,
+Snowy Owl,2024,,
+Song Sparrow,2010,1,1
+Song Sparrow,2011,,
+Song Sparrow,2012,1,1
+Song Sparrow,2013,,
+Song Sparrow,2014,,
+Song Sparrow,2015,,
+Song Sparrow,2016,,
+Song Sparrow,2017,,
+Song Sparrow,2018,,
+Song Sparrow,2019,,
+Song Sparrow,2020,,
+Song Sparrow,2021,,
+Song Sparrow,2022,,
+Song Sparrow,2023,,
+Song Sparrow,2024,,
+Sowerby's Beaked Whale,2010,,
+Sowerby's Beaked Whale,2011,,
+Sowerby's Beaked Whale,2012,,
+Sowerby's Beaked Whale,2013,1,3
+Sowerby's Beaked Whale,2014,,
+Sowerby's Beaked Whale,2015,,
+Sowerby's Beaked Whale,2016,,
+Sowerby's Beaked Whale,2017,,
+Sowerby's Beaked Whale,2018,,
+Sowerby's Beaked Whale,2019,,
+Sowerby's Beaked Whale,2020,,
+Sowerby's Beaked Whale,2021,,
+Sowerby's Beaked Whale,2022,,
+Sowerby's Beaked Whale,2023,,
+Sowerby's Beaked Whale,2024,,
+Spotted Salamander,2010,,
+Spotted Salamander,2011,,
+Spotted Salamander,2012,,
+Spotted Salamander,2013,,
+Spotted Salamander,2014,,
+Spotted Salamander,2015,,
+Spotted Salamander,2016,,
+Spotted Salamander,2017,,
+Spotted Salamander,2018,,
+Spotted Salamander,2019,,
+Spotted Salamander,2020,,
+Spotted Salamander,2021,1,3
+Spotted Salamander,2022,,
+Spotted Salamander,2023,,
+Spotted Salamander,2024,,
+Spruce Grouse,2010,,
+Spruce Grouse,2011,1,0
+Spruce Grouse,2012,1,1
+Spruce Grouse,2013,3,3
+Spruce Grouse,2014,,
+Spruce Grouse,2015,1,1
+Spruce Grouse,2016,,
+Spruce Grouse,2017,,
+Spruce Grouse,2018,,
+Spruce Grouse,2019,,
+Spruce Grouse,2020,,
+Spruce Grouse,2021,6,3
+Spruce Grouse,2022,5,5
+Spruce Grouse,2023,2,3
+Spruce Grouse,2024,2,1
+Steller Sea Lion,2010,9,17
+Steller Sea Lion,2011,2,3
+Steller Sea Lion,2012,3,4
+Steller Sea Lion,2013,3,5
+Steller Sea Lion,2014,2,22
+Steller Sea Lion,2015,4,8
+Steller Sea Lion,2016,5,7
+Steller Sea Lion,2017,2,4
+Steller Sea Lion,2018,12,12
+Steller Sea Lion,2019,12,16
+Steller Sea Lion,2020,4,12
+Steller Sea Lion,2021,7,7
+Steller Sea Lion,2022,5,6
+Steller Sea Lion,2023,8,13
+Steller Sea Lion,2024,5,7
+Steller's Jay,2010,,
+Steller's Jay,2011,,
+Steller's Jay,2012,1,1
+Steller's Jay,2013,,
+Steller's Jay,2014,1,1
+Steller's Jay,2015,,
+Steller's Jay,2016,1,1
+Steller's Jay,2017,,
+Steller's Jay,2018,,
+Steller's Jay,2019,,
+Steller's Jay,2020,,
+Steller's Jay,2021,,
+Steller's Jay,2022,,
+Steller's Jay,2023,1,2
+Steller's Jay,2024,,
+Striped Dolphin,2010,,
+Striped Dolphin,2011,,
+Striped Dolphin,2012,,
+Striped Dolphin,2013,,
+Striped Dolphin,2014,,
+Striped Dolphin,2015,,
+Striped Dolphin,2016,1,1
+Striped Dolphin,2017,,
+Striped Dolphin,2018,,
+Striped Dolphin,2019,,
+Striped Dolphin,2020,,
+Striped Dolphin,2021,,
+Striped Dolphin,2022,,
+Striped Dolphin,2023,,
+Striped Dolphin,2024,,
+Surf Scoter,2010,,
+Surf Scoter,2011,,
+Surf Scoter,2012,,
+Surf Scoter,2013,,
+Surf Scoter,2014,,
+Surf Scoter,2015,,
+Surf Scoter,2016,,
+Surf Scoter,2017,,
+Surf Scoter,2018,,
+Surf Scoter,2019,,
+Surf Scoter,2020,1,1
+Surf Scoter,2021,,
+Surf Scoter,2022,,
+Surf Scoter,2023,1,2
+Surf Scoter,2024,,
+Swainson's Hawk,2010,,
+Swainson's Hawk,2011,,
+Swainson's Hawk,2012,1,1
+Swainson's Hawk,2013,,
+Swainson's Hawk,2014,,
+Swainson's Hawk,2015,,
+Swainson's Hawk,2016,1,2
+Swainson's Hawk,2017,,
+Swainson's Hawk,2018,,
+Swainson's Hawk,2019,,
+Swainson's Hawk,2020,,
+Swainson's Hawk,2021,,
+Swainson's Hawk,2022,,
+Swainson's Hawk,2023,,
+Swainson's Hawk,2024,,
+Swainson's Thrush,2010,,
+Swainson's Thrush,2011,1,1
+Swainson's Thrush,2012,,
+Swainson's Thrush,2013,,
+Swainson's Thrush,2014,,
+Swainson's Thrush,2015,,
+Swainson's Thrush,2016,,
+Swainson's Thrush,2017,,
+Swainson's Thrush,2018,3,5
+Swainson's Thrush,2019,1,0
+Swainson's Thrush,2020,1,1
+Swainson's Thrush,2021,2,1
+Swainson's Thrush,2022,3,2
+Swainson's Thrush,2023,3,1
+Swainson's Thrush,2024,5,9
+Swift Fox,2010,,
+Swift Fox,2011,,
+Swift Fox,2012,,
+Swift Fox,2013,,
+Swift Fox,2014,,
+Swift Fox,2015,,
+Swift Fox,2016,,
+Swift Fox,2017,,
+Swift Fox,2018,,
+Swift Fox,2019,,
+Swift Fox,2020,,
+Swift Fox,2021,,
+Swift Fox,2022,1,0
+Swift Fox,2023,1,2
+Swift Fox,2024,,
+Tennessee Warbler,2010,,
+Tennessee Warbler,2011,,
+Tennessee Warbler,2012,,
+Tennessee Warbler,2013,,
+Tennessee Warbler,2014,,
+Tennessee Warbler,2015,,
+Tennessee Warbler,2016,,
+Tennessee Warbler,2017,,
+Tennessee Warbler,2018,,
+Tennessee Warbler,2019,,
+Tennessee Warbler,2020,,
+Tennessee Warbler,2021,,
+Tennessee Warbler,2022,1,0
+Tennessee Warbler,2023,,
+Tennessee Warbler,2024,,
+Tent caterpillar moth,2010,,
+Tent caterpillar moth,2011,,
+Tent caterpillar moth,2012,,
+Tent caterpillar moth,2013,,
+Tent caterpillar moth,2014,,
+Tent caterpillar moth,2015,,
+Tent caterpillar moth,2016,,
+Tent caterpillar moth,2017,,
+Tent caterpillar moth,2018,,
+Tent caterpillar moth,2019,,
+Tent caterpillar moth,2020,,
+Tent caterpillar moth,2021,,
+Tent caterpillar moth,2022,,
+Tent caterpillar moth,2023,,
+Tent caterpillar moth,2024,1,0
+Terrestrial Gartersnake,2010,,
+Terrestrial Gartersnake,2011,,
+Terrestrial Gartersnake,2012,,
+Terrestrial Gartersnake,2013,,
+Terrestrial Gartersnake,2014,,
+Terrestrial Gartersnake,2015,,
+Terrestrial Gartersnake,2016,,
+Terrestrial Gartersnake,2017,1,3
+Terrestrial Gartersnake,2018,,
+Terrestrial Gartersnake,2019,,
+Terrestrial Gartersnake,2020,,
+Terrestrial Gartersnake,2021,,
+Terrestrial Gartersnake,2022,,
+Terrestrial Gartersnake,2023,,
+Terrestrial Gartersnake,2024,,
+Thirteen-lined Ground Squirrel,2010,,
+Thirteen-lined Ground Squirrel,2011,,
+Thirteen-lined Ground Squirrel,2012,,
+Thirteen-lined Ground Squirrel,2013,,
+Thirteen-lined Ground Squirrel,2014,,
+Thirteen-lined Ground Squirrel,2015,,
+Thirteen-lined Ground Squirrel,2016,,
+Thirteen-lined Ground Squirrel,2017,,
+Thirteen-lined Ground Squirrel,2018,,
+Thirteen-lined Ground Squirrel,2019,,
+Thirteen-lined Ground Squirrel,2020,1,0
+Thirteen-lined Ground Squirrel,2021,,
+Thirteen-lined Ground Squirrel,2022,,
+Thirteen-lined Ground Squirrel,2023,,
+Thirteen-lined Ground Squirrel,2024,,
+Tiger Salamander,2010,1,1
+Tiger Salamander,2011,1,0
+Tiger Salamander,2012,,
+Tiger Salamander,2013,,
+Tiger Salamander,2014,,
+Tiger Salamander,2015,,
+Tiger Salamander,2016,,
+Tiger Salamander,2017,,
+Tiger Salamander,2018,1,1
+Tiger Salamander,2019,3,0
+Tiger Salamander,2020,1,0
+Tiger Salamander,2021,11,2
+Tiger Salamander,2022,,
+Tiger Salamander,2023,1,1
+Tiger Salamander,2024,,
+Tree Swallow,2010,,
+Tree Swallow,2011,,
+Tree Swallow,2012,,
+Tree Swallow,2013,,
+Tree Swallow,2014,1,2
+Tree Swallow,2015,,
+Tree Swallow,2016,1,1
+Tree Swallow,2017,,
+Tree Swallow,2018,,
+Tree Swallow,2019,,
+Tree Swallow,2020,1,0
+Tree Swallow,2021,,
+Tree Swallow,2022,2,2
+Tree Swallow,2023,,
+Tree Swallow,2024,2,2
+Trumpeter swan,2010,1,1
+Trumpeter swan,2011,,
+Trumpeter swan,2012,3,8
+Trumpeter swan,2013,,
+Trumpeter swan,2014,1,2
+Trumpeter swan,2015,3,4
+Trumpeter swan,2016,,
+Trumpeter swan,2017,2,2
+Trumpeter swan,2018,1,2
+Trumpeter swan,2019,1,1
+Trumpeter swan,2020,2,3
+Trumpeter swan,2021,2,4
+Trumpeter swan,2022,1,8
+Trumpeter swan,2023,2,5
+Trumpeter swan,2024,2,3
+Turkey Vulture,2010,,
+Turkey Vulture,2011,,
+Turkey Vulture,2012,,
+Turkey Vulture,2013,,
+Turkey Vulture,2014,,
+Turkey Vulture,2015,,
+Turkey Vulture,2016,1,2
+Turkey Vulture,2017,,
+Turkey Vulture,2018,,
+Turkey Vulture,2019,,
+Turkey Vulture,2020,,
+Turkey Vulture,2021,,
+Turkey Vulture,2022,1,1
+Turkey Vulture,2023,,
+Turkey Vulture,2024,1,4
+Unknown,2010,14,16
+Unknown,2011,19,17
+Unknown,2012,20,22
+Unknown,2013,27,35
+Unknown,2014,19,34
+Unknown,2015,21,34
+Unknown,2016,30,68
+Unknown,2017,17,66
+Unknown,2018,19,38
+Unknown,2019,35,29
+Unknown,2020,23,20
+Unknown,2021,32,37
+Unknown,2022,33,71
+Unknown,2023,32,61
+Unknown,2024,54,53
+Unknown bat,2010,3,2
+Unknown bat,2011,2,1
+Unknown bat,2012,2,2
+Unknown bat,2013,3,8
+Unknown bat,2014,7,6
+Unknown bat,2015,2,5
+Unknown bat,2016,10,12
+Unknown bat,2017,12,104
+Unknown bat,2018,25,58
+Unknown bat,2019,17,25
+Unknown bat,2020,18,19
+Unknown bat,2021,21,30
+Unknown bat,2022,18,53
+Unknown bat,2023,31,47
+Unknown bat,2024,34,62
+Unknown bear,2010,45,126
+Unknown bear,2011,41,59
+Unknown bear,2012,44,87
+Unknown bear,2013,39,120
+Unknown bear,2014,61,96
+Unknown bear,2015,36,45
+Unknown bear,2016,117,413
+Unknown bear,2017,31,46
+Unknown bear,2018,47,993
+Unknown bear,2019,60,47
+Unknown bear,2020,36,98
+Unknown bear,2021,42,48
+Unknown bear,2022,51,73
+Unknown bear,2023,38,59
+Unknown bear,2024,88,203
+Unknown bird,2010,12,12
+Unknown bird,2011,8,7
+Unknown bird,2012,7,5
+Unknown bird,2013,13,20
+Unknown bird,2014,10,10
+Unknown bird,2015,17,25
+Unknown bird,2016,16,17
+Unknown bird,2017,24,28
+Unknown bird,2018,33,48
+Unknown bird,2019,18,20
+Unknown bird,2020,30,28
+Unknown bird,2021,31,29
+Unknown bird,2022,48,107
+Unknown bird,2023,44,37
+Unknown bird,2024,55,60
+Unknown Bison,2010,1,0
+Unknown Bison,2011,1,3
+Unknown Bison,2012,1,0
+Unknown Bison,2013,,
+Unknown Bison,2014,,
+Unknown Bison,2015,,
+Unknown Bison,2016,1,1
+Unknown Bison,2017,,
+Unknown Bison,2018,,
+Unknown Bison,2019,,
+Unknown Bison,2020,,
+Unknown Bison,2021,1,17
+Unknown Bison,2022,1,2
+Unknown Bison,2023,1,1
+Unknown Bison,2024,,
+Unknown butterfly,2010,,
+Unknown butterfly,2011,,
+Unknown butterfly,2012,,
+Unknown butterfly,2013,,
+Unknown butterfly,2014,,
+Unknown butterfly,2015,,
+Unknown butterfly,2016,,
+Unknown butterfly,2017,,
+Unknown butterfly,2018,,
+Unknown butterfly,2019,,
+Unknown butterfly,2020,,
+Unknown butterfly,2021,,
+Unknown butterfly,2022,,
+Unknown butterfly,2023,1,3
+Unknown butterfly,2024,1,1
+Unknown canid,2010,,
+Unknown canid,2011,,
+Unknown canid,2012,1,1
+Unknown canid,2013,2,5
+Unknown canid,2014,1,2
+Unknown canid,2015,1,1
+Unknown canid,2016,1,1
+Unknown canid,2017,2,1
+Unknown canid,2018,3,3
+Unknown canid,2019,4,3
+Unknown canid,2020,5,5
+Unknown canid,2021,3,7
+Unknown canid,2022,6,13
+Unknown canid,2023,9,20
+Unknown canid,2024,2,5
+Unknown deer,2010,49,93
+Unknown deer,2011,61,117
+Unknown deer,2012,41,69
+Unknown deer,2013,38,70
+Unknown deer,2014,27,47
+Unknown deer,2015,41,69
+Unknown deer,2016,23,36
+Unknown deer,2017,26,36
+Unknown deer,2018,40,69
+Unknown deer,2019,38,62
+Unknown deer,2020,47,77
+Unknown deer,2021,50,82
+Unknown deer,2022,41,134
+Unknown deer,2023,54,132
+Unknown deer,2024,36,56
+Unknown Duck,2010,3,9
+Unknown Duck,2011,4,7
+Unknown Duck,2012,8,11
+Unknown Duck,2013,1,1
+Unknown Duck,2014,2,1
+Unknown Duck,2015,6,8
+Unknown Duck,2016,3,3
+Unknown Duck,2017,3,5
+Unknown Duck,2018,8,10
+Unknown Duck,2019,3,2
+Unknown Duck,2020,10,12
+Unknown Duck,2021,3,3
+Unknown Duck,2022,2,55
+Unknown Duck,2023,5,5
+Unknown Duck,2024,6,5
+Unknown fish,2010,3,2
+Unknown fish,2011,2,3
+Unknown fish,2012,4,7
+Unknown fish,2013,7,42
+Unknown fish,2014,4,4
+Unknown fish,2015,1,1
+Unknown fish,2016,,
+Unknown fish,2017,4,8
+Unknown fish,2018,,
+Unknown fish,2019,,
+Unknown fish,2020,2,3
+Unknown fish,2021,1,3
+Unknown fish,2022,4,5
+Unknown fish,2023,3,4
+Unknown fish,2024,1,7
+Unknown Frog or Toad,2010,,
+Unknown Frog or Toad,2011,,
+Unknown Frog or Toad,2012,1,1
+Unknown Frog or Toad,2013,,
+Unknown Frog or Toad,2014,,
+Unknown Frog or Toad,2015,,
+Unknown Frog or Toad,2016,,
+Unknown Frog or Toad,2017,,
+Unknown Frog or Toad,2018,,
+Unknown Frog or Toad,2019,,
+Unknown Frog or Toad,2020,,
+Unknown Frog or Toad,2021,1,0
+Unknown Frog or Toad,2022,,
+Unknown Frog or Toad,2023,1,2
+Unknown Frog or Toad,2024,,
+Unknown grouse,2010,1,0
+Unknown grouse,2011,1,0
+Unknown grouse,2012,1,0
+Unknown grouse,2013,1,0
+Unknown grouse,2014,2,1
+Unknown grouse,2015,2,1
+Unknown grouse,2016,,
+Unknown grouse,2017,3,1
+Unknown grouse,2018,1,10
+Unknown grouse,2019,1,1
+Unknown grouse,2020,,
+Unknown grouse,2021,3,2
+Unknown grouse,2022,2,1
+Unknown grouse,2023,5,3
+Unknown grouse,2024,2,1
+Unknown gull,2010,2,2
+Unknown gull,2011,5,8
+Unknown gull,2012,4,4
+Unknown gull,2013,7,6
+Unknown gull,2014,4,4
+Unknown gull,2015,4,8
+Unknown gull,2016,3,3
+Unknown gull,2017,3,2
+Unknown gull,2018,2,2
+Unknown gull,2019,2,2
+Unknown gull,2020,10,27
+Unknown gull,2021,5,18
+Unknown gull,2022,7,19
+Unknown gull,2023,6,7
+Unknown gull,2024,12,9
+Unknown hawk,2010,1,4
+Unknown hawk,2011,,
+Unknown hawk,2012,,
+Unknown hawk,2013,1,1
+Unknown hawk,2014,1,1
+Unknown hawk,2015,,
+Unknown hawk,2016,,
+Unknown hawk,2017,,
+Unknown hawk,2018,,
+Unknown hawk,2019,,
+Unknown hawk,2020,,
+Unknown hawk,2021,,
+Unknown hawk,2022,,
+Unknown hawk,2023,1,2
+Unknown hawk,2024,3,6
+Unknown Mollusk,2010,,
+Unknown Mollusk,2011,,
+Unknown Mollusk,2012,,
+Unknown Mollusk,2013,,
+Unknown Mollusk,2014,,
+Unknown Mollusk,2015,,
+Unknown Mollusk,2016,,
+Unknown Mollusk,2017,1,8
+Unknown Mollusk,2018,,
+Unknown Mollusk,2019,,
+Unknown Mollusk,2020,,
+Unknown Mollusk,2021,2,4
+Unknown Mollusk,2022,,
+Unknown Mollusk,2023,,
+Unknown Mollusk,2024,,
+Unknown Mouse,2010,,
+Unknown Mouse,2011,,
+Unknown Mouse,2012,2,5
+Unknown Mouse,2013,,
+Unknown Mouse,2014,,
+Unknown Mouse,2015,,
+Unknown Mouse,2016,1,1
+Unknown Mouse,2017,,
+Unknown Mouse,2018,,
+Unknown Mouse,2019,,
+Unknown Mouse,2020,3,17
+Unknown Mouse,2021,2,1
+Unknown Mouse,2022,2,5
+Unknown Mouse,2023,7,5
+Unknown Mouse,2024,6,4
+Unknown mustelid,2010,,
+Unknown mustelid,2011,,
+Unknown mustelid,2012,,
+Unknown mustelid,2013,3,2
+Unknown mustelid,2014,1,1
+Unknown mustelid,2015,1,0
+Unknown mustelid,2016,,
+Unknown mustelid,2017,1,1
+Unknown mustelid,2018,1,1
+Unknown mustelid,2019,5,5
+Unknown mustelid,2020,,
+Unknown mustelid,2021,1,1
+Unknown mustelid,2022,,
+Unknown mustelid,2023,2,18
+Unknown mustelid,2024,,
+Unknown Myotis bat,2010,,
+Unknown Myotis bat,2011,,
+Unknown Myotis bat,2012,,
+Unknown Myotis bat,2013,,
+Unknown Myotis bat,2014,1,1
+Unknown Myotis bat,2015,,
+Unknown Myotis bat,2016,1,1
+Unknown Myotis bat,2017,4,1
+Unknown Myotis bat,2018,7,18
+Unknown Myotis bat,2019,8,11
+Unknown Myotis bat,2020,14,17
+Unknown Myotis bat,2021,7,28
+Unknown Myotis bat,2022,12,15
+Unknown Myotis bat,2023,8,12
+Unknown Myotis bat,2024,6,7
+Unknown Octopus,2010,,
+Unknown Octopus,2011,,
+Unknown Octopus,2012,,
+Unknown Octopus,2013,,
+Unknown Octopus,2014,,
+Unknown Octopus,2015,,
+Unknown Octopus,2016,,
+Unknown Octopus,2017,,
+Unknown Octopus,2018,,
+Unknown Octopus,2019,1,0
+Unknown Octopus,2020,,
+Unknown Octopus,2021,1,1
+Unknown Octopus,2022,,
+Unknown Octopus,2023,2,2
+Unknown Octopus,2024,,
+Unknown owl,2010,2,6
+Unknown owl,2011,,
+Unknown owl,2012,,
+Unknown owl,2013,1,1
+Unknown owl,2014,1,1
+Unknown owl,2015,2,4
+Unknown owl,2016,1,0
+Unknown owl,2017,1,9
+Unknown owl,2018,3,3
+Unknown owl,2019,5,5
+Unknown owl,2020,1,0
+Unknown owl,2021,2,1
+Unknown owl,2022,2,3
+Unknown owl,2023,4,7
+Unknown owl,2024,1,1
+Unknown raptor,2010,1,1
+Unknown raptor,2011,,
+Unknown raptor,2012,,
+Unknown raptor,2013,,
+Unknown raptor,2014,1,1
+Unknown raptor,2015,2,3
+Unknown raptor,2016,1,2
+Unknown raptor,2017,2,2
+Unknown raptor,2018,,
+Unknown raptor,2019,3,2
+Unknown raptor,2020,1,2
+Unknown raptor,2021,4,3
+Unknown raptor,2022,1,0
+Unknown raptor,2023,1,1
+Unknown raptor,2024,,
+Unknown rodent,2010,1,1
+Unknown rodent,2011,,
+Unknown rodent,2012,1,1
+Unknown rodent,2013,,
+Unknown rodent,2014,3,5
+Unknown rodent,2015,3,2
+Unknown rodent,2016,,
+Unknown rodent,2017,,
+Unknown rodent,2018,8,9
+Unknown rodent,2019,5,8
+Unknown rodent,2020,5,12
+Unknown rodent,2021,,
+Unknown rodent,2022,4,4
+Unknown rodent,2023,4,10
+Unknown rodent,2024,7,7
+Unknown sea lion,2010,,
+Unknown sea lion,2011,1,1
+Unknown sea lion,2012,,
+Unknown sea lion,2013,1,1
+Unknown sea lion,2014,2,2
+Unknown sea lion,2015,2,3
+Unknown sea lion,2016,2,6
+Unknown sea lion,2017,,
+Unknown sea lion,2018,2,0
+Unknown sea lion,2019,2,0
+Unknown sea lion,2020,3,5
+Unknown sea lion,2021,5,1
+Unknown sea lion,2022,4,2
+Unknown sea lion,2023,8,4
+Unknown sea lion,2024,4,3
+Unknown seabird,2010,3,3
+Unknown seabird,2011,1,1
+Unknown seabird,2012,1,1
+Unknown seabird,2013,,
+Unknown seabird,2014,1,1
+Unknown seabird,2015,,
+Unknown seabird,2016,,
+Unknown seabird,2017,,
+Unknown seabird,2018,,
+Unknown seabird,2019,,
+Unknown seabird,2020,,
+Unknown seabird,2021,,
+Unknown seabird,2022,,
+Unknown seabird,2023,,
+Unknown seabird,2024,,
+Unknown seal,2010,2,6
+Unknown seal,2011,4,4
+Unknown seal,2012,5,6
+Unknown seal,2013,,
+Unknown seal,2014,5,8
+Unknown seal,2015,2,1
+Unknown seal,2016,1,2
+Unknown seal,2017,,
+Unknown seal,2018,,
+Unknown seal,2019,,
+Unknown seal,2020,,
+Unknown seal,2021,2,6
+Unknown seal,2022,2,1
+Unknown seal,2023,1,8
+Unknown seal,2024,1,1
+Unknown shrew,2010,,
+Unknown shrew,2011,,
+Unknown shrew,2012,,
+Unknown shrew,2013,,
+Unknown shrew,2014,1,4
+Unknown shrew,2015,,
+Unknown shrew,2016,,
+Unknown shrew,2017,,
+Unknown shrew,2018,,
+Unknown shrew,2019,,
+Unknown shrew,2020,,
+Unknown shrew,2021,1,0
+Unknown shrew,2022,1,1
+Unknown shrew,2023,2,1
+Unknown shrew,2024,1,4
+Unknown snake,2010,1,8
+Unknown snake,2011,,
+Unknown snake,2012,2,6
+Unknown snake,2013,2,6
+Unknown snake,2014,,
+Unknown snake,2015,,
+Unknown snake,2016,1,6
+Unknown snake,2017,,
+Unknown snake,2018,,
+Unknown snake,2019,1,1
+Unknown snake,2020,,
+Unknown snake,2021,,
+Unknown snake,2022,1,1
+Unknown snake,2023,1,1
+Unknown snake,2024,,
+Unknown sucker,2010,2,28
+Unknown sucker,2011,,
+Unknown sucker,2012,,
+Unknown sucker,2013,,
+Unknown sucker,2014,,
+Unknown sucker,2015,,
+Unknown sucker,2016,1,3
+Unknown sucker,2017,,
+Unknown sucker,2018,,
+Unknown sucker,2019,,
+Unknown sucker,2020,,
+Unknown sucker,2021,1,1
+Unknown sucker,2022,,
+Unknown sucker,2023,1,3
+Unknown sucker,2024,,
+Unknown turtle,2010,,
+Unknown turtle,2011,,
+Unknown turtle,2012,,
+Unknown turtle,2013,,
+Unknown turtle,2014,,
+Unknown turtle,2015,,
+Unknown turtle,2016,,
+Unknown turtle,2017,,
+Unknown turtle,2018,,
+Unknown turtle,2019,,
+Unknown turtle,2020,,
+Unknown turtle,2021,,
+Unknown turtle,2022,,
+Unknown turtle,2023,2,1
+Unknown turtle,2024,,
+Unknown ungulate,2010,4,9
+Unknown ungulate,2011,,
+Unknown ungulate,2012,2,2
+Unknown ungulate,2013,1,1
+Unknown ungulate,2014,,
+Unknown ungulate,2015,3,7
+Unknown ungulate,2016,1,2
+Unknown ungulate,2017,4,14
+Unknown ungulate,2018,3,5
+Unknown ungulate,2019,3,2
+Unknown ungulate,2020,5,6
+Unknown ungulate,2021,3,6
+Unknown ungulate,2022,4,7
+Unknown ungulate,2023,3,3
+Unknown ungulate,2024,2,7
+Unknown whale,2010,,
+Unknown whale,2011,4,4
+Unknown whale,2012,2,2
+Unknown whale,2013,,
+Unknown whale,2014,1,2
+Unknown whale,2015,1,1
+Unknown whale,2016,,
+Unknown whale,2017,1,0
+Unknown whale,2018,,
+Unknown whale,2019,,
+Unknown whale,2020,,
+Unknown whale,2021,,
+Unknown whale,2022,,
+Unknown whale,2023,,
+Unknown whale,2024,1,1
+Varied Thrush,2010,,
+Varied Thrush,2011,,
+Varied Thrush,2012,1,1
+Varied Thrush,2013,,
+Varied Thrush,2014,,
+Varied Thrush,2015,,
+Varied Thrush,2016,,
+Varied Thrush,2017,,
+Varied Thrush,2018,,
+Varied Thrush,2019,,
+Varied Thrush,2020,,
+Varied Thrush,2021,,
+Varied Thrush,2022,,
+Varied Thrush,2023,3,3
+Varied Thrush,2024,,
+Violet-green Swallow,2010,,
+Violet-green Swallow,2011,,
+Violet-green Swallow,2012,,
+Violet-green Swallow,2013,,
+Violet-green Swallow,2014,,
+Violet-green Swallow,2015,,
+Violet-green Swallow,2016,,
+Violet-green Swallow,2017,,
+Violet-green Swallow,2018,,
+Violet-green Swallow,2019,,
+Violet-green Swallow,2020,,
+Violet-green Swallow,2021,2,2
+Violet-green Swallow,2022,1,1
+Violet-green Swallow,2023,1,1
+Violet-green Swallow,2024,,
+Wasp,2010,22,38
+Wasp,2011,11,15
+Wasp,2012,17,35
+Wasp,2013,32,52
+Wasp,2014,5,13
+Wasp,2015,4,6
+Wasp,2016,6,7
+Wasp,2017,21,29
+Wasp,2018,29,69
+Wasp,2019,2,1
+Wasp,2020,14,16
+Wasp,2021,50,78
+Wasp,2022,33,45
+Wasp,2023,41,46
+Wasp,2024,31,43
+Water Snake,2010,,
+Water Snake,2011,,
+Water Snake,2012,,
+Water Snake,2013,,
+Water Snake,2014,,
+Water Snake,2015,,
+Water Snake,2016,,
+Water Snake,2017,2,1
+Water Snake,2018,,
+Water Snake,2019,,
+Water Snake,2020,,
+Water Snake,2021,1,1
+Water Snake,2022,,
+Water Snake,2023,4,5
+Water Snake,2024,1,0
+Weevil,2010,,
+Weevil,2011,,
+Weevil,2012,,
+Weevil,2013,,
+Weevil,2014,,
+Weevil,2015,,
+Weevil,2016,,
+Weevil,2017,,
+Weevil,2018,,
+Weevil,2019,,
+Weevil,2020,1,1
+Weevil,2021,,
+Weevil,2022,1,1
+Weevil,2023,,
+Weevil,2024,,
+Western Grebe,2010,,
+Western Grebe,2011,2,4
+Western Grebe,2012,,
+Western Grebe,2013,,
+Western Grebe,2014,,
+Western Grebe,2015,1,1
+Western Grebe,2016,1,2
+Western Grebe,2017,,
+Western Grebe,2018,,
+Western Grebe,2019,,
+Western Grebe,2020,,
+Western Grebe,2021,,
+Western Grebe,2022,4,5
+Western Grebe,2023,1,2
+Western Grebe,2024,,
+Western Meadowlark,2010,,
+Western Meadowlark,2011,,
+Western Meadowlark,2012,,
+Western Meadowlark,2013,,
+Western Meadowlark,2014,,
+Western Meadowlark,2015,,
+Western Meadowlark,2016,,
+Western Meadowlark,2017,,
+Western Meadowlark,2018,,
+Western Meadowlark,2019,,
+Western Meadowlark,2020,,
+Western Meadowlark,2021,1,2
+Western Meadowlark,2022,,
+Western Meadowlark,2023,,
+Western Meadowlark,2024,,
+Western Painted Turtle,2010,,
+Western Painted Turtle,2011,,
+Western Painted Turtle,2012,1,6
+Western Painted Turtle,2013,,
+Western Painted Turtle,2014,,
+Western Painted Turtle,2015,3,2
+Western Painted Turtle,2016,,
+Western Painted Turtle,2017,,
+Western Painted Turtle,2018,,
+Western Painted Turtle,2019,1,0
+Western Painted Turtle,2020,,
+Western Painted Turtle,2021,,
+Western Painted Turtle,2022,2,2
+Western Painted Turtle,2023,1,0
+Western Painted Turtle,2024,,
+Western Screech-Owl,2010,,
+Western Screech-Owl,2011,,
+Western Screech-Owl,2012,1,2
+Western Screech-Owl,2013,,
+Western Screech-Owl,2014,,
+Western Screech-Owl,2015,,
+Western Screech-Owl,2016,,
+Western Screech-Owl,2017,,
+Western Screech-Owl,2018,,
+Western Screech-Owl,2019,2,4
+Western Screech-Owl,2020,,
+Western Screech-Owl,2021,,
+Western Screech-Owl,2022,,
+Western Screech-Owl,2023,1,1
+Western Screech-Owl,2024,,
+Western Tanager,2010,,
+Western Tanager,2011,,
+Western Tanager,2012,,
+Western Tanager,2013,,
+Western Tanager,2014,1,1
+Western Tanager,2015,,
+Western Tanager,2016,,
+Western Tanager,2017,,
+Western Tanager,2018,,
+Western Tanager,2019,,
+Western Tanager,2020,,
+Western Tanager,2021,,
+Western Tanager,2022,1,1
+Western Tanager,2023,,
+Western Tanager,2024,,
+Western Toad,2010,,
+Western Toad,2011,,
+Western Toad,2012,,
+Western Toad,2013,8,17
+Western Toad,2014,4,7
+Western Toad,2015,3,7
+Western Toad,2016,,
+Western Toad,2017,2,2
+Western Toad,2018,5,18
+Western Toad,2019,1,1
+Western Toad,2020,2,3
+Western Toad,2021,43,6
+Western Toad,2022,,
+Western Toad,2023,2,10
+Western Toad,2024,,
+White Pelican,2010,2,4
+White Pelican,2011,1,1
+White Pelican,2012,2,1
+White Pelican,2013,2,10
+White Pelican,2014,,
+White Pelican,2015,1,5
+White Pelican,2016,,
+White Pelican,2017,3,3
+White Pelican,2018,2,4
+White Pelican,2019,,
+White Pelican,2020,,
+White Pelican,2021,1,1
+White Pelican,2022,,
+White Pelican,2023,3,2
+White Pelican,2024,,
+White-crowned Sparrow,2010,,
+White-crowned Sparrow,2011,,
+White-crowned Sparrow,2012,,
+White-crowned Sparrow,2013,,
+White-crowned Sparrow,2014,,
+White-crowned Sparrow,2015,,
+White-crowned Sparrow,2016,,
+White-crowned Sparrow,2017,,
+White-crowned Sparrow,2018,,
+White-crowned Sparrow,2019,1,1
+White-crowned Sparrow,2020,,
+White-crowned Sparrow,2021,,
+White-crowned Sparrow,2022,2,2
+White-crowned Sparrow,2023,2,1
+White-crowned Sparrow,2024,3,4
+White-tailed Deer,2010,175,355
+White-tailed Deer,2011,171,365
+White-tailed Deer,2012,156,320
+White-tailed Deer,2013,136,297
+White-tailed Deer,2014,127,296
+White-tailed Deer,2015,143,394
+White-tailed Deer,2016,135,373
+White-tailed Deer,2017,159,1198
+White-tailed Deer,2018,142,1349
+White-tailed Deer,2019,178,1652
+White-tailed Deer,2020,166,1728
+White-tailed Deer,2021,149,1003
+White-tailed Deer,2022,148,1802
+White-tailed Deer,2023,160,3108
+White-tailed Deer,2024,179,2493
+White-tailed Ptarmigan,2010,,
+White-tailed Ptarmigan,2011,,
+White-tailed Ptarmigan,2012,1,1
+White-tailed Ptarmigan,2013,,
+White-tailed Ptarmigan,2014,,
+White-tailed Ptarmigan,2015,,
+White-tailed Ptarmigan,2016,,
+White-tailed Ptarmigan,2017,,
+White-tailed Ptarmigan,2018,,
+White-tailed Ptarmigan,2019,,
+White-tailed Ptarmigan,2020,,
+White-tailed Ptarmigan,2021,,
+White-tailed Ptarmigan,2022,,
+White-tailed Ptarmigan,2023,,
+White-tailed Ptarmigan,2024,,
+White-winged Crossbill,2010,1,1
+White-winged Crossbill,2011,,
+White-winged Crossbill,2012,,
+White-winged Crossbill,2013,,
+White-winged Crossbill,2014,,
+White-winged Crossbill,2015,1,1
+White-winged Crossbill,2016,,
+White-winged Crossbill,2017,,
+White-winged Crossbill,2018,,
+White-winged Crossbill,2019,,
+White-winged Crossbill,2020,,
+White-winged Crossbill,2021,,
+White-winged Crossbill,2022,,
+White-winged Crossbill,2023,,
+White-winged Crossbill,2024,,
+Whooping Crane,2010,,
+Whooping Crane,2011,,
+Whooping Crane,2012,3,5
+Whooping Crane,2013,,
+Whooping Crane,2014,,
+Whooping Crane,2015,,
+Whooping Crane,2016,,
+Whooping Crane,2017,,
+Whooping Crane,2018,,
+Whooping Crane,2019,,
+Whooping Crane,2020,,
+Whooping Crane,2021,,
+Whooping Crane,2022,,
+Whooping Crane,2023,,
+Whooping Crane,2024,,
+Wild Boar,2010,,
+Wild Boar,2011,,
+Wild Boar,2012,,
+Wild Boar,2013,,
+Wild Boar,2014,,
+Wild Boar,2015,,
+Wild Boar,2016,,
+Wild Boar,2017,,
+Wild Boar,2018,,
+Wild Boar,2019,3,31
+Wild Boar,2020,,
+Wild Boar,2021,5,2
+Wild Boar,2022,4,4
+Wild Boar,2023,1,2
+Wild Boar,2024,,
+Wild Horse,2010,,
+Wild Horse,2011,,
+Wild Horse,2012,,
+Wild Horse,2013,,
+Wild Horse,2014,,
+Wild Horse,2015,,
+Wild Horse,2016,,
+Wild Horse,2017,,
+Wild Horse,2018,2,1
+Wild Horse,2019,1,1
+Wild Horse,2020,2,6
+Wild Horse,2021,,
+Wild Horse,2022,,
+Wild Horse,2023,,
+Wild Horse,2024,,
+Wild Turkey,2010,,
+Wild Turkey,2011,,
+Wild Turkey,2012,1,2
+Wild Turkey,2013,1,8
+Wild Turkey,2014,,
+Wild Turkey,2015,,
+Wild Turkey,2016,9,11
+Wild Turkey,2017,1,1
+Wild Turkey,2018,2,34
+Wild Turkey,2019,1,0
+Wild Turkey,2020,1,1
+Wild Turkey,2021,1,1
+Wild Turkey,2022,,
+Wild Turkey,2023,3,2
+Wild Turkey,2024,,
+Willow Ptarmigan,2010,,
+Willow Ptarmigan,2011,,
+Willow Ptarmigan,2012,,
+Willow Ptarmigan,2013,,
+Willow Ptarmigan,2014,,
+Willow Ptarmigan,2015,,
+Willow Ptarmigan,2016,,
+Willow Ptarmigan,2017,,
+Willow Ptarmigan,2018,,
+Willow Ptarmigan,2019,,
+Willow Ptarmigan,2020,,
+Willow Ptarmigan,2021,,
+Willow Ptarmigan,2022,,
+Willow Ptarmigan,2023,1,4
+Willow Ptarmigan,2024,,
+Wilson's Snipe,2010,,
+Wilson's Snipe,2011,,
+Wilson's Snipe,2012,,
+Wilson's Snipe,2013,,
+Wilson's Snipe,2014,,
+Wilson's Snipe,2015,,
+Wilson's Snipe,2016,,
+Wilson's Snipe,2017,,
+Wilson's Snipe,2018,,
+Wilson's Snipe,2019,,
+Wilson's Snipe,2020,1,1
+Wilson's Snipe,2021,,
+Wilson's Snipe,2022,,
+Wilson's Snipe,2023,,
+Wilson's Snipe,2024,,
+Winter Wren,2010,,
+Winter Wren,2011,1,0
+Winter Wren,2012,,
+Winter Wren,2013,,
+Winter Wren,2014,,
+Winter Wren,2015,,
+Winter Wren,2016,,
+Winter Wren,2017,,
+Winter Wren,2018,,
+Winter Wren,2019,,
+Winter Wren,2020,,
+Winter Wren,2021,,
+Winter Wren,2022,,
+Winter Wren,2023,,
+Winter Wren,2024,,
+Wolf,2010,57,185
+Wolf,2011,84,388
+Wolf,2012,140,432
+Wolf,2013,84,355
+Wolf,2014,94,270
+Wolf,2015,95,474
+Wolf,2016,229,692
+Wolf,2017,176,521
+Wolf,2018,130,428
+Wolf,2019,138,813
+Wolf,2020,245,745
+Wolf,2021,82,241
+Wolf,2022,73,202
+Wolf,2023,94,239
+Wolf,2024,98,208
+Wolverine,2010,1,2
+Wolverine,2011,1,4
+Wolverine,2012,3,6
+Wolverine,2013,8,29
+Wolverine,2014,1,4
+Wolverine,2015,2,4
+Wolverine,2016,,
+Wolverine,2017,4,15
+Wolverine,2018,2,4
+Wolverine,2019,1,8
+Wolverine,2020,3,6
+Wolverine,2021,1,2
+Wolverine,2022,3,10
+Wolverine,2023,2,11
+Wolverine,2024,,
+Wood Bison,2010,22,256
+Wood Bison,2011,11,46
+Wood Bison,2012,12,57
+Wood Bison,2013,20,246
+Wood Bison,2014,11,140
+Wood Bison,2015,18,152
+Wood Bison,2016,10,42
+Wood Bison,2017,8,52
+Wood Bison,2018,15,68
+Wood Bison,2019,7,39
+Wood Bison,2020,15,75
+Wood Bison,2021,14,66
+Wood Bison,2022,7,39
+Wood Bison,2023,12,75
+Wood Bison,2024,9,37
+Wood Duck,2010,,
+Wood Duck,2011,,
+Wood Duck,2012,,
+Wood Duck,2013,,
+Wood Duck,2014,1,2
+Wood Duck,2015,,
+Wood Duck,2016,,
+Wood Duck,2017,1,1
+Wood Duck,2018,1,2
+Wood Duck,2019,,
+Wood Duck,2020,,
+Wood Duck,2021,,
+Wood Duck,2022,,
+Wood Duck,2023,,
+Wood Duck,2024,,
+Wood Frog,2010,,
+Wood Frog,2011,,
+Wood Frog,2012,,
+Wood Frog,2013,,
+Wood Frog,2014,,
+Wood Frog,2015,1,2
+Wood Frog,2016,,
+Wood Frog,2017,,
+Wood Frog,2018,,
+Wood Frog,2019,,
+Wood Frog,2020,,
+Wood Frog,2021,1,3
+Wood Frog,2022,,
+Wood Frog,2023,1,1
+Wood Frog,2024,,
+Woodchuck,2010,1,2
+Woodchuck,2011,,
+Woodchuck,2012,2,4
+Woodchuck,2013,4,18
+Woodchuck,2014,2,1
+Woodchuck,2015,3,3
+Woodchuck,2016,5,5
+Woodchuck,2017,1,1
+Woodchuck,2018,1,1
+Woodchuck,2019,5,3
+Woodchuck,2020,,
+Woodchuck,2021,,
+Woodchuck,2022,1,1
+Woodchuck,2023,3,3
+Woodchuck,2024,3,3
+Woodrat,2010,25,40
+Woodrat,2011,24,61
+Woodrat,2012,17,28
+Woodrat,2013,15,13
+Woodrat,2014,24,29
+Woodrat,2015,19,27
+Woodrat,2016,18,16
+Woodrat,2017,42,57
+Woodrat,2018,45,65
+Woodrat,2019,23,48
+Woodrat,2020,30,108
+Woodrat,2021,40,71
+Woodrat,2022,46,67
+Woodrat,2023,44,60
+Woodrat,2024,36,52
+Yellow Warbler,2010,,
+Yellow Warbler,2011,,
+Yellow Warbler,2012,,
+Yellow Warbler,2013,2,1
+Yellow Warbler,2014,,
+Yellow Warbler,2015,,
+Yellow Warbler,2016,3,2
+Yellow Warbler,2017,,
+Yellow Warbler,2018,3,1
+Yellow Warbler,2019,1,1
+Yellow Warbler,2020,,
+Yellow Warbler,2021,1,0
+Yellow Warbler,2022,1,1
+Yellow Warbler,2023,5,1
+Yellow Warbler,2024,2,3
+Yellow-bellied Racer,2010,,
+Yellow-bellied Racer,2011,2,1
+Yellow-bellied Racer,2012,2,1
+Yellow-bellied Racer,2013,3,1
+Yellow-bellied Racer,2014,1,2
+Yellow-bellied Racer,2015,1,0
+Yellow-bellied Racer,2016,1,0
+Yellow-bellied Racer,2017,,
+Yellow-bellied Racer,2018,1,1
+Yellow-bellied Racer,2019,,
+Yellow-bellied Racer,2020,,
+Yellow-bellied Racer,2021,3,1
+Yellow-bellied Racer,2022,7,1
+Yellow-bellied Racer,2023,2,0
+Yellow-bellied Racer,2024,,
+Yellow-bellied Sapsucker,2010,,
+Yellow-bellied Sapsucker,2011,,
+Yellow-bellied Sapsucker,2012,,
+Yellow-bellied Sapsucker,2013,,
+Yellow-bellied Sapsucker,2014,,
+Yellow-bellied Sapsucker,2015,,
+Yellow-bellied Sapsucker,2016,1,1
+Yellow-bellied Sapsucker,2017,,
+Yellow-bellied Sapsucker,2018,,
+Yellow-bellied Sapsucker,2019,,
+Yellow-bellied Sapsucker,2020,,
+Yellow-bellied Sapsucker,2021,,
+Yellow-bellied Sapsucker,2022,,
+Yellow-bellied Sapsucker,2023,1,1
+Yellow-bellied Sapsucker,2024,,
+Yellow-pine Chipmunk,2010,1,1
+Yellow-pine Chipmunk,2011,,
+Yellow-pine Chipmunk,2012,,
+Yellow-pine Chipmunk,2013,,
+Yellow-pine Chipmunk,2014,,
+Yellow-pine Chipmunk,2015,,
+Yellow-pine Chipmunk,2016,,
+Yellow-pine Chipmunk,2017,,
+Yellow-pine Chipmunk,2018,,
+Yellow-pine Chipmunk,2019,,
+Yellow-pine Chipmunk,2020,1,3
+Yellow-pine Chipmunk,2021,,
+Yellow-pine Chipmunk,2022,,
+Yellow-pine Chipmunk,2023,1,3
+Yellow-pine Chipmunk,2024,1,2
+Yellow-throated Warbler,2010,,
+Yellow-throated Warbler,2011,,
+Yellow-throated Warbler,2012,,
+Yellow-throated Warbler,2013,,
+Yellow-throated Warbler,2014,,
+Yellow-throated Warbler,2015,,
+Yellow-throated Warbler,2016,,
+Yellow-throated Warbler,2017,,
+Yellow-throated Warbler,2018,,
+Yellow-throated Warbler,2019,,
+Yellow-throated Warbler,2020,,
+Yellow-throated Warbler,2021,,
+Yellow-throated Warbler,2022,1,0
+Yellow-throated Warbler,2023,,
+Yellow-throated Warbler,2024,,

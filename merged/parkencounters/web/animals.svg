@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100">
+  <defs>
+    <g id="eyes" fill="#2d211d">
+      <ellipse cx="44" cy="58" rx="4" ry="5"/>
+      <ellipse cx="76" cy="58" rx="4" ry="5"/>
+      <path stroke="#fff" stroke-width="2.5" stroke-linecap="round" d="M43 56h.1M75 56h.1"/>
+    </g>
+    <g id="nose" fill="#251c1d">
+      <path d="M50 70q0-5 10-5t10 5q0 6-10 8-10-2-10-8"/>
+      <path stroke="#826c5c" stroke-width="2" stroke-linecap="round" d="M54 69q3-2 7-1"/>
+      <path stroke="#251c1d" stroke-width="2.5" d="M60 76v5m-7 0q7 4 14 0" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="bear-face">
+      <g stroke="#301d16" stroke-width="3">
+        <circle cx="27" cy="30" r="15" fill="currentColor"/>
+        <circle cx="93" cy="30" r="15" fill="currentColor"/>
+        <circle cx="27" cy="30" r="7" fill="#815342"/>
+        <circle cx="93" cy="30" r="7" fill="#815342"/>
+        <path d="M60 14Q23 14 19 60Q12 91 60 93Q108 91 101 60Q97 14 60 14Z" fill="currentColor"/>
+      </g>
+      <path d="M43 47q-7-1-9 5m43-5q7-1 9 5" stroke="#d39f6d" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <path d="M27 34q26-28 64-2Q59 0 27 34" fill="#fff" opacity=".13"/>
+      <path d="M60 58C43 58 33 88 60 88S77 58 60 58Z" fill="#f6d29f"/>
+      <use href="#eyes"/><use href="#nose"/>
+    </g>
+    <g id="deer-face">
+      <path d="M45 45Q39 29 11 31Q10 55 40 56M75 45Q81 29 109 31Q110 55 80 56" fill="currentColor" stroke="#492820" stroke-width="3.4"/>
+      <path d="M19 37l20 12q-15 0-20-12m82 0L81 49q15 0 20-12" fill="#fac08a"/>
+      <path d="M60 31Q23 29 37 66L48 87Q60 102 72 87L83 66Q97 29 60 31Z" fill="currentColor" stroke="#492820" stroke-width="3.2"/>
+      <path d="M39 47q9-9 18 14L53 88Q42 69 39 47m42 0q-9-9-18 14L67 88Q78 69 81 47" fill="#eec098"/>
+      <path d="M60 36l6 7-6 12-6-12Z" fill="#fff2bc" opacity=".5"/>
+      <ellipse cx="60" cy="79" rx="14" ry="13" fill="#ffe4bf"/>
+      <use href="#eyes"/><use href="#nose" y="6"/>
+    </g>
+    <path id="horn" d="M49 35Q33 31 25 8M41 30Q17 28 9 16M45 33Q40 24 42 13" stroke="#633423" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <g id="canine">
+      <path d="M60 22L97 6L95 43L106 65L88 67L94 72Q71 82 60 93Q49 82 26 72L32 67L14 65L25 43L23 6Z" fill="currentColor" stroke="#28252b" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M33 42l-4-26 20 13m38 13 4-26-20 13" fill="#49383c"/>
+      <path d="M24 59Q43 32 60 67Q77 32 96 59L78 64L88 70L60 90L32 70L42 64Z" fill="#fff3ce"/>
+      <path d="M52 25L60 55L68 25Z" fill="#fff0c6" opacity=".55"/>
+      <use href="#eyes"/><use href="#nose" y="2"/>
+    </g>
+  </defs>
+  <symbol id="bear" viewBox="0 0 120 100"><use href="#bear-face" color="#985a38"/></symbol>
+  <symbol id="black-bear" viewBox="0 0 120 100"><use href="#bear-face" color="#48424a"/></symbol>
+  <symbol id="polar-bear" viewBox="0 0 120 100"><use href="#bear-face" color="#fffaf3"/></symbol>
+  <symbol id="wolf" viewBox="0 0 120 100"><use href="#canine" color="#8f98a1"/></symbol>
+  <symbol id="fox" viewBox="0 0 120 100"><use href="#canine" color="#e4743f"/></symbol>
+  <symbol id="elk" viewBox="0 0 120 100">
+    <use href="#horn"/><use href="#horn" transform="translate(120) scale(-1 1)"/>
+    <use href="#deer-face" color="#ae5931"/>
+  </symbol>
+  <symbol id="deer" viewBox="0 0 120 100"><use href="#deer-face" color="#c68351"/></symbol>
+  <symbol id="moose" viewBox="0 0 120 100">
+    <path d="M49 39Q7 37 4 14L19 20L15 5L30 16L32 4L51 37M71 39Q113 37 116 14L101 20L105 5L90 16L88 4L69 37" fill="#b07845" stroke="#482a27" stroke-width="3" stroke-linejoin="round"/>
+    <use href="#deer-face" color="#875338"/>
+    <rect x="39" y="68" width="42" height="26" rx="11" fill="#b6815a" stroke="#482a27" stroke-width="3"/>
+    <path d="M48 78l4 3m20-3-4 3" stroke="#482a27" stroke-width="5" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="beaver" viewBox="0 0 120 100">
+    <use href="#bear-face" color="#b47142" transform="translate(0 1) scale(1 .93)"/>
+    <path d="M51 76h18l-2 16H53z" stroke="#412926" stroke-width="2" fill="#fff4d0"/>
+    <path d="M60 76v16M37 66 14 62m23 10-23 4m69-10 23-4M83 72l23 4" stroke="#412926" stroke-width="2.4" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="bison" viewBox="0 0 120 100">
+    <path d="M42 26Q19 38 7 11Q1 52 42 48M78 26Q101 38 113 11Q119 52 78 48" fill="#fff7d9" stroke="#301d16" stroke-width="3"/>
+    <use href="#deer-face" color="#693727"/>
+    <path d="M29 42Q18 19 45 18Q58 0 73 16Q104 12 91 45L79 40L68 50L51 41L42 47Z" fill="#55301c" stroke="#301d16" stroke-width="3"/>
+  </symbol>
+  <symbol id="sheep" viewBox="0 0 120 100">
+    <use href="#deer-face" color="#997053"/>
+    <path d="M45 34C10 0 3 72 26 60M75 34C110 0 117 72 94 60" fill="none" stroke="#61391f" stroke-width="18" stroke-linecap="round"/>
+    <path d="M45 34C10 0 3 72 26 60M75 34C110 0 117 72 94 60" fill="none" stroke="#edbb72" stroke-width="12" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="raccoon" viewBox="0 0 120 100">
+    <use href="#canine" color="#8d8079"/>
+    <path d="M24 58q15-21 34 1-26 12-34-1m72 0Q81 37 62 59q26 12 34-1" fill="#322c26"/>
+    <use href="#eyes"/>
+  </symbol>
+  <symbol id="cougar" viewBox="0 0 120 100">
+    <use href="#bear-face" color="#d2a06a"/>
+    <path d="M26 65l14 3m-14 6h14m54-9-14 3m14 6H80" fill="none" stroke="#483323" stroke-width="2.5"/>
+  </symbol>
+  <symbol id="raven" viewBox="0 0 120 100">
+    <path d="M11 86Q28 70 31 35Q40 4 79 22Q99 31 89 63L78 93Z" fill="#344354" stroke="#1d1721" stroke-width="4"/>
+    <path d="M78 47Q118 45 116 69L79 63Z" fill="#18191d"/>
+    <circle cx="70" cy="36" r="7" fill="#f7df9e"/><circle cx="72" cy="36" r="4"/>
+    <path d="M31 80L48 51L44 66L59 57L49 83Z" fill="#5d7a8f"/>
+  </symbol>
+  <symbol id="forest" viewBox="0 0 120 100">
+    <circle cx="78" cy="33" r="24" fill="#ffe07d"/>
+    <path d="M3 85L47 18L75 61L88 40L118 85Z" fill="#417564"/>
+    <path d="M33 39L47 18L61 40L45 34Z" fill="#fff7d4"/>
+    <path d="M11 86L25 61H18L32 38L46 61H38L53 86ZM68 86L88 55L107 86Z" fill="#153f32"/>
+  </symbol>
+</svg>

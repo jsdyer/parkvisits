@@ -1,0 +1,29 @@
+{
+  "id": "parkencounters",
+  "title": "Park Encounters",
+  "description": "Which animals took more staff time? Compare Parks Canada reports, spot a reversal or play a wildlife quiz.",
+  "category": "places",
+  "tags": [
+    "Parks Canada",
+    "wildlife",
+    "bears",
+    "elk",
+    "animals",
+    "conflict",
+    "national parks",
+    "staff time",
+    "wildlife quiz",
+    "beaver",
+    "wolf",
+    "wildlife reports"
+  ],
+  "icon": "signpost-big",
+  "url": "/parkencounters/",
+  "source": "https://github.com/jsdyer/parkencounters",
+  "hosting": "project",
+  "access": "browser",
+  "data_info": {
+    "mode": "snapshot",
+    "detail": "Parks Canada lists potential wildlife conflicts assigned to staff and hours by species from 2010 to 2024."
+  }
+}

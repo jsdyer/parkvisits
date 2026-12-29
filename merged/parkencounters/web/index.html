@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en-CA" data-theme="forest">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="{{DESCRIPTION}}">
+  <title>Which animals keep Parks Canada staff busiest? · CoolCode</title>
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.mjs"></script>
+{{VISIT_COUNTER}}
+</head>
+<body data-tool-id="{{TOOL_ID}}">
+<a class="skip" href="#main">Skip to content</a>
+<header><a href="https://coolcode.ca/"><img src="./icon.svg" alt=""> CoolCode.ca</a><a id="parent-tool" href="/parkvisits/">← Park Visits</a><a href="#sources" id="source-link">Sources ↓</a><a href="{{SOURCE_URL}}">Code &amp; guide ↗</a></header>
+<main id="main">
+<div class="lead"><div><p class="eyebrow">Parks Canada · 2010–2024</p>
+<h1>{{TITLE}}</h1><p class="intro">{{DESCRIPTION}}</p>{{COMMITMENTS}}</div>
+<img src="./icon.svg" alt=""></div>
+<noscript>Enable JavaScript for the interactive version or open the data below.</noscript>
+<p role="status" id="status">Opening the archive…</p>
+<div id="workspace" class="stack" hidden>
+  <div class="showdown">
+    <section class="panel field stack" aria-label="Wildlife comparison">
+      <div class="spread toolbar">
+        <div class="flex" role="group" aria-label="Compare by">
+          <button data-mode="reports">Reports</button>
+          <button data-mode="hours">Staff hours</button>
+        </div>
+        <button id="play" class="primary">Quiz me</button>
+      </div>
+      <div id="game" hidden>
+        <div class="spread">
+          <span id="score"></span>
+          <button id="exit">Exit quiz</button>
+        </div>
+        <div id="quiz" class="stack" hidden>
+          <h2 id="quiztitle"></h2>
+          <div id="choices" class="pair"></div>
+        </div>
+        <p id="answer" role="status"></p>
+        <button class="primary" id="next" hidden></button>
+      </div>
+      <div id="comparison" class="stack">
+        <div class="pair" id="animals"></div>
+        <div id="match" class="stack">
+          <div id="bars" class="pair"></div>
+          <h2 id="winner" aria-live="polite"></h2>
+          <p id="twist"></p>
+        </div>
+        <div class="time">
+          <label for="year" class="eyebrow" id="yearlabel"></label>
+          <button id="prevYear" aria-label="Previous year">−</button>
+          <input type="range" id="year" aria-label="Year of report">
+          <button id="nextYear" aria-label="Next year">+</button>
+        </div>
+        <div class="buttons">
+          <button id="shuffle">Find a reversal</button>
+          <button id="swap">Switch animals ⇄</button>
+        </div>
+      </div>
+      <p class="small">Reports cover potential conflicts assigned to Parks Canada staff. These totals cannot measure attacks, animal numbers or visitor risk.</p>
+      <div class="buttons">
+        <button id="copy">Copy this view</button>
+        <button id="challenge">Share question</button>
+      </div>
+      <span role="status" id="copied"></span>
+    </section>
+    <section class="panel stack" id="changes">
+      <p class="eyebrow">Across the years</p>
+      <h2>When did the lead flip?</h2>
+      <p id="flips"></p>
+      <div class="pair" id="key"></div>
+      <div class="signal"><span>Year</span><span>Reports</span><span>Staff hours</span></div>
+      <div id="trail"></div>
+      <p class="small">A star marks years when different labels led in reports and staff time. Pick a year to inspect the totals. A dash means a missing value.</p>
+    </section>
+  </div>
+  <section id="evidence" class="panel">
+    <div class="spread">
+      <h2 id="evidence-title"></h2>
+      <a id="docs" class="small" href="https://open.canada.ca/data/en/dataset/743a0b4a-9e33-4b12-981a-9f9fd3dd1680">Parks Canada documentation ↗</a>
+    </div>
+    <div id="records"></div>
+    <p class="small">Links download the original files. Row numbers count the heading as 1. A printed zero and a blank (—) mean different things.</p>
+  </section>
+  <div id="explore" class="split">
+    <section class="panel stack">
+      <h2 id="historytitle"></h2>
+      <p class="small">From zero to the highest value in this pair. Select a year to inspect it. A dash means an empty cell.</p>
+      <div id="timeline"></div>
+    </section>
+    <section class="panel stack">
+      <h2 id="ranking"></h2>
+      <label>Filter species <input type="search" id="filter" placeholder="Try fox"></label>
+      <p class="small">Choose a row to replace the second animal. Ranks include generic labels like “None” and “Unknown”. Ties share rank. Blank cells stay out.</p>
+      <div id="rank"></div><button id="more">Show more</button>
+    </section>
+  </div>
+</div>
+<div class="tools">
+
+<select id="examples" aria-label="Load another example" hidden></select>
+<a class="btn" href="./series.csv" download="parkencounters-2026-12-24.csv">All data ↓ CSV</a>
+<a href="/saraatlas/">Try SARA Atlas →</a></div>
+<details id="sources" open><summary>Where the numbers come from</summary>
+<p>Parks Canada lists potential wildlife conflicts assigned to staff and hours by species from 2010 to 2024. Checked 2026-12-24.</p><p>These are national totals for the species labels in both CSVs. There is no park-by-park breakdown here. Random questions use unequal values from the top 15 ranks in a year. Find a reversal uses the top 15 ranks in either measure. Both skip “None” and “Unknown” labels. Share question works for any two named animals with different published values. All labels stay available in the comparison. Hours are total staff time for each label in that year. A published zero remains zero, even for rounded hours. Blank cells have no reported figure. Only compare the recorded workload. Staffing, reporting and visitation can change. Adapted under the Open Government Licence – Canada.</p><p><a href="https://open.canada.ca/data/en/dataset/743a0b4a-9e33-4b12-981a-9f9fd3dd1680">Parks Canada documentation</a> · <a href="https://open.canada.ca/data/dataset/743a0b4a-9e33-4b12-981a-9f9fd3dd1680/resource/6b12979e-29b0-42fc-babd-d26935b4f0e8/download/pca-number-of-incidents-by-species-2010-2024.csv">Reports CSV</a> · <a href="https://open.canada.ca/data/dataset/743a0b4a-9e33-4b12-981a-9f9fd3dd1680/resource/ad0d911c-7831-4c9b-b862-93236e88ce37/download/pca-hours-of-staff-time-by-species-2010-2024.csv">Hours CSV</a></p>
+</details>
+<!-- common-use-links -->
+</main>
+<footer><span>By Jeffrey Dyer</span><span>Choices stay in this tab. Links include the animals, year, measure and optional question. Scores stay private.</span>{{ISSUE_LINK}}</footer>
+</body></html>

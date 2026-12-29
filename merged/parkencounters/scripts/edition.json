@@ -1,0 +1,46 @@
+{
+  "checked": "2026-12-24",
+  "period": "2010\u20132024",
+  "related": [
+    "saraatlas",
+    "SARA Atlas"
+  ],
+  "presets": [
+    [
+      "Opening example",
+      ""
+    ],
+    [
+      "Elk or grizzly bear?",
+      "year=2024&a=Elk&b=Grizzly+Bear&mode=hours"
+    ],
+    [
+      "Beaver or wolf?",
+      "a=Beaver&b=Wolf&year=2024&mode=hours"
+    ],
+    [
+      "Two kinds of bear",
+      "a=Black+Bear&b=Grizzly+Bear&year=2022&mode=reports"
+    ],
+    [
+      "Moose or cougar?",
+      "a=Moose&b=Cougar&year=2011&mode=hours"
+    ]
+  ],
+  "sources": [
+    {
+      "file": "source.csv",
+      "url": "https://open.canada.ca/data/dataset/743a0b4a-9e33-4b12-981a-9f9fd3dd1680/resource/6b12979e-29b0-42fc-babd-d26935b4f0e8/download/pca-number-of-incidents-by-species-2010-2024.csv",
+      "sha256": "ad5b3164601278bd776b58a46b98de6c7eace55d379da917c3c223d531acec27"
+    },
+    {
+      "file": "second.csv",
+      "url": "https://open.canada.ca/data/dataset/743a0b4a-9e33-4b12-981a-9f9fd3dd1680/resource/ad0d911c-7831-4c9b-b862-93236e88ce37/download/pca-hours-of-staff-time-by-species-2010-2024.csv",
+      "sha256": "1196b60a2cada8322488d6a590b4333a2bf3a454b7c51f42f0f9a920803b75cc"
+    }
+  ],
+  "game": {
+    "rounds": 5,
+    "topRanks": 15
+  }
+}

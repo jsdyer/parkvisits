@@ -1,7 +1,7 @@
 {
   "id": "parkvisits",
   "title": "Park Visits",
-  "description": "Guess the year two Canadian sites were one visit apart. Replay the counts, find nearby parks and compare visits with US parks.",
+  "description": "Compare park attendance in Canada and the US, find nearby sites or play a quiz about wildlife reports across Parks Canada.",
   "category": "explorers",
   "tags": [
     "places",
@@ -20,7 +20,21 @@
     "Banff",
     "Yellowstone",
     "historic sites",
-    "quiz"
+    "quiz",
+    "Park Encounters",
+    "parkencounters",
+    "Parks Canada",
+    "wildlife",
+    "bears",
+    "elk",
+    "animals",
+    "conflict",
+    "national parks",
+    "staff time",
+    "wildlife quiz",
+    "beaver",
+    "wolf",
+    "wildlife reports"
   ],
   "icon": "landmark",
   "url": "/parkvisits/",
@@ -29,7 +43,7 @@
   "access": "browser",
   "data_info": {
     "mode": "snapshot",
-    "detail": "Parks Canada fiscal years align with monthly US recreation counts. Preliminary US years, directory dates, agency finances and permit schedules are labelled separately.",
+    "detail": "Attendance uses fiscal years. Wildlife reports and staff hours are national totals by calendar year, with no breakdown by park.",
     "cadence": "Monthly",
     "probes": [
       {
